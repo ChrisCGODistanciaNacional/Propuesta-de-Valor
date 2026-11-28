@@ -1,14 +1,14 @@
 {
- "actualizado": "27/11/2026",
+ "actualizado": "28/11/2026",
  "periodo": {
   "desde": "21/11/2026",
   "hasta": "27/11/2026"
  },
  "base": {
-  "llamadas": 67,
+  "llamadas": 73,
   "asesores": 21
  },
- "titular": "El cierre sigue siendo el gran hueco: 42 llamadas sin encuesta, 33 sin cierres parciales y 12 cortadas o cerradas de golpe. Persisten datos sin verificar (convalidación, importes, condiciones). Lo bueno: cinco asesores ya dejan el seguimiento con día y hora.",
+ "titular": "El cierre sigue siendo el gran hueco: 48 llamadas sin encuesta, 34 sin cierres parciales y 26 sin día y hora. Persisten datos sin verificar (convalidación, rankings, importes). Lo bueno: cinco asesores ya dejan el seguimiento con día y hora.",
  "items": [
   {
    "tipo": "mala_practica",
@@ -35,9 +35,9 @@
   },
   {
    "tipo": "mala_practica",
-   "titulo": "Información sin verificar: convalidación, importes y condiciones",
-   "queVimos": "Se aseguran cursos, ciclos o porcentajes de convalidación sin la evaluación de sílabos, y se dan importes o condiciones de descuento que luego se corrigen o no coinciden.",
-   "veces": "15 llamadas · 10 asesores · 3.ª semana seguida",
+   "titulo": "Información sin verificar: convalidación, rankings y condiciones",
+   "queVimos": "Se aseguran cursos, ciclos o porcentajes de convalidación sin la evaluación de sílabos, se citan rankings o acreditaciones sin confirmar que estén vigentes y se dan importes o condiciones de descuento que luego se corrigen.",
+   "veces": "17 llamadas · 11 asesores · 3.ª semana seguida",
    "asesores": [
     "Cecilia Esther Aliaga Lapa",
     "Edward Nelson Gonzales Villaneda",
@@ -48,9 +48,10 @@
     "Lisette Valeria Blanco Chuco",
     "Maria Alejandra Pino Contreras",
     "Melissa Leslie Fernadez Avalos",
-    "Milagros Torres Santos"
+    "Milagros Torres Santos",
+    "Patricia Roxana Mercado Zacarias"
    ],
-   "ejemplo": "«Mencionaste que el promedio mínimo para mantener el descuento era de 10.4; sin embargo, la condición establecida es de 10.5» (calidad, 25/11/2026).",
+   "ejemplo": "«Evita asegurar porcentajes o tiempos de convalidación antes de la evaluación formal de los documentos» (calidad, 27/11/2026).",
    "porQueImporta": "Un dato que se corrige en la misma llamada o que no se cumple después rompe la confianza de la familia y genera reclamos en la matrícula.",
    "accion": "Convalidación siempre como «simulación referencial: el resultado lo da la evaluación de tus sílabos». Importes y condiciones solo desde la Biblioteca de Mensajes, nunca de memoria.",
    "tecnica": null
@@ -59,7 +60,7 @@
    "tipo": "mala_practica",
    "titulo": "Descuento por delante y objeción sin indagar",
    "queVimos": "Se ofrece el descuento o se insiste en que se pierde el beneficio antes de saber si hay una barrera económica, y cuando el prospecto dice «lo converso» o «empiezo en enero» no se pregunta qué lo frena.",
-   "veces": "15 llamadas · 11 asesores · 4.ª semana seguida",
+   "veces": "16 llamadas · 12 asesores · 4.ª semana seguida",
    "asesores": [
     "Ana Maria Padilla Parra",
     "Angelo Jaime Franco Sarmiento",
@@ -71,7 +72,8 @@
     "Jorge Luis Valencia Cardenas",
     "Lisette Valeria Blanco Chuco",
     "Maria Alejandra Pino Contreras",
-    "Raul Aaron Manuel Ipanaque Escobar"
+    "Raul Aaron Manuel Ipanaque Escobar",
+    "Patricia Roxana Mercado Zacarias"
    ],
    "ejemplo": "«Comunicaste el beneficio del 25% sin que [la prospecta] manifestara dificultades para asumir los costos» (calidad, 25/11/2026).",
    "porQueImporta": "El descuento usado como primer argumento pierde fuerza para cerrar y no resuelve lo que de verdad frena la decisión (tiempo, pareja, documentos).",
@@ -82,7 +84,7 @@
    "tipo": "mala_costumbre",
    "titulo": "Pasos que se saltan: presentación, cierres parciales, fecha y encuesta",
    "queVimos": "La presentación sigue sin nombre o sin Unidad CIE, la información se entrega en bloque sin cierres parciales, el seguimiento queda «para enero» o «para otra llamada» y la encuesta no se ofrece.",
-   "veces": "46 llamadas sin presentación completa o sin usar el nombre · 42 sin encuesta · 33 sin cierres parciales · 21 sin día y hora · 21 asesores · 29.ª semana seguida (presentación: 24.ª)",
+   "veces": "52 llamadas sin presentación completa o sin usar el nombre · 48 sin encuesta · 34 sin cierres parciales · 26 sin día y hora · 21 asesores · 29.ª semana seguida (presentación: 24.ª)",
    "asesores": [
     "Ana Maria Padilla Parra",
     "Angelo Jaime Franco Sarmiento",

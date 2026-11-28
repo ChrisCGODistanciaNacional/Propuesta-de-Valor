@@ -26362,5 +26362,473 @@
     "evidencia": null
    }
   }
+ },
+ "ad6e907a16de": {
+  "asesor": "Edward Nelson Gonzales Villaneda",
+  "fecha": "27/11/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "ok",
+    "evidencia": "Te identificas con tu nombre y el área de admisión de Universidad Continental"
+   },
+   "paso1_2": {
+    "estado": "pendiente",
+    "evidencia": "Verifica el nombre correcto: lo llamas Joel y al cierre mencionas «Miguel»"
+   },
+   "paso1_3": {
+    "estado": "pendiente",
+    "evidencia": "Verifica que los datos sobre rankings y acreditaciones sean información vigente"
+   },
+   "paso1_4": {
+    "estado": "ok",
+    "evidencia": "Confirmas su interés por Ingeniería Industrial en modalidad Distancia"
+   },
+   "paso2_1": {
+    "estado": "ok",
+    "evidencia": "Identificas que trabaja e indagas su motivación para continuar estudiando"
+   },
+   "paso2_2": {
+    "estado": "pendiente",
+    "evidencia": "Indaga su puesto actual, expectativas laborales y competencias que espera desarrollar"
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_3": {
+    "estado": "ok",
+    "evidencia": "Presentas certificaciones progresivas y la flexibilidad de la modalidad Distancia"
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "pendiente",
+    "evidencia": "Evita generar expectativas definitivas sobre cursos reconocidos o tiempos de respuesta"
+   },
+   "paso3_6": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Usas WhatsApp, pero confirma que haya recibido el mensaje"
+   },
+   "paso4_4": {
+    "estado": "pendiente",
+    "evidencia": "No se acuerda cuándo se verificará la recepción ni cuándo se retoma"
+   }
+  }
+ },
+ "0e391b0ff537": {
+  "asesor": "Jorge Luis Valencia Cardenas",
+  "fecha": "27/11/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "ok",
+    "evidencia": "Te identificas con tu nombre y el área de admisión de Universidad Continental"
+   },
+   "paso1_2": {
+    "estado": "pendiente",
+    "evidencia": "Verifica el nombre correcto: lo llamas Joel y al cierre mencionas «Miguel»"
+   },
+   "paso1_3": {
+    "estado": "pendiente",
+    "evidencia": "Verifica que los datos sobre rankings y acreditaciones sean información vigente"
+   },
+   "paso1_4": {
+    "estado": "ok",
+    "evidencia": "Confirmas su interés por Ingeniería Industrial en modalidad Distancia"
+   },
+   "paso2_1": {
+    "estado": "ok",
+    "evidencia": "Identificas que trabaja e indagas su motivación para continuar estudiando"
+   },
+   "paso2_2": {
+    "estado": "pendiente",
+    "evidencia": "Indaga su puesto actual, expectativas laborales y competencias que espera desarrollar"
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_3": {
+    "estado": "ok",
+    "evidencia": "Presentas certificaciones progresivas y la flexibilidad de la modalidad Distancia"
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "pendiente",
+    "evidencia": "Evita generar expectativas definitivas sobre cursos reconocidos o tiempos de respuesta"
+   },
+   "paso3_6": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Usas WhatsApp, pero confirma que haya recibido el mensaje"
+   },
+   "paso4_4": {
+    "estado": "pendiente",
+    "evidencia": "No se acuerda cuándo se verificará la recepción ni cuándo se retoma"
+   }
+  }
+ },
+ "b137dd9106e7": {
+  "asesor": "Jimena del Rosario Vera Osores",
+  "fecha": "27/11/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "ok",
+    "evidencia": "Te identificas con tu nombre y el área de admisión de Universidad Continental"
+   },
+   "paso1_2": {
+    "estado": "pendiente",
+    "evidencia": "Verifica el nombre correcto: lo llamas Joel y al cierre mencionas «Miguel»"
+   },
+   "paso1_3": {
+    "estado": "pendiente",
+    "evidencia": "Verifica que los datos sobre rankings y acreditaciones sean información vigente"
+   },
+   "paso1_4": {
+    "estado": "ok",
+    "evidencia": "Confirmas su interés por Ingeniería Industrial en modalidad Distancia"
+   },
+   "paso2_1": {
+    "estado": "ok",
+    "evidencia": "Identificas que trabaja e indagas su motivación para continuar estudiando"
+   },
+   "paso2_2": {
+    "estado": "pendiente",
+    "evidencia": "Indaga su puesto actual, expectativas laborales y competencias que espera desarrollar"
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_3": {
+    "estado": "ok",
+    "evidencia": "Presentas certificaciones progresivas y la flexibilidad de la modalidad Distancia"
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "pendiente",
+    "evidencia": "Evita generar expectativas definitivas sobre cursos reconocidos o tiempos de respuesta"
+   },
+   "paso3_6": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Usas WhatsApp, pero confirma que haya recibido el mensaje"
+   },
+   "paso4_4": {
+    "estado": "pendiente",
+    "evidencia": "No se acuerda cuándo se verificará la recepción ni cuándo se retoma"
+   }
+  }
+ },
+ "ca5fa81843ed": {
+  "asesor": "Patricia Roxana Mercado Zacarias",
+  "fecha": "27/11/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "ok",
+    "evidencia": "Te identificas con tu nombre y el área de admisión de Universidad Continental"
+   },
+   "paso1_2": {
+    "estado": "pendiente",
+    "evidencia": "Verifica el nombre correcto: lo llamas Joel y al cierre mencionas «Miguel»"
+   },
+   "paso1_3": {
+    "estado": "pendiente",
+    "evidencia": "Verifica que los datos sobre rankings y acreditaciones sean información vigente"
+   },
+   "paso1_4": {
+    "estado": "ok",
+    "evidencia": "Confirmas su interés por Ingeniería Industrial en modalidad Distancia"
+   },
+   "paso2_1": {
+    "estado": "ok",
+    "evidencia": "Identificas que trabaja e indagas su motivación para continuar estudiando"
+   },
+   "paso2_2": {
+    "estado": "pendiente",
+    "evidencia": "Indaga su puesto actual, expectativas laborales y competencias que espera desarrollar"
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_3": {
+    "estado": "ok",
+    "evidencia": "Presentas certificaciones progresivas y la flexibilidad de la modalidad Distancia"
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "pendiente",
+    "evidencia": "Evita generar expectativas definitivas sobre cursos reconocidos o tiempos de respuesta"
+   },
+   "paso3_6": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Usas WhatsApp, pero confirma que haya recibido el mensaje"
+   },
+   "paso4_4": {
+    "estado": "pendiente",
+    "evidencia": "No se acuerda cuándo se verificará la recepción ni cuándo se retoma"
+   }
+  }
+ },
+ "d7e3ab86ffcb": {
+  "asesor": "Patricia Roxana Mercado Zacarias",
+  "fecha": "27/11/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_2": {
+    "estado": "ok",
+    "evidencia": "Mencionaste el nombre de la prospecto durante la interacción"
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_1": {
+    "estado": "ok",
+    "evidencia": "Indagaste su formación, año de culminación y situación laboral"
+   },
+   "paso2_2": {
+    "estado": "pendiente",
+    "evidencia": "Identifica sus expectativas y condiciones actuales"
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "pendiente",
+    "evidencia": "Antes de ofrecer descuentos, indaga su capacidad económica"
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "pendiente",
+    "evidencia": "Evita asegurar porcentajes o tiempos de convalidación antes de la evaluación formal"
+   },
+   "paso3_6": {
+    "estado": "ok",
+    "evidencia": "Consultaste si evaluaría iniciar en esta etapa y solicitaste una respuesta"
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "En la despedida menciona tu nombre y la Unidad CIE"
+   },
+   "paso4_4": {
+    "estado": "pendiente",
+    "evidencia": "Establece seguimientos con fecha y hora específicas"
+   }
+  }
+ },
+ "7df804474193": {
+  "asesor": "Raul Aaron Manuel Ipanaque Escobar",
+  "fecha": "27/11/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "ok",
+    "evidencia": "Buena presentación inicial indicando tu nombre y el de la Universidad Continental"
+   },
+   "paso1_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_1": {
+    "estado": "pendiente",
+    "evidencia": "Sondea qué te motiva a estudiar esta carrera en este momento"
+   },
+   "paso2_2": {
+    "estado": "pendiente",
+    "evidencia": "Pregunta qué busca lograr profesionalmente"
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "pendiente",
+    "evidencia": "Conecta los beneficios con lo que busca resolver, validando su interés en cada punto"
+   },
+   "paso3_5": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_6": {
+    "estado": "pendiente",
+    "evidencia": "Faltó aplicar cierres parciales para medir la temperatura del prospecto"
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Menciona tu nombre y Universidad Continental antes de transferir la llamada"
+   },
+   "paso4_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   }
+  }
  }
 }
