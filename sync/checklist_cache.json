@@ -26830,5 +26830,317 @@
     "evidencia": null
    }
   }
+ },
+ "b3dcf82185df": {
+  "asesor": "Betsabeth Alexandra Rojas Palacios",
+  "fecha": "30/11/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "pendiente",
+    "evidencia": "Recuerda iniciar indicando tu nombre y la Universidad Continental."
+   },
+   "paso1_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "ok",
+    "evidencia": "Validaste su interés por Educación Primaria e identificaste su modalidad de preferencia."
+   },
+   "paso2_1": {
+    "estado": "ok",
+    "evidencia": "Identificaste que es madre, trabaja y desea retomar sus estudios."
+   },
+   "paso2_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "pendiente",
+    "evidencia": "Refuerza la propuesta de valor con al menos dos diferenciales de la modalidad y la carrera."
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "pendiente",
+    "evidencia": "Ante consultas de prácticas y convenios, brinda información específica, clara y validada."
+   },
+   "paso3_6": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Completa el protocolo de cierre mencionando tu nombre y la Unidad CIE."
+   },
+   "paso4_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   }
+  }
+ },
+ "000c118ab3f0": {
+  "asesor": "Maria Alejandra Pino Contreras",
+  "fecha": "30/11/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "ok",
+    "evidencia": "Presentación adecuada indicando tu nombre y la Universidad Continental."
+   },
+   "paso1_2": {
+    "estado": "ok",
+    "evidencia": "Validaste la identidad de Judy y su interés por Psicología."
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_1": {
+    "estado": "pendiente",
+    "evidencia": "Identifica qué la impulsa a estudiar; no te limites a la carrera de interés."
+   },
+   "paso2_2": {
+    "estado": "pendiente",
+    "evidencia": "Profundiza en qué espera lograr profesionalmente."
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "ok",
+    "evidencia": "Destacaste la flexibilidad de estudiar desde casa y elegir horarios desde el segundo ciclo."
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "pendiente",
+    "evidencia": "Conecta los beneficios de la modalidad con sus necesidades personales y académicas."
+   },
+   "paso3_5": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_6": {
+    "estado": "pendiente",
+    "evidencia": "Incorpora cierres parciales para conocer su disposición a avanzar en la admisión."
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Cumple el protocolo de cierre mencionando tu nombre, la Unidad CIE y la encuesta."
+   },
+   "paso4_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   }
+  }
+ },
+ "dbb50a1dd3f6": {
+  "asesor": "Melissa Leslie Fernadez Avalos",
+  "fecha": "30/11/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "ok",
+    "evidencia": "Te identificaste correctamente y retomaste el contacto previo por WhatsApp."
+   },
+   "paso1_2": {
+    "estado": "pendiente",
+    "evidencia": "Valida y usa el nombre del prospecto para personalizar la atención."
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "pendiente",
+    "evidencia": "Recuerda validar carrera y modalidad desde el inicio."
+   },
+   "paso2_1": {
+    "estado": "pendiente",
+    "evidencia": "Profundiza en sus necesidades y en los factores que influyen en su decisión."
+   },
+   "paso2_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "ok",
+    "evidencia": "Destacaste clases grabadas y flexibilidad horaria."
+   },
+   "paso3_3": {
+    "estado": "ok",
+    "evidencia": "Mencionaste las certificaciones progresivas."
+   },
+   "paso3_4": {
+    "estado": "ok",
+    "evidencia": "Relacionaste los beneficios con la disponibilidad del prospecto."
+   },
+   "paso3_5": {
+    "estado": "pendiente",
+    "evidencia": "Cuando compara alternativas, explora sus dudas y objeciones."
+   },
+   "paso3_6": {
+    "estado": "pendiente",
+    "evidencia": "Usa cierres parciales para identificar su disposición de matrícula."
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Recuerda mencionar tu nombre, Unidad CIE y la encuesta al cerrar."
+   },
+   "paso4_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   }
+  }
+ },
+ "5d7ea41132a2": {
+  "asesor": "Justyn Flores Solano",
+  "fecha": "30/11/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "ok",
+    "evidencia": "Te identificaste correctamente como asesor de la Universidad Continental."
+   },
+   "paso1_2": {
+    "estado": "ok",
+    "evidencia": "Utilizaste el nombre del prospecto durante la interacción."
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "ok",
+    "evidencia": "Validaste su interés por Psicología y su preferencia de modalidad."
+   },
+   "paso2_1": {
+    "estado": "ok",
+    "evidencia": "Identificaste que tiene una empresa, responsabilidades familiares y prefiere horario nocturno."
+   },
+   "paso2_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "pendiente",
+    "evidencia": "Sobre especialidades, brinda información clara, concreta y validada."
+   },
+   "paso3_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "pendiente",
+    "evidencia": "Si quiere iniciar en enero, explora sus motivos antes de insistir en el descuento."
+   },
+   "paso3_6": {
+    "estado": "pendiente",
+    "evidencia": "Incorpora cierres parciales para medir su disposición a matricularse."
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Completa el protocolo de cierre mencionando tu nombre y la Unidad CIE."
+   },
+   "paso4_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   }
+  }
  }
 }

@@ -1,44 +1,44 @@
 {
- "actualizado": "29/11/2026",
+ "actualizado": "30/11/2026",
  "periodo": {
-  "desde": "21/11/2026",
-  "hasta": "27/11/2026"
+  "desde": "24/11/2026",
+  "hasta": "30/11/2026"
  },
  "base": {
-  "llamadas": 73,
+  "llamadas": 63,
   "asesores": 21
  },
- "titular": "El cierre sigue siendo el gran hueco: 48 llamadas sin encuesta, 34 sin cierres parciales y 26 sin día y hora. Persisten datos sin verificar (convalidación, rankings, importes). Lo bueno: cinco asesores ya dejan el seguimiento con día y hora.",
+ "titular": "El cierre sigue siendo el hueco principal: 47 llamadas sin encuesta, 34 sin cierres parciales y 25 sin día y hora; ante «enero» o «estoy comparando» se insiste con la fecha del descuento sin indagar. Lo bueno: seis asesores ya dejan el seguimiento con día y hora.",
  "items": [
   {
    "tipo": "mala_practica",
-   "titulo": "Llamadas cortadas o cerradas de golpe",
-   "queVimos": "Calidad sigue marcando llamadas que terminan sin completar la atención: cortes intencionales, interrupciones o despedidas sin protocolo, incluso cuando el prospecto aún tenía dudas.",
-   "veces": "12 llamadas · 11 asesores · 4.ª semana seguida",
+   "titulo": "Llamadas cortadas o cerradas antes de tiempo",
+   "queVimos": "Calidad sigue marcando llamadas que terminan sin completar la atención: interrupciones, cortes o despedidas sin protocolo cuando el prospecto aún tenía dudas.",
+   "veces": "12 llamadas · 10 asesores · 5.ª semana seguida",
    "asesores": [
     "Ana Maria Padilla Parra",
     "Angelo Jaime Franco Sarmiento",
     "Betsabeth Alexandra Rojas Palacios",
-    "Diana Carol Taipe Rojas",
-    "Edward Nelson Gonzales Villaneda",
-    "Jean Carlos Espinoza Atoc",
-    "Jimena del Rosario Vera Osores",
     "Justyn Flores Solano",
+    "Maria Alejandra Pino Contreras",
     "Melissa Leslie Fernadez Avalos",
+    "Milagros Torres Santos",
     "Orlando Jesus Pintado Sandoval",
-    "Raul Aaron Manuel Ipanaque Escobar"
+    "Raul Aaron Manuel Ipanaque Escobar",
+    "Ruth Alexandra Mauricio Verde"
    ],
-   "ejemplo": "«Evita finalizar intencionalmente la llamada. Mantén la comunicación hasta completar adecuadamente la atención» (calidad, 25/11/2026).",
-   "porQueImporta": "Una llamada cortada no solo pierde la venta: deja una mala experiencia que el prospecto recuerda cuando otro asesor lo vuelve a llamar.",
-   "accion": "Toda llamada se cierra con protocolo aunque no avance: «Gracias por tu tiempo, [nombre]. Te saluda [tu nombre] de la Unidad CIE; te dejo todo por WhatsApp y te paso a una breve encuesta».",
-   "tecnica": null
+   "ejemplo": "«Evita interrumpir o finalizar la comunicación antes de completar la atención del prospecto. Mantén el control de la interacción» (calidad, 30/11/2026).",
+   "porQueImporta": "Una llamada cortada pierde la venta y deja una mala experiencia que el prospecto recuerda cuando otro asesor lo vuelve a llamar.",
+   "accion": "Antes de despedirse, preguntar «¿Te queda alguna duda sobre tu evaluación o lo que sigue?» y cerrar siempre con protocolo: nombre, Unidad CIE, WhatsApp y encuesta.",
+   "tecnica": "tec_16"
   },
   {
    "tipo": "mala_practica",
-   "titulo": "Información sin verificar: convalidación, rankings y condiciones",
-   "queVimos": "Se aseguran cursos, ciclos o porcentajes de convalidación sin la evaluación de sílabos, se citan rankings o acreditaciones sin confirmar que estén vigentes y se dan importes o condiciones de descuento que luego se corrigen.",
-   "veces": "17 llamadas · 11 asesores · 3.ª semana seguida",
+   "titulo": "Información sin validar o que confunde",
+   "queVimos": "Se aseguran porcentajes o ciclos de convalidación antes de la evaluación, se citan rankings sin confirmar que estén vigentes, se corrigen importes en plena llamada y se responden especialidades, prácticas o convenios con datos imprecisos.",
+   "veces": "15 llamadas · 11 asesores · 4.ª semana seguida",
    "asesores": [
+    "Betsabeth Alexandra Rojas Palacios",
     "Cecilia Esther Aliaga Lapa",
     "Edward Nelson Gonzales Villaneda",
     "Jean Carlos Espinoza Atoc",
@@ -47,44 +47,42 @@
     "Justyn Flores Solano",
     "Lisette Valeria Blanco Chuco",
     "Maria Alejandra Pino Contreras",
-    "Melissa Leslie Fernadez Avalos",
-    "Milagros Torres Santos",
+    "Orlando Jesus Pintado Sandoval",
     "Patricia Roxana Mercado Zacarias"
    ],
-   "ejemplo": "«Evita asegurar porcentajes o tiempos de convalidación antes de la evaluación formal de los documentos» (calidad, 27/11/2026).",
-   "porQueImporta": "Un dato que se corrige en la misma llamada o que no se cumple después rompe la confianza de la familia y genera reclamos en la matrícula.",
-   "accion": "Convalidación siempre como «simulación referencial: el resultado lo da la evaluación de tus sílabos». Importes y condiciones solo desde la Biblioteca de Mensajes, nunca de memoria.",
+   "ejemplo": "«Cuando consulte sobre especialidades, brinda información clara, concreta y validada, evitando explicaciones que puedan generar confusión» (calidad, 30/11/2026).",
+   "porQueImporta": "Un dato que se corrige o no se cumple rompe la confianza de la familia y genera reclamos en la matrícula.",
+   "accion": "Responder solo con la ficha de la carrera y la Biblioteca de Mensajes; convalidación como «el resultado lo da la evaluación de tus sílabos». Si no está validado: «Te lo envío por escrito con el dato oficial ahora mismo».",
    "tecnica": null
   },
   {
    "tipo": "mala_practica",
-   "titulo": "Descuento por delante y objeción sin indagar",
-   "queVimos": "Se ofrece el descuento o se insiste en que se pierde el beneficio antes de saber si hay una barrera económica, y cuando el prospecto dice «lo converso» o «empiezo en enero» no se pregunta qué lo frena.",
-   "veces": "16 llamadas · 12 asesores · 4.ª semana seguida",
+   "titulo": "Fecha del descuento por delante, objeción sin indagar",
+   "queVimos": "Cuando el prospecto dice «empiezo en enero», «estoy comparando» o «lo converso», se insiste en la vigencia del descuento antes de preguntar qué lo frena.",
+   "veces": "12 llamadas · 11 asesores · 5.ª semana seguida",
    "asesores": [
     "Ana Maria Padilla Parra",
-    "Angelo Jaime Franco Sarmiento",
     "Betsabeth Alexandra Rojas Palacios",
     "Diana Carol Taipe Rojas",
     "Edward Nelson Gonzales Villaneda",
     "Jean Carlos Espinoza Atoc",
-    "Jimena del Rosario Vera Osores",
     "Jorge Luis Valencia Cardenas",
+    "Justyn Flores Solano",
     "Lisette Valeria Blanco Chuco",
     "Maria Alejandra Pino Contreras",
-    "Raul Aaron Manuel Ipanaque Escobar",
+    "Melissa Leslie Fernadez Avalos",
     "Patricia Roxana Mercado Zacarias"
    ],
-   "ejemplo": "«Comunicaste el beneficio del 25% sin que [la prospecta] manifestara dificultades para asumir los costos» (calidad, 25/11/2026).",
-   "porQueImporta": "El descuento usado como primer argumento pierde fuerza para cerrar y no resuelve lo que de verdad frena la decisión (tiempo, pareja, documentos).",
-   "accion": "Antes del descuento, preguntar: «¿Qué es lo que más te hace dudar para empezar ahora?». Resolver eso, motivar con Ciclo Nexus o Taller de Excel y recién usar el descuento vigente para decidir hoy.",
+   "ejemplo": "«Cuando el prospecto indique que desea iniciar en enero, explora sus motivos y necesidades antes de insistir en la vigencia del descuento» (calidad, 30/11/2026).",
+   "porQueImporta": "La fecha límite sola suena a presión; si no se resuelve lo que de verdad frena (tiempo, pareja, otra universidad), el prospecto se enfría.",
+   "accion": "Primero «¿Qué te hace preferir enero?» o «¿Qué estás comparando entre una y otra?»; resolver eso, recordar que las clases inician en marzo y recién usar descuentos, Ciclo Nexus y Taller de Excel para decidir hoy.",
    "tecnica": "tec_14"
   },
   {
    "tipo": "mala_costumbre",
    "titulo": "Pasos que se saltan: presentación, cierres parciales, fecha y encuesta",
-   "queVimos": "La presentación sigue sin nombre o sin Unidad CIE, la información se entrega en bloque sin cierres parciales, el seguimiento queda «para enero» o «para otra llamada» y la encuesta no se ofrece.",
-   "veces": "52 llamadas sin presentación completa o sin usar el nombre · 48 sin encuesta · 34 sin cierres parciales · 26 sin día y hora · 21 asesores · 29.ª semana seguida (presentación: 24.ª)",
+   "queVimos": "La presentación sigue sin nombre o sin Unidad CIE, la información se entrega en bloque sin cierres parciales, el seguimiento queda sin día y hora y la encuesta no se ofrece.",
+   "veces": "50 llamadas sin presentación completa o sin usar el nombre · 47 sin encuesta · 34 sin cierres parciales · 25 sin día y hora · 21 asesores · 30.ª semana seguida (presentación: 25.ª)",
    "asesores": [
     "Ana Maria Padilla Parra",
     "Angelo Jaime Franco Sarmiento",
@@ -108,60 +106,74 @@
     "Raul Aaron Manuel Ipanaque Escobar",
     "Ruth Alexandra Mauricio Verde"
    ],
-   "ejemplo": "«Cuando preguntaste si tenía alguna consulta adicional, la conversación quedó abierta y finalmente terminaste coordinando una nueva llamada» (calidad, 26/11/2026).",
-   "porQueImporta": "Son los pasos que más puntaje restan en cada evaluación y los que dejan enfriar al prospecto entre una llamada y otra.",
-   "accion": "Una pregunta de avance después de cada bloque («¿Qué te parece esta modalidad para tus tiempos?») y cerrar con «¿La rindes hoy en la noche o mañana temprano?». Presentación: «Hola, [nombre], te saluda [tu nombre] de la Unidad CIE de la Universidad Continental».",
+   "ejemplo": "«Recuerda iniciar indicando tu nombre y la Universidad Continental. Esto permite generar una presentación completa y transmitir mayor seguridad» (calidad, 30/11/2026).",
+   "porQueImporta": "Son los pasos que más puntos restan en la pauta y los más fáciles de corregir: dependen de una frase, no de experiencia.",
+   "accion": "Presentación: «Hola, [nombre], te saluda [tu nombre] de la Unidad CIE de la Universidad Continental». Un cierre parcial por bloque («¿Esto te sirve para tus horarios?») y final con «¿La rindes hoy en la noche o mañana temprano?».",
    "tecnica": "tec_10"
+  },
+  {
+   "tipo": "mala_practica",
+   "titulo": "Trato con exceso de confianza",
+   "queVimos": "Calidad observó expresiones demasiado familiares con la prospecta durante la llamada, que restan seriedad a una decisión de inversión.",
+   "veces": "1 llamada · 1 asesor",
+   "asesores": [
+    "Betsabeth Alexandra Rojas Palacios"
+   ],
+   "ejemplo": "«Utiliza un lenguaje profesional durante toda la conversación, evitando expresiones de excesiva confianza» (calidad, 30/11/2026).",
+   "porQueImporta": "La calidez se transmite con el nombre y el reconocimiento, no con apodos; un trato muy familiar puede incomodar y debilita la autoridad del asesor al cerrar.",
+   "accion": "Reemplazar apodos por el nombre del prospecto y frases como «Me alegra que tengas todo claro para dar este paso». Repasarlo en el briefing como regla de todo el equipo.",
+   "tecnica": null
   },
   {
    "tipo": "buena_practica",
    "titulo": "Seguimiento cerrado con día y hora",
-   "queVimos": "Cuando el prospecto no decidió en la llamada, el asesor dejó acordada una hora concreta y la información por WhatsApp, en lugar de un «te llamo luego».",
-   "veces": "5 llamadas · Jorge (25/11), Edward (25/11), Melissa (26/11), Jimena (26/11) y Diana (27/11)",
+   "queVimos": "Varias llamadas terminaron con un compromiso concreto de hora en lugar de «te escribo luego», y con la información confirmada por WhatsApp.",
+   "veces": "8 llamadas · 2.ª semana seguida · Melissa (24/11 y 26/11), Jorge (25/11), Edward (25/11 y 26/11), María Alejandra (26/11), Jimena (26/11) y Diana (27/11)",
    "asesores": [
+    "Melissa Leslie Fernadez Avalos",
     "Jorge Luis Valencia Cardenas",
     "Edward Nelson Gonzales Villaneda",
-    "Melissa Leslie Fernadez Avalos",
+    "Maria Alejandra Pino Contreras",
     "Jimena del Rosario Vera Osores",
     "Diana Carol Taipe Rojas"
    ],
-   "ejemplo": "«Conseguiste establecer un compromiso de seguimiento para el día siguiente a las 5:00 p. m. Además, confirmaste el envío de la información por WhatsApp» (calidad, 26/11/2026).",
-   "porQueImporta": "Un siguiente paso con hora mantiene caliente la oportunidad y es el ítem de cierre que más falta en el resto del equipo.",
-   "accion": "Usarlo como modelo en el briefing: «¿Te parece mañana a las 5 p. m. para que la rindas conmigo en línea?»; mejor aún si el paso acordado es la evaluación de admisión y no otra llamada.",
+   "ejemplo": "«Lograste concretar un seguimiento para el día siguiente a las 10:00 a. m., asegurando continuidad en la gestión» (calidad, 26/11/2026).",
+   "porQueImporta": "Un día y una hora acordados convierten el seguimiento en un compromiso y sube la tasa de contacto en la segunda llamada.",
+   "accion": "Usarlo de modelo, con un paso más: que lo agendado sea la evaluación de admisión. «¿La rindes mañana a las 10 conmigo en línea?».",
    "tecnica": "tec_16"
   },
   {
    "tipo": "buena_practica",
    "titulo": "Una alternativa concreta para la barrera",
-   "queVimos": "Ante una barrera real (documentos antiguos, miedo a lo digital, mala conexión) el asesor propuso una salida concreta en la misma llamada: evaluación por experiencia laboral, Ciclo Nexus o un momento y medio alternativo para la evaluación.",
-   "veces": "3 llamadas · María Alejandra (24/11), Ruth (25/11) y Jean Carlos (27/11)",
+   "queVimos": "Ante una barrera real (manejo digital, sílabos antiguos, documentos en otra ciudad) se ofreció una salida concreta en la misma llamada.",
+   "veces": "4 llamadas · María Alejandra (24/11), Ruth (25/11) y Jean Carlos (26/11 y 27/11)",
    "asesores": [
     "Maria Alejandra Pino Contreras",
     "Ruth Alexandra Mauricio Verde",
     "Jean Carlos Espinoza Atoc"
    ],
    "ejemplo": "«Identificaste una preocupación importante de la prospecto relacionada con el manejo de herramientas digitales y presentaste el ciclo Nexus como una alternativa para facilitar su adaptación» (calidad, 24/11/2026).",
-   "porQueImporta": "Responder la barrera con una solución (no con un descuento) mantiene el avance y deja lista la evaluación de admisión.",
-   "accion": "Antes de ofrecer beneficios, nombrar la barrera con las palabras del cliente y responder con la alternativa que la resuelve; validar con «¿eso te ayudaría?».",
+   "porQueImporta": "Resolver la barrera con algo concreto vale más que cualquier descuento: quita la razón para postergar.",
+   "accion": "Nombrar la barrera con las palabras del cliente, ofrecer la alternativa que la resuelve y validar: «¿Eso te ayudaría a empezar ya?».",
    "tecnica": "tec_08"
   },
   {
    "tipo": "nueva_tecnica",
    "titulo": "Segunda oportunidad en la misma llamada",
-   "queVimos": "Al conversar con la prospecta, el asesor detectó que su hermana también estaba interesada en otra carrera y orientó a ambas en la misma atención, con WhatsApp para las dos.",
+   "queVimos": "Al indagar, se detectó que un familiar del prospecto también quería estudiar y se abrió una nueva atención.",
    "veces": "1 llamada · Jimena (27/11)",
    "asesores": [
     "Jimena del Rosario Vera Osores"
    ],
    "ejemplo": "«Identificaste una oportunidad adicional de atención al conocer el interés de su hermana por Psicología» (calidad, 27/11/2026).",
-   "porQueImporta": "Un referido que llega dentro de la llamada ya trae confianza ganada y no cuesta un lead nuevo.",
-   "accion": "Al cerrar la indagación, preguntar: «¿Alguien más en tu casa o tu trabajo está pensando en estudiar?». Registrar al referido en el CRM y atenderlo con su propia indagación.",
+   "porQueImporta": "Un referido que llega por un familiar ya confía en la universidad: es un lead caliente sin costo.",
+   "accion": "Al cerrar la indagación: «¿Alguien más en tu casa o tu trabajo está pensando en estudiar?». Registrar al referido en el CRM y atenderlo con su propia indagación.",
    "tecnica": null
   }
  ],
  "acciones": [
-  "Uno a uno con quienes cortaron llamadas: toda atención termina con protocolo (nombre, Unidad CIE, WhatsApp y encuesta) aunque no avance.",
-  "Cero datos de memoria: convalidación como simulación referencial e importes y condiciones solo desde la Biblioteca de Mensajes.",
-  "Antes del descuento, preguntar qué frena; cerrar cada bloque con un cierre parcial y terminar con «¿la rindes hoy o mañana?» o un seguimiento con día y hora."
+  "Briefing de cierre: nadie cuelga sin preguntar «¿te queda alguna duda?» y sin protocolo completo (nombre, Unidad CIE, WhatsApp y encuesta).",
+  "Ante «enero», «comparo» o «lo converso»: primero preguntar qué frena, resolverlo y recién usar descuentos, Nexus y Excel para decidir hoy, con cierre parcial.",
+  "Cero datos de memoria: especialidades, prácticas, convenios y convalidación solo desde la ficha de la carrera y la Biblioteca."
  ]
 }
