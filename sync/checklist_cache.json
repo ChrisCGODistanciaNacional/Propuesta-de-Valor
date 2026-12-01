@@ -27142,5 +27142,395 @@
     "evidencia": null
    }
   }
+ },
+ "03216e95407e": {
+  "asesor": "Judith Rocio Vila Incaroca",
+  "fecha": "30/11/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "pendiente",
+    "evidencia": "Recuerda iniciar indicando tu nombre y mencionando Universidad Continental."
+   },
+   "paso1_2": {
+    "estado": "ok",
+    "evidencia": "Validas su interés por iniciar sus estudios en marzo."
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "ok",
+    "evidencia": "Retomas el contacto y validas su interés por iniciar en marzo."
+   },
+   "paso2_1": {
+    "estado": "ok",
+    "evidencia": "Identificas que trabaja como docente y debe confirmar sus horarios."
+   },
+   "paso2_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_3": {
+    "estado": "ok",
+    "evidencia": "Necesita confirmar sus horarios laborales antes de elegir la modalidad."
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "pendiente",
+    "evidencia": "Incorpora cierres parciales para validar su avance hacia la matrícula."
+   },
+   "paso3_5": {
+    "estado": "pendiente",
+    "evidencia": "Ante objeción económica, primero explora la dificultad y la capacidad de pago."
+   },
+   "paso3_6": {
+    "estado": "pendiente",
+    "evidencia": "Incorpora cierres parciales para validar el avance de la prospecto."
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Cumple el protocolo de cierre mencionando tu nombre y Unidad CIE."
+   },
+   "paso4_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   }
+  }
+ },
+ "2eb22cdeabb1": {
+  "asesor": "Angelo Jaime Franco Sarmiento",
+  "fecha": "30/11/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "ok",
+    "evidencia": "Te identificaste correctamente al iniciar la llamada."
+   },
+   "paso1_2": {
+    "estado": "ok",
+    "evidencia": "Validaste los datos de su interés académico."
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_1": {
+    "estado": "ok",
+    "evidencia": "Trabaja en el sector público y debe compatibilizar trabajo y estudios."
+   },
+   "paso2_2": {
+    "estado": "pendiente",
+    "evidencia": "Profundiza en sus motivaciones y objetivos personales y profesionales."
+   },
+   "paso2_3": {
+    "estado": "ok",
+    "evidencia": "Necesita compatibilizar sus responsabilidades laborales con sus estudios."
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "pendiente",
+    "evidencia": "Incorpora cierres parciales para conocer su interés y disposición de inscripción."
+   },
+   "paso3_5": {
+    "estado": "ok",
+    "evidencia": "Resolviste dudas sobre documentos pendientes y el certificado de estudios."
+   },
+   "paso3_6": {
+    "estado": "pendiente",
+    "evidencia": "No te limites a resolver consultas; incorpora cierres parciales."
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Recuerda mencionar tu nombre y Unidad CIE al cerrar."
+   },
+   "paso4_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   }
+  }
+ },
+ "86603abc3aab": {
+  "asesor": "Orlando Jesus Pintado Sandoval",
+  "fecha": "30/11/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "pendiente",
+    "evidencia": "Recuerda iniciar identificándote con tu nombre y la Universidad Continental."
+   },
+   "paso1_2": {
+    "estado": "ok",
+    "evidencia": "Validaste su interés por Ingeniería Industrial."
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "ok",
+    "evidencia": "Confirmaste su carrera de interés y su modalidad de estudios."
+   },
+   "paso2_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_2": {
+    "estado": "pendiente",
+    "evidencia": "Profundiza en sus expectativas académicas y conéctalas con sus objetivos."
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "ok",
+    "evidencia": "Presentaste intercambios, clases espejo y doble grado."
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "ok",
+    "evidencia": "Brindaste alternativas ante su dificultad con el certificado de secundaria."
+   },
+   "paso3_6": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_4": {
+    "estado": "pendiente",
+    "evidencia": "Asegura que tenga claridad sobre la continuidad de su atención."
+   }
+  }
+ },
+ "76e1ee7d6295": {
+  "asesor": "Jean Carlos Espinoza Atoc",
+  "fecha": "01/12/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "pendiente",
+    "evidencia": "Preséntate con tu nombre además de la universidad."
+   },
+   "paso1_2": {
+    "estado": "ok",
+    "evidencia": "Validaste su nombre, su interés y la modalidad."
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "ok",
+    "evidencia": "Validaste su interés y la modalidad."
+   },
+   "paso2_1": {
+    "estado": "ok",
+    "evidencia": "Preguntaste en qué trabaja y conectaste la carrera con su experiencia en minería."
+   },
+   "paso2_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "pendiente",
+    "evidencia": "Si pide conocer más de las carreras, profundiza antes de pasar a admisión."
+   },
+   "paso3_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "ok",
+    "evidencia": "Hiciste varios cierres parciales para medir su interés."
+   },
+   "paso3_5": {
+    "estado": "pendiente",
+    "evidencia": "Si dice que quiere analizarlo, pregunta qué le genera duda."
+   },
+   "paso3_6": {
+    "estado": "ok",
+    "evidencia": "Hiciste varios cierres parciales para medir su interés."
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Despídete con tu nombre y la universidad."
+   },
+   "paso4_4": {
+    "estado": "pendiente",
+    "evidencia": "Acuerda fecha y hora concretas para el seguimiento."
+   }
+  }
+ },
+ "503e54e647a6": {
+  "asesor": "Ruth Alexandra Mauricio Verde",
+  "fecha": "30/11/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_2": {
+    "estado": "ok",
+    "evidencia": "Validaste el nombre y la carrera de interés."
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "ok",
+    "evidencia": "Validaste el nombre y la carrera de interés desde el inicio."
+   },
+   "paso2_1": {
+    "estado": "ok",
+    "evidencia": "Identificaste que Frank desea retomar sus estudios de Psicología."
+   },
+   "paso2_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_3": {
+    "estado": "ok",
+    "evidencia": "Cuenta con estudios previos hasta cuarto ciclo."
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "pendiente",
+    "evidencia": "Complementa con al menos dos diferenciales académicos de la propuesta de valor."
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_6": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_4": {
+    "estado": "ok",
+    "evidencia": "Lograste continuidad de la comunicación mediante WhatsApp."
+   }
+  }
  }
 }
