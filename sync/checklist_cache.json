@@ -27532,5 +27532,1331 @@
     "evidencia": "Lograste continuidad de la comunicación mediante WhatsApp."
    }
   }
+ },
+ "90b3e650e4dd": {
+  "asesor": "Diana Carol Taipe Rojas",
+  "fecha": "02/12/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "ok",
+    "evidencia": "Te presentaste correctamente al iniciar la llamada."
+   },
+   "paso1_2": {
+    "estado": "pendiente",
+    "evidencia": "Procura utilizar el nombre de la prospecto al menos dos veces."
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "ok",
+    "evidencia": "Confirmaste que solicitó información sobre Derecho en modalidad distancia."
+   },
+   "paso2_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "ok",
+    "evidencia": "Explicaste la modalidad y atendiste consultas sobre duración de la carrera y título."
+   },
+   "paso3_2": {
+    "estado": "ok",
+    "evidencia": "Presentaste los diferenciales de la universidad."
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "pendiente",
+    "evidencia": "Si necesita tiempo, profundiza en el motivo; evita centrarte solo en el descuento."
+   },
+   "paso3_6": {
+    "estado": "pendiente",
+    "evidencia": "Procura que la prospecto comprenda todos los detalles antes de avanzar."
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "ok",
+    "evidencia": "Gestionaste el envío de información mediante tu número corporativo."
+   },
+   "paso4_4": {
+    "estado": "pendiente",
+    "evidencia": "Asegúrate de concretar fecha y hora específica para el seguimiento."
+   }
+  }
+ },
+ "9c39ad09c336": {
+  "asesor": "Judith Rocio Vila Incaroca",
+  "fecha": "01/12/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "pendiente",
+    "evidencia": "Recuerda presentarte desde el inicio con tu nombre y Universidad Continental."
+   },
+   "paso1_2": {
+    "estado": "ok",
+    "evidencia": "Confirmas interés en Psicología y utilizas el nombre de la prospecto."
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "ok",
+    "evidencia": "Confirmas interés en Psicología y validas disposición para iniciar admisión."
+   },
+   "paso2_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "ok",
+    "evidencia": "Presentas diferenciales: clases grabadas, ciclos de verano y flexibilidad académica."
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "pendiente",
+    "evidencia": "Si debe conversar con su esposo, profundiza en sus dudas y qué información necesita."
+   },
+   "paso3_6": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "ok",
+    "evidencia": "Utilizas WhatsApp para la continuidad y cumples el protocolo de cierre."
+   },
+   "paso4_4": {
+    "estado": "ok",
+    "evidencia": "Acuerdas un horario para retomar el contacto."
+   }
+  }
+ },
+ "22ce70a89534": {
+  "asesor": "Ana Maria Padilla Parra",
+  "fecha": "01/12/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "pendiente",
+    "evidencia": "Recuerda presentarte desde el inicio con tu nombre y Universidad Continental."
+   },
+   "paso1_2": {
+    "estado": "ok",
+    "evidencia": "Validas interés en Derecho y utilizas el nombre del prospecto."
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "ok",
+    "evidencia": "Validas interés en Derecho, primera carrera y modalidad deseada."
+   },
+   "paso2_1": {
+    "estado": "pendiente",
+    "evidencia": "Identificas trabajo minero por turnos; continúa profundizando en sus condiciones laborales."
+   },
+   "paso2_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_3": {
+    "estado": "ok",
+    "evidencia": "Brindas alternativas ante la dificultad de compatibilizar horarios laborales con clases."
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "ok",
+    "evidencia": "Presentas la modalidad virtual: clases en vivo y grabaciones en el portal."
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "ok",
+    "evidencia": "Atiendes consultas sobre flexibilidad y costos y brindas alternativas por horarios."
+   },
+   "paso3_6": {
+    "estado": "pendiente",
+    "evidencia": "Fortalece los cierres parciales para generar compromisos concretos."
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Recuerda cumplir el protocolo de cierre mencionando tu nombre."
+   },
+   "paso4_4": {
+    "estado": "pendiente",
+    "evidencia": "Busca establecer un siguiente paso para mantener activa la oportunidad."
+   }
+  }
+ },
+ "ec4ab6c2c232": {
+  "asesor": "Milagros Torres Santos",
+  "fecha": "02/12/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "pendiente",
+    "evidencia": "Recuerda presentarte desde el inicio; comunicas tu nombre recién en el minuto 6:16."
+   },
+   "paso1_2": {
+    "estado": "ok",
+    "evidencia": "Identificas su interés por Administración y utilizas el nombre del prospecto."
+   },
+   "paso1_3": {
+    "estado": "ok",
+    "evidencia": "Destaca la presentación de la propuesta de valor de la modalidad Distancia."
+   },
+   "paso1_4": {
+    "estado": "ok",
+    "evidencia": "Confirmas la solicitud e interés por Administración en modalidad Distancia."
+   },
+   "paso2_1": {
+    "estado": "pendiente",
+    "evidencia": "Profundiza en las motivaciones por las que desea cambiar de carrera."
+   },
+   "paso2_2": {
+    "estado": "pendiente",
+    "evidencia": "Aprovecha su interés por Gastronomía para profundizar en sus objetivos de emprendimiento."
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "ok",
+    "evidencia": "Explicas bloques, clases en vivo y grabadas, flexibilidad, inglés y electivos."
+   },
+   "paso3_3": {
+    "estado": "ok",
+    "evidencia": "Presentas certificaciones progresivas, idioma inglés y cursos electivos."
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_6": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Recuerda despedirte con tu nombre y el de la Unidad CIE."
+   },
+   "paso4_4": {
+    "estado": "pendiente",
+    "evidencia": "Confirma una hora específica; propone 9:00 o 10:00 y no se concreta."
+   }
+  }
+ },
+ "88111e9ec8d2": {
+  "asesor": "Milagros Torres Santos",
+  "fecha": "01/12/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "pendiente",
+    "evidencia": "Recuerda iniciar cada llamada indicando tu nombre y Universidad Continental."
+   },
+   "paso1_2": {
+    "estado": "ok",
+    "evidencia": "Utilizas el nombre de la prospecto, favoreciendo una interacción cercana."
+   },
+   "paso1_3": {
+    "estado": "pendiente",
+    "evidencia": "Presenta al menos dos diferenciales de la propuesta de valor de Universidad Continental."
+   },
+   "paso1_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "pendiente",
+    "evidencia": "Presenta al menos dos diferenciales de la propuesta de valor."
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "pendiente",
+    "evidencia": "Ante la objeción económica, explora primero la dificultad y plantea alternativas."
+   },
+   "paso3_6": {
+    "estado": "pendiente",
+    "evidencia": "Incorpora cierres parciales para validar su disposición a avanzar."
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Asegúrate de cumplir el protocolo de cierre mencionando tu nombre."
+   },
+   "paso4_4": {
+    "estado": "ok",
+    "evidencia": "Estableces un compromiso de seguimiento para las 3:00 a 4:00 p. m."
+   }
+  }
+ },
+ "9beda9f2e1dd": {
+  "asesor": "Edward Nelson Gonzales Villaneda",
+  "fecha": "02/12/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "ok",
+    "evidencia": "Te presentaste indicando tu nombre y el de la Universidad Continental."
+   },
+   "paso1_2": {
+    "estado": "pendiente",
+    "evidencia": "Procura dirigirte al prospecto por su nombre al menos dos veces."
+   },
+   "paso1_3": {
+    "estado": "pendiente",
+    "evidencia": "Fortalece la presentación de la propuesta de valor con dos diferenciales."
+   },
+   "paso1_4": {
+    "estado": "ok",
+    "evidencia": "Confirmaste la carrera de interés e indagaste su disponibilidad."
+   },
+   "paso2_1": {
+    "estado": "ok",
+    "evidencia": "Indagaste los motivos por los que busca iniciar en enero."
+   },
+   "paso2_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_3": {
+    "estado": "ok",
+    "evidencia": "Identificaste que horarios y situación económica familiar influyen en su decisión."
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "pendiente",
+    "evidencia": "Menciona al menos dos diferenciales concretos de la universidad."
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "pendiente",
+    "evidencia": "No te limites a aceptar que desea esperar a enero; trabaja la objeción."
+   },
+   "paso3_6": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "ok",
+    "evidencia": "Enviaste información por WhatsApp y te comunicaste como su asesor asignado."
+   },
+   "paso4_4": {
+    "estado": "pendiente",
+    "evidencia": "Busca un compromiso que facilite la continuidad del proceso."
+   }
+  }
+ },
+ "9ab79af7986c": {
+  "asesor": "Edward Nelson Gonzales Villaneda",
+  "fecha": "02/12/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "ok",
+    "evidencia": "Te identificas con tu nombre y Universidad Continental."
+   },
+   "paso1_2": {
+    "estado": "ok",
+    "evidencia": "Utilizas el nombre del prospecto e identificas su interés por Psicología."
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "ok",
+    "evidencia": "Confirmas la solicitud de información e interés por Psicología."
+   },
+   "paso2_1": {
+    "estado": "pendiente",
+    "evidencia": "Fortalece la indagación sobre motivaciones y situación laboral."
+   },
+   "paso2_2": {
+    "estado": "pendiente",
+    "evidencia": "Profundiza en sus objetivos profesionales para personalizar la propuesta."
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "ok",
+    "evidencia": "Presentas clases en vivo y grabadas, flexibilidad e interacción con docentes."
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "pendiente",
+    "evidencia": "Atiendes su preocupación por la edad; fortalece el manejo de la objeción económica."
+   },
+   "paso3_6": {
+    "estado": "ok",
+    "evidencia": "Validas si la información brindada quedó clara."
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "ok",
+    "evidencia": "Te despides mencionando tu nombre y envías información por WhatsApp corporativo."
+   },
+   "paso4_4": {
+    "estado": "pendiente",
+    "evidencia": "Establece fecha y hora específica; pidió contacto la siguiente semana sin compromiso puntual."
+   }
+  }
+ },
+ "a919338fdfc1": {
+  "asesor": "Jimena del Rosario Vera Osores",
+  "fecha": "01/12/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "pendiente",
+    "evidencia": "Refuerza la presentación inicial para que la identificación sea clara y completa."
+   },
+   "paso1_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "ok",
+    "evidencia": "Confirmaste su solicitud y preguntaste por su situación académica e intereses."
+   },
+   "paso2_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_6": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Asegúrate de una despedida formal mencionando tu nombre y la Unidad CIE."
+   },
+   "paso4_4": {
+    "estado": "pendiente",
+    "evidencia": "Refuerza el seguimiento estableciendo fecha y hora concreta para retomar contacto."
+   }
+  }
+ },
+ "5437a12c862b": {
+  "asesor": "Patricia Roxana Mercado Zacarias",
+  "fecha": "01/12/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "pendiente",
+    "evidencia": "Recuerda presentarte desde el inicio con tu nombre y Universidad Continental."
+   },
+   "paso1_2": {
+    "estado": "ok",
+    "evidencia": "Confirmas interés por Administración y Gestión Pública y utilizas su nombre."
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "ok",
+    "evidencia": "Retomas el motivo de contacto y confirmas su interés por la carrera."
+   },
+   "paso2_1": {
+    "estado": "ok",
+    "evidencia": "Indagas sobre su situación laboral y económica."
+   },
+   "paso2_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_3": {
+    "estado": "ok",
+    "evidencia": "Identificas la limitación económica de la prospecto."
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "ok",
+    "evidencia": "Presentas diferenciales: clases grabadas, flexibilidad horaria y comunicación con docentes."
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "ok",
+    "evidencia": "Ante su limitación económica planteas pagar primero S/100 de admisión."
+   },
+   "paso3_6": {
+    "estado": "pendiente",
+    "evidencia": "Recuerda realizar al menos dos cierres parciales hacia la decisión."
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Recuerda el protocolo de despedida mencionando tu nombre y Unidad CIE."
+   },
+   "paso4_4": {
+    "estado": "pendiente",
+    "evidencia": "Finaliza confirmando acuerdos y próximos pasos; explora alternativas de seguimiento."
+   }
+  }
+ },
+ "19a3c83c3242": {
+  "asesor": "Maria Alejandra Pino Contreras",
+  "fecha": "02/12/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "ok",
+    "evidencia": "Te identificaste como asesora de la Universidad Continental."
+   },
+   "paso1_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "pendiente",
+    "evidencia": "Continúa fortaleciendo la validación de datos del prospecto y de la modalidad."
+   },
+   "paso2_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "ok",
+    "evidencia": "Atendiste dudas sobre la evaluación y diste alternativa ante falta de constancia."
+   },
+   "paso3_6": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Completa la despedida mencionando tu nombre y la Unidad CIE."
+   },
+   "paso4_4": {
+    "estado": "ok",
+    "evidencia": "Coordinaste la continuidad de la comunicación por WhatsApp."
+   }
+  }
+ },
+ "655456ec1c6c": {
+  "asesor": "Angelo Jaime Franco Sarmiento",
+  "fecha": "02/12/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "ok",
+    "evidencia": "Realizaste la presentación identificándote como representante de Universidad Continental."
+   },
+   "paso1_2": {
+    "estado": "pendiente",
+    "evidencia": "Dirígete correctamente al prospecto por su nombre; evita confundir sus datos."
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_3": {
+    "estado": "ok",
+    "evidencia": "Identificaste que la principal dificultad de la prospecto era económica."
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "ok",
+    "evidencia": "Explicaste modalidad virtual, clases en vivo y grabadas y ciclo Nexus."
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "pendiente",
+    "evidencia": "Relaciona los beneficios académicos con sus necesidades específicas."
+   },
+   "paso3_5": {
+    "estado": "pendiente",
+    "evidencia": "Ante la dificultad económica, profundiza en la capacidad de pago y plantea alternativas."
+   },
+   "paso3_6": {
+    "estado": "pendiente",
+    "evidencia": "Fortalece tus cierres parciales para obtener compromisos concretos."
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Completa la despedida mencionando tu nombre y la Unidad CIE."
+   },
+   "paso4_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   }
+  }
+ },
+ "8d05ae5438b0": {
+  "asesor": "Melissa Leslie Fernadez Avalos",
+  "fecha": "02/12/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "ok",
+    "evidencia": "Lograste presentarte e identificar a la prospecto."
+   },
+   "paso1_2": {
+    "estado": "ok",
+    "evidencia": "Identificas su interés en Ingeniería Ambiental y utilizas su nombre."
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "ok",
+    "evidencia": "Identificas su interés en la carrera y confirmas su solicitud de información."
+   },
+   "paso2_1": {
+    "estado": "ok",
+    "evidencia": "Indagaste las dificultades de tiempo que presenta por motivos laborales."
+   },
+   "paso2_2": {
+    "estado": "ok",
+    "evidencia": "Indagaste sobre sus intereses profesionales."
+   },
+   "paso2_3": {
+    "estado": "ok",
+    "evidencia": "Identificaste dificultades de tiempo por motivos laborales."
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "ok",
+    "evidencia": "Explicaste clases grabadas y acompañamiento del tutor virtual."
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "pendiente",
+    "evidencia": "Relaciona los beneficios académicos con sus necesidades específicas."
+   },
+   "paso3_5": {
+    "estado": "ok",
+    "evidencia": "Ante su preocupación por horarios presentaste alternativas."
+   },
+   "paso3_6": {
+    "estado": "pendiente",
+    "evidencia": "Realiza cierres parciales para conocer su disposición real de avanzar."
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   }
+  }
+ },
+ "2a41929455b3": {
+  "asesor": "Melissa Leslie Fernadez Avalos",
+  "fecha": "01/12/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "ok",
+    "evidencia": "Te presentas indicando tu nombre y Universidad Continental."
+   },
+   "paso1_2": {
+    "estado": "ok",
+    "evidencia": "Validas su interés en Psicología y utilizas el nombre de la prospecto."
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "ok",
+    "evidencia": "Validas su solicitud sobre Psicología y que es su primera carrera."
+   },
+   "paso2_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_2": {
+    "estado": "pendiente",
+    "evidencia": "Continúa profundizando en las necesidades y expectativas de los prospectos."
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "ok",
+    "evidencia": "Presentas la modalidad virtual y el adelanto del curso de herramientas digitales."
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_6": {
+    "estado": "pendiente",
+    "evidencia": "Continúa reforzando los cierres parciales para lograr compromisos concretos."
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Despídete mencionando tu nombre y la Unidad CIE."
+   },
+   "paso4_4": {
+    "estado": "ok",
+    "evidencia": "Estableces seguimiento para el día siguiente entre 4:00 y 5:00 p. m."
+   }
+  }
+ },
+ "b5ae40406077": {
+  "asesor": "Justyn Flores Solano",
+  "fecha": "02/12/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "ok",
+    "evidencia": "Lograste iniciar oportunamente y presentarte."
+   },
+   "paso1_2": {
+    "estado": "ok",
+    "evidencia": "Utilizaste el nombre del prospecto durante la conversación."
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "ok",
+    "evidencia": "Identificaste el interés del prospecto al inicio."
+   },
+   "paso2_1": {
+    "estado": "ok",
+    "evidencia": "Preguntaste por su experiencia laboral."
+   },
+   "paso2_2": {
+    "estado": "ok",
+    "evidencia": "Preguntaste por sus intereses profesionales."
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "ok",
+    "evidencia": "Explicaste los diferenciales de la modalidad virtual."
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "ok",
+    "evidencia": "Abordaste inquietudes sobre el precio y buscaste alternativas."
+   },
+   "paso3_6": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Refuerza la despedida mencionando tu nombre y la Unidad CIE."
+   },
+   "paso4_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   }
+  }
+ },
+ "f55df2b7efaa": {
+  "asesor": "Orlando Jesus Pintado Sandoval",
+  "fecha": "02/12/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "ok",
+    "evidencia": "Te presentaste con tu nombre y mencionando a la Universidad Continental."
+   },
+   "paso1_2": {
+    "estado": "pendiente",
+    "evidencia": "Utiliza el nombre del prospecto al menos dos veces."
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "ok",
+    "evidencia": "Identificaste el motivo de consulta (convalidación) y la carrera de interés."
+   },
+   "paso2_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "ok",
+    "evidencia": "Manejaste su inquietud aclarando que la inscripción no es matrícula definitiva."
+   },
+   "paso3_6": {
+    "estado": "ok",
+    "evidencia": "Propusiste avanzar con el registro y conseguiste su aceptación."
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Asegúrate de despedirte mencionando tu nombre y la Unidad CIE."
+   },
+   "paso4_4": {
+    "estado": "pendiente",
+    "evidencia": "Refuerza el seguimiento con fecha y hora específica para retomar contacto."
+   }
+  }
+ },
+ "12d8f4b0a885": {
+  "asesor": "Jean Carlos Espinoza Atoc",
+  "fecha": "02/12/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "ok",
+    "evidencia": "Te identificas con tu nombre y Universidad Continental."
+   },
+   "paso1_2": {
+    "estado": "ok",
+    "evidencia": "Confirmas su interés por Ingeniería Empresarial y utilizas su nombre."
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "ok",
+    "evidencia": "Confirmas su interés por la carrera y consultas su disponibilidad."
+   },
+   "paso2_1": {
+    "estado": "pendiente",
+    "evidencia": "Fortalece la indagación sobre situación laboral y motivaciones académicas."
+   },
+   "paso2_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "pendiente",
+    "evidencia": "Aborda la objeción del cruce de horarios con la flexibilidad, no solo descuentos."
+   },
+   "paso3_6": {
+    "estado": "pendiente",
+    "evidencia": "Valida su comprensión antes de continuar y refuerza los cierres parciales."
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Recuerda despedirte con tu nombre y la Unidad CIE."
+   },
+   "paso4_4": {
+    "estado": "pendiente",
+    "evidencia": "Acuerda una fecha y hora específica de seguimiento."
+   }
+  }
+ },
+ "5d87ccc59801": {
+  "asesor": "Ruth Alexandra Mauricio Verde",
+  "fecha": "02/12/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "ok",
+    "evidencia": "Te identificaste con tu nombre y mencionando a Universidad Continental."
+   },
+   "paso1_2": {
+    "estado": "ok",
+    "evidencia": "Confirmaste su interés en Derecho y te dirigiste a él por su nombre."
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "ok",
+    "evidencia": "Confirmaste su interés en Derecho y su preferencia por la modalidad virtual."
+   },
+   "paso2_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "ok",
+    "evidencia": "Explicaste los horarios y la flexibilidad de las clases virtuales."
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "pendiente",
+    "evidencia": "Vincula los beneficios de la modalidad virtual con sus expectativas."
+   },
+   "paso3_5": {
+    "estado": "ok",
+    "evidencia": "Atendiste inquietudes sobre la ubicación y alternativas de pago."
+   },
+   "paso3_6": {
+    "estado": "pendiente",
+    "evidencia": "Refuerza tus cierres parciales para conseguir compromisos concretos."
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Completa la despedida con tu nombre y ofrece información por WhatsApp."
+   },
+   "paso4_4": {
+    "estado": "ok",
+    "evidencia": "Acordaste devolverle la llamada en 10 minutos."
+   }
+  }
  }
 }
