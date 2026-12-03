@@ -1,20 +1,20 @@
 {
- "actualizado": "02/12/2026",
+ "actualizado": "03/12/2026",
  "periodo": {
-  "desde": "26/11/2026",
-  "hasta": "02/12/2026"
+  "desde": "27/11/2026",
+  "hasta": "03/12/2026"
  },
  "base": {
-  "llamadas": 58,
-  "asesores": 21
+  "llamadas": 43,
+  "asesores": 20
  },
- "titular": "Lo que más se repitió: presentación sin nombre del prospecto o sin Unidad CIE (57 llamadas), cierre sin encuesta (52) y cierres parciales ausentes (36); además, información de convalidación o beneficios dada sin validar en 17 llamadas. Lo bueno: alternativas concretas ante la barrera y validar si la información quedó clara.",
+ "titular": "Lo que más se repitió: presentación sin nombre del prospecto o sin Unidad CIE (41 llamadas), cierre sin encuesta (36) y cierres parciales ausentes (22); además, propuesta de valor sin dos diferenciales en 21 llamadas. Lo bueno: alternativas concretas ante la barrera (cabina y celular como cámara) y preguntas filtro que detectan al verdadero postulante.",
  "items": [
   {
    "tipo": "mala_costumbre",
    "titulo": "Pasos que se saltan: presentación, cierres parciales, fecha y encuesta",
    "queVimos": "Se omite la Unidad CIE o el nombre del prospecto al inicio, se presentan beneficios sin cierres parciales que midan la disposición, el seguimiento queda sin día y hora, y la llamada termina sin nombre del asesor ni transferencia a la encuesta.",
-   "veces": "57 llamadas sin presentación completa o sin usar el nombre · 52 sin encuesta · 36 sin cierres parciales · 23 sin día y hora · 21 asesores · 32.ª semana seguida (presentación: 27.ª)",
+   "veces": "41 llamadas sin presentación completa o sin usar el nombre · 36 sin encuesta · 22 sin cierres parciales · 18 sin día y hora · 20 asesores · 33.ª semana seguida (presentación: 28.ª)",
    "asesores": [
     "Ana Maria Padilla Parra",
     "Angelo Jaime Franco Sarmiento",
@@ -28,7 +28,6 @@
     "Jorge Luis Valencia Cardenas",
     "Judith Rocio Vila Incaroca",
     "Justyn Flores Solano",
-    "Lisette Valeria Blanco Chuco",
     "Maria Alejandra Pino Contreras",
     "Melissa Leslie Fernadez Avalos",
     "Milagros Torres Santos",
@@ -38,7 +37,7 @@
     "Raul Aaron Manuel Ipanaque Escobar",
     "Ruth Alexandra Mauricio Verde"
    ],
-   "ejemplo": "«Es importante que no te limites a presentar los beneficios de la campaña. Realiza cierres parciales que permitan conocer la disposición real de la prospecto para avanzar» (calidad, 02/12/2026).",
+   "ejemplo": "«Refuerza el protocolo de despedida mencionando tu nombre y el de la Unidad CIE antes de transferir a la encuesta de satisfacción» (calidad, 03/12/2026).",
    "porQueImporta": "Sin presentación completa el prospecto no sabe quién le habla; sin cierres parciales no se sabe si avanza, y sin fecha ni encuesta la gestión queda abierta y no se mide la experiencia.",
    "accion": "Inicio: «Hola, [nombre], te saluda [tu nombre] de la Unidad CIE de la Universidad Continental». Tras cada bloque: «¿Con esto queda resuelto lo del horario?». Final: evaluación con día y hora, tu nombre, Unidad CIE y transferencia a la encuesta.",
    "tecnica": "tec_10"
@@ -47,21 +46,14 @@
    "tipo": "mala_practica",
    "titulo": "Convalidación y beneficios dichos sin validar",
    "queVimos": "Se fija un máximo de cursos convalidables o se descarta la convalidación sin evaluación académica, se describe el descuento «como una beca» y se dan duraciones o condiciones sin respaldo institucional.",
-   "veces": "17 llamadas · 13 asesores · 6.ª semana seguida",
+   "veces": "7 llamadas · 6 asesores · 7.ª semana seguida",
    "asesores": [
-    "Milagros Torres Santos",
-    "Jean Carlos Espinoza Atoc",
-    "Lisette Valeria Blanco Chuco",
-    "Isai Yuliño Mercado Bravo",
-    "Patricia Roxana Mercado Zacarias",
-    "Betsabeth Alexandra Rojas Palacios",
-    "Justyn Flores Solano",
-    "Orlando Jesus Pintado Sandoval",
-    "Judith Rocio Vila Incaroca",
     "Jimena del Rosario Vera Osores",
-    "Maria Alejandra Pino Contreras",
+    "Jorge Luis Valencia Cardenas",
+    "Justyn Flores Solano",
+    "Milagros Torres Santos",
     "Edward Nelson Gonzales Villaneda",
-    "Diana Carol Taipe Rojas"
+    "Nicol Alisson Romero Espinoza"
    ],
    "ejemplo": "«Evita mencionar que el descuento es “como una beca”, ya que Universidad Continental no ofrece becas en esta propuesta» (calidad, 02/12/2026).",
    "porQueImporta": "Un dato falso genera expectativas que luego se caen (o hace perder al prospecto que sí podía convalidar) y expone a la universidad a reclamos.",
@@ -70,31 +62,27 @@
   },
   {
    "tipo": "mala_practica",
-   "titulo": "Vigencia del descuento en vez de indagar la objeción",
-   "queVimos": "Cuando el prospecto dice que necesita tiempo, que empieza en enero o que lo va a analizar, se responde con la fecha límite del descuento en lugar de preguntar qué lo frena.",
-   "veces": "7 llamadas · 7 asesores · 7.ª semana seguida",
+   "titulo": "Justificar o apurar en vez de indagar la objeción",
+   "queVimos": "Cuando el prospecto dice que necesita tiempo o compara con otra universidad, se responde con la vigencia del descuento o justificando la propuesta, en lugar de preguntar qué lo frena o qué está priorizando. En un caso se ofreció el 10 % de descuento de entrada, sin explorar antes la situación económica.",
+   "veces": "5 llamadas · 5 asesores · 8.ª semana seguida",
    "asesores": [
-    "Betsabeth Alexandra Rojas Palacios",
-    "Cecilia Esther Aliaga Lapa",
     "Justyn Flores Solano",
     "Melissa Leslie Fernadez Avalos",
-    "Jean Carlos Espinoza Atoc",
     "Diana Carol Taipe Rojas",
-    "Edward Nelson Gonzales Villaneda"
+    "Edward Nelson Gonzales Villaneda",
+    "Cecilia Esther Aliaga Lapa"
    ],
-   "ejemplo": "«Evita centrar la argumentación únicamente en la vigencia del descuento; identifica qué necesita resolver y presenta alternativas que faciliten su decisión» (calidad, 02/12/2026).",
+   "ejemplo": "«Ante una comparación con otra universidad o una objeción relacionada con el precio, profundiza en el motivo de la inquietud y consulta qué aspecto está priorizando el prospecto» (calidad, 03/12/2026).",
    "porQueImporta": "La fecha límite sola suena a presión; si no se resuelve lo que de verdad frena (horario, presupuesto familiar, otra opción), el prospecto se enfría.",
-   "accion": "Primero «¿Qué es lo que te hace dudar?» o «Aparte de eso, ¿qué te impediría empezar este ciclo?»; resolverlo con sus palabras y recién motivar con Ciclo Nexus, Taller de Excel certificado, Taller de Claude y los descuentos vigentes para decidir en la misma llamada.",
+   "accion": "Primero «¿Qué es lo que más te importa de la universidad que elijas?» o «Si costaran lo mismo, ¿cuál elegirías?»; resolver eso con sus palabras y recién motivar con Ciclo Nexus, Taller de Excel certificado, Taller de Claude y los descuentos vigentes para decidir en la misma llamada.",
    "tecnica": "tec_14"
   },
   {
    "tipo": "mala_costumbre",
    "titulo": "Propuesta de valor sin dos diferenciales",
    "queVimos": "Se enumeran beneficios generales de la modalidad sin conectar al menos dos diferenciales concretos de la universidad con lo que el prospecto contó (trabajo, horario, estudios previos).",
-   "veces": "32 llamadas · 15 asesores",
+   "veces": "21 llamadas · 13 asesores · 2.ª semana seguida",
    "asesores": [
-    "Ana Maria Padilla Parra",
-    "Angelo Jaime Franco Sarmiento",
     "Betsabeth Alexandra Rojas Palacios",
     "Diana Carol Taipe Rojas",
     "Edward Nelson Gonzales Villaneda",
@@ -109,7 +97,7 @@
     "Raul Aaron Manuel Ipanaque Escobar",
     "Ruth Alexandra Mauricio Verde"
    ],
-   "ejemplo": "«Fortalece la presentación de la propuesta de valor, mencionando al menos dos diferenciales concretos de la universidad» (calidad, 02/12/2026).",
+   "ejemplo": "«Incorpora los atributos diferenciales de la Universidad Continental (licenciamiento, respaldo académico y modelo educativo) para generar mayor seguridad y valor en quien toma o financia la decisión» (calidad, 03/12/2026).",
    "porQueImporta": "Sin diferenciales conectados a su necesidad, la decisión se reduce al precio y el prospecto compara solo por monto.",
    "accion": "Después de indagar: «Como trabajas de día, te sirven dos cosas: clases en vivo que quedan grabadas y certificaciones progresivas desde los primeros ciclos para tu CV. ¿Cuál te pesa más?».",
    "tecnica": "tec_09"
@@ -117,40 +105,38 @@
   {
    "tipo": "buena_practica",
    "titulo": "Una alternativa concreta para la barrera",
-   "queVimos": "Ante la barrera económica o documentaria se ofrece un camino concreto para avanzar hoy: separar la vacante con la admisión y gestionar plazo para lo siguiente, o el compromiso de admisión cuando falta la constancia de estudios.",
-   "veces": "3.ª semana seguida · Angelo (02/12, vacante con la admisión y más plazo), María Alejandra (02/12, compromiso de admisión), Melissa (02/12, horarios) y Orlando (30/11)",
+   "queVimos": "Ante la barrera económica, documentaria o técnica se ofrece un camino concreto para avanzar hoy: separar la vacante con la admisión, el compromiso de admisión cuando falta la constancia, o rendir la evaluación desde una cabina con el celular como cámara.",
+   "veces": "4.ª semana seguida · Nicol (03/12, cabina de internet y celular como cámara), Angelo (02/12, vacante con la admisión y más plazo), María Alejandra (02/12, compromiso de admisión), Melissa (02/12, horarios) y Orlando (30/11)",
    "asesores": [
+    "Nicol Alisson Romero Espinoza",
     "Angelo Jaime Franco Sarmiento",
     "Maria Alejandra Pino Contreras",
     "Melissa Leslie Fernadez Avalos",
     "Orlando Jesus Pintado Sandoval"
    ],
-   "ejemplo": "«Brindaste una alternativa ante la falta de la constancia de estudios, mediante el compromiso de admisión» (calidad, 02/12/2026).",
+   "ejemplo": "«Brindaste una alternativa frente a la dificultad de contar con una computadora para rendir la evaluación de admisión, proponiendo el uso de una cabina de internet y un celular como cámara» (calidad, 03/12/2026).",
    "porQueImporta": "Convierte un «no puedo» en un siguiente paso posible dentro de la misma llamada, sin regalar descuentos de más.",
    "accion": "Enseñarlo en el briefing: escuchar la barrera, repetirla con sus palabras y proponer un paso concreto que sí puede dar hoy, cerrando con «¿Así sí te acomoda avanzar?».",
    "tecnica": "tec_08"
   },
   {
    "tipo": "buena_practica",
-   "titulo": "Validar si la información quedó clara",
-   "queVimos": "Antes de cerrar se pregunta si la explicación quedó clara y se confirma la recepción del WhatsApp, lo que funciona como cierre parcial y evita dudas pendientes.",
-   "veces": "5 llamadas · 2.ª semana seguida · Edward (26/11 y 02/12), Jimena (26/11), Betsabeth (27/11) y Jean Carlos (01/12)",
+   "titulo": "Preguntas filtro que detectan al postulante real",
+   "queVimos": "Con las preguntas filtro se detecta rápido que quien atiende no es el interesado sino un familiar (la hija), y la conversación se orienta hacia quien va a estudiar.",
+   "veces": "1 llamada · Judith (03/12)",
    "asesores": [
-    "Edward Nelson Gonzales Villaneda",
-    "Jimena del Rosario Vera Osores",
-    "Betsabeth Alexandra Rojas Palacios",
-    "Jean Carlos Espinoza Atoc"
+    "Judith Rocio Vila Incaroca"
    ],
-   "ejemplo": "«Se reconoce positivamente que validas si la información brindada quedó clara» (calidad, 02/12/2026).",
-   "porQueImporta": "Es el micro-compromiso que más falta en el equipo: mide el interés real y abre el paso a la evaluación de admisión.",
-   "accion": "Usarlo como modelo: «¿Hasta aquí queda claro cómo serían tus clases? Entonces el siguiente paso es tu evaluación de admisión, ¿hoy en la noche o mañana?».",
+   "ejemplo": "«Realizaste las preguntas filtro de manera efectiva, logrando identificar rápidamente que el interés de estudio no era para el titular de la llamada, sino para su hija» (calidad, 03/12/2026).",
+   "porQueImporta": "Evita gastar la llamada vendiendo a quien no decide sola y abre el camino para hablar con la postulante en la misma llamada.",
+   "accion": "Completar la jugada: «¿Ella está con usted? ¿Me la puede pasar o poner el altavoz?»; si no está, pedir su WhatsApp para enviarle la malla con el familiar en copia.",
    "tecnica": "tec_10"
   },
   {
    "tipo": "nueva_tecnica",
    "titulo": "Abrir retomando el contacto previo",
    "queVimos": "La llamada empieza retomando lo que el prospecto ya contó en el chat o en un contacto anterior, en vez de repetir la presentación desde cero.",
-   "veces": "5 llamadas · 2.ª semana seguida · Betsabeth (27/11), Melissa (30/11), Angelo (30/11 y 02/12) y Jean Carlos (01/12)",
+   "veces": "5 llamadas · 3.ª semana seguida · Betsabeth (27/11), Melissa (30/11), Angelo (30/11 y 02/12) y Jean Carlos (01/12)",
    "asesores": [
     "Betsabeth Alexandra Rojas Palacios",
     "Melissa Leslie Fernadez Avalos",
@@ -164,8 +150,8 @@
   }
  ],
  "acciones": [
-  "Briefing de protocolo: presentación con Unidad CIE y nombre del prospecto, un cierre parcial por bloque y cierre con evaluación agendada, nombre del asesor y encuesta.",
-  "Cero datos de memoria: convalidación solo por evaluación de sílabos, el descuento nunca se llama «beca» y ningún dato sin validar.",
-  "Ante «necesito tiempo» o «empiezo en enero»: preguntar qué frena, resolverlo y recién motivar con Nexus, Excel, Taller de Claude y descuentos vigentes para decidir hoy."
+  "Briefing de protocolo: presentación con Unidad CIE y nombre del prospecto, un cierre parcial por bloque y cierre con evaluación agendada, nombre del asesor, Unidad CIE y encuesta.",
+  "Indagar antes de ofrecer: preguntar quién financia y qué prioriza antes de cualquier descuento, y ante «necesito tiempo» u «otra universidad» preguntar qué frena antes de argumentar.",
+  "Propuesta de valor con dos diferenciales conectados a lo que contó el prospecto, y cero datos de memoria: convalidación solo por evaluación de sílabos y el descuento nunca se llama «beca»."
  ]
 }
