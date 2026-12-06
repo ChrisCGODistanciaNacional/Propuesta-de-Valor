@@ -4,7 +4,7 @@
 Arma data.json para la página "Propuesta de Valor" (CGO Distancia) a partir de:
 
   sync/inputs/feedback.json   ← '🔰FEEDBACK'!A1:R2000   (archivo I, spreadsheetId 1SJAgbcxpVXpRZ6_Vb4_VW1Pl9BJZMyR8cTH-hmvgdEE)
-  sync/inputs/tecnicas.json   ← '🏆 TECNICAS'!A1:Z60    (archivo I)
+  sync/inputs/tecnicas.json   ← '🏆 TECNICAS'!A1:AJ60    (archivo I)
   sync/inputs/gen.json        ← '🔰GEN'!A1:J56          (archivo I, tablero: lista de asesores del ranking; su mes en B6)
   sync/inputs/ingmat.json     ← '🧮ING/MAT'!A1:AW3000   (archivo I, ingresantes/matriculados: de aquí salen las matrículas del MES EN CURSO por asesor;
                                                           respaldo: una columna por archivo ingmat_E/O/AE/AP/AU.json)

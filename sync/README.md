@@ -7,7 +7,7 @@ La página lee `data.json` (misma carpeta) para mostrar el diagnóstico por ases
 | Archivo de entrada (`sync/inputs/`, no se sube al repo) | Rango que se lee | Spreadsheet |
 |---|---|---|
 | `feedback.json`  | `'🔰FEEDBACK'!A1:AB2000` | Archivo I · `1SJAgbcxpVXpRZ6_Vb4_VW1Pl9BJZMyR8cTH-hmvgdEE` (desde el 12/10/2026 trae una columna de Fortaleza y una de Oportunidades por etapa) |
-| `tecnicas.json`  | `'🏆 TECNICAS'!A1:Z60`  | Archivo I |
+| `tecnicas.json`  | `'🏆 TECNICAS'!A1:AJ60`  | Archivo I |
 | `gen.json`       | `'🔰GEN'!A1:J56`        | Archivo I (tablero: lista de asesores del ranking; su mes en B6 solo se usa para avisar) |
 | `ingmat.json`    | `'🧮ING/MAT'!A1:AW3000` | Archivo I (ingresantes/matriculados: matrículas del **mes en curso** por asesor con la misma fórmula del tablero — AE≠"PAGO PENDIENTE", E≠"DEVOLUCIÓN", AU=mes o AP=mes — pero siempre con el mes actual, aunque el tablero esté en otro mes) |
 | `metas.json`     | `'🧮GC'!A1:J400`      | Archivo I (meta mensual de matrículas por asesor y mes) |
