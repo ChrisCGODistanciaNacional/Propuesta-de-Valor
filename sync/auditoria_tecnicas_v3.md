@@ -40,3 +40,11 @@ Total: 33 técnicas (7 · 7 · 10 · 9). Las nuevas aún no tienen columna en �
 ## Cómo no se duplican
 - Paso 2 «Del 1 al 10» descubre qué falta para decidir; paso 3 «Devuelve la objeción» diagnostica la objeción vaga antes de responder; paso 4 «Lo que falta para cerrar» aísla el último obstáculo antes de pedir el paso.
 - Paso 2 «Resumen puente» cierra la indagación; paso 3 «Cierre parcial» confirma que cada objeción quedó resuelta; paso 4 «Cierre resumen» recapitula los «sí» para pedir la acción.
+
+## 06/12/2026 · columnas en 🏆 TECNICAS
+- Archivo I › 🏆 TECNICAS: 17 columnas nuevas S:AI con el título exacto de cada técnica nueva (sin emoji; el cruce ignora mayúsculas, tildes y símbolos) y casillas sin marcar, mismo formato que la columna R.
+- `sync/README.md` y `sync/build_data.py` documentan el rango `'🏆 TECNICAS'!A1:AJ60`.
+- PENDIENTE: el texto de la tarea programada «08 · ⭐ Calidad → Propuesta de Valor» (trig_01JGB9znj7uVz6y6bGUgYbid) todavía lee `A1:Z60`; hay que cambiarlo a `A1:AJ60` (el cambio automático fue rechazado por permisos). Mientras tanto, las marcas de las 17 técnicas nuevas no llegan a la página.
+
+## Pendiente · manuales de uso (Slides)
+- Christopher (06/12): los 3 manuales son bonitos pero le faltan ejemplos gráficos de cómo se usa cada parte. Él hará correcciones en los decks primero; luego versión final con mockups/capturas de uso en los 3. Decks: Proceso de Gestión 14b87825…, Propuesta de Valor 35936f7d…, Biblioteca e95cf74a… (copia local /home/claude/manuales, gen.py).
