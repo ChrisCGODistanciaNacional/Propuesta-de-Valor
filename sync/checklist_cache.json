@@ -31120,5 +31120,395 @@
     "evidencia": "Acuerda fecha y hora concreta para retomar el contacto"
    }
   }
+ },
+ "99ed56eca6f8": {
+  "asesor": "Isai Yuliño Mercado Bravo",
+  "fecha": "08/12/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "ok",
+    "evidencia": "Lograste iniciar oportunamente y presentarte correctamente"
+   },
+   "paso1_2": {
+    "estado": "pendiente",
+    "evidencia": "Procura conservar una comunicación personalizada durante toda la llamada"
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_1": {
+    "estado": "ok",
+    "evidencia": "Identificaste que necesitaba una carrera compatible con sus turnos rotativos"
+   },
+   "paso2_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "ok",
+    "evidencia": "Explicaste beneficios de la modalidad: clases grabadas y flexibilidad"
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "pendiente",
+    "evidencia": "Atendiste consultas económicas, pero explica todas las condiciones para mantener los descuentos"
+   },
+   "paso3_6": {
+    "estado": "pendiente",
+    "evidencia": "Incorpora al menos dos cierres parciales para validar el interés"
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Completa el protocolo de cierre identificándote y mencionando la Unidad CIE"
+   },
+   "paso4_4": {
+    "estado": "pendiente",
+    "evidencia": "Concreta una fecha y hora específica para el seguimiento"
+   }
+  }
+ },
+ "57e7a9223c88": {
+  "asesor": "Isai Yuliño Mercado Bravo",
+  "fecha": "07/12/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "ok",
+    "evidencia": "Lograste iniciar oportunamente y presentarte correctamente"
+   },
+   "paso1_2": {
+    "estado": "pendiente",
+    "evidencia": "Procura conservar una comunicación personalizada durante toda la llamada"
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_1": {
+    "estado": "ok",
+    "evidencia": "Identificaste que necesitaba una carrera compatible con sus turnos rotativos"
+   },
+   "paso2_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "ok",
+    "evidencia": "Explicaste beneficios de la modalidad: clases grabadas y flexibilidad"
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "pendiente",
+    "evidencia": "Atendiste consultas económicas, pero explica todas las condiciones para mantener los descuentos"
+   },
+   "paso3_6": {
+    "estado": "pendiente",
+    "evidencia": "Incorpora al menos dos cierres parciales para validar el interés"
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Completa el protocolo de cierre identificándote y mencionando la Unidad CIE"
+   },
+   "paso4_4": {
+    "estado": "pendiente",
+    "evidencia": "Concreta una fecha y hora específica para el seguimiento"
+   }
+  }
+ },
+ "bc29e277a241": {
+  "asesor": "Patricia Roxana Mercado Zacarias",
+  "fecha": "08/12/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "ok",
+    "evidencia": "Te presentas indicando tu nombre y Universidad Continental"
+   },
+   "paso1_2": {
+    "estado": "pendiente",
+    "evidencia": "Utiliza el nombre del prospecto durante la conversación"
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "pendiente",
+    "evidencia": "Refuerza la validación de los datos filtro, incluyendo carrera y modalidad"
+   },
+   "paso2_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "pendiente",
+    "evidencia": "Resuelves consultas, pero organiza la explicación de costos y descuentos para evitar confusiones"
+   },
+   "paso3_6": {
+    "estado": "pendiente",
+    "evidencia": "Verifica que comprenda conceptos, importes y fechas de pago antes del compromiso"
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Fortalece la despedida mencionando tu nombre y Universidad Continental"
+   },
+   "paso4_4": {
+    "estado": "ok",
+    "evidencia": "Mantienes la comunicación abierta para continuar el acompañamiento comercial"
+   }
+  }
+ },
+ "a2cd1df630fe": {
+  "asesor": "Betsabeth Alexandra Rojas Palacios",
+  "fecha": "07/12/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "pendiente",
+    "evidencia": "Preséntate indicando tu nombre y Universidad Continental desde el inicio"
+   },
+   "paso1_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_1": {
+    "estado": "pendiente",
+    "evidencia": "Profundiza en las motivaciones y objetivos académicos antes de presentar la oferta"
+   },
+   "paso2_2": {
+    "estado": "pendiente",
+    "evidencia": "Identifica qué busca lograr profesionalmente y conecta la propuesta con sus objetivos"
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "ok",
+    "evidencia": "Destacaste calidad educativa, malla, clases en vivo y grabadas, y flexibilidad"
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "ok",
+    "evidencia": "Ante la dificultad de pago en horario laboral, planteaste una alternativa"
+   },
+   "paso3_6": {
+    "estado": "pendiente",
+    "evidencia": "Confirma que los compromisos asumidos sean claros"
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Dejaste tus datos por WhatsApp, pero refuerza el cierre indicando tu nombre"
+   },
+   "paso4_4": {
+    "estado": "ok",
+    "evidencia": "Acordaste una llamada de seguimiento y continuar el contacto"
+   }
+  }
+ },
+ "485a7ba0b78a": {
+  "asesor": "Ruth Alexandra Mauricio Verde",
+  "fecha": "07/12/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "pendiente",
+    "evidencia": "Te presentaste correctamente, pero procura una presentación más fluida y estructurada"
+   },
+   "paso1_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso1_4": {
+    "estado": "ok",
+    "evidencia": "Validaste interés por Derecho virtual y consultaste disponibilidad horaria"
+   },
+   "paso2_1": {
+    "estado": "ok",
+    "evidencia": "Consultaste sus motivaciones para estudiar"
+   },
+   "paso2_2": {
+    "estado": "pendiente",
+    "evidencia": "Identifica qué busca lograr profesionalmente y conecta la propuesta con sus objetivos"
+   },
+   "paso2_3": {
+    "estado": "ok",
+    "evidencia": "Abordaste la dificultad de recuperar sus documentos académicos"
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "ok",
+    "evidencia": "Brindaste información sobre la duración de la carrera y especialidad"
+   },
+   "paso3_2": {
+    "estado": "ok",
+    "evidencia": "Brindaste información sobre beneficios de la modalidad virtual"
+   },
+   "paso3_3": {
+    "estado": "ok",
+    "evidencia": "Brindaste información sobre certificaciones progresivas"
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "pendiente",
+    "evidencia": "Ante la objeción de evaluar con la familia, explora qué necesita revisar"
+   },
+   "paso3_6": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Fortalece el protocolo de cierre indicando tu nombre y Unit CIE"
+   },
+   "paso4_4": {
+    "estado": "ok",
+    "evidencia": "Acordaste continuar el contacto por WhatsApp"
+   }
+  }
  }
 }
