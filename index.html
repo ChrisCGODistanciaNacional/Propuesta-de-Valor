@@ -1123,7 +1123,10 @@
 
   /* Historial de Auditorías v2 (15/11/2026) */
   /* 16/11 (Christopher): el nombre del asesor se elige SOLO en Auditorías, dentro del «Hola, …»; el selector del encabezado queda oculto en todas las pestañas (y en móvil) */
-  .advisor-select-box { display: none !important; }
+  /* 09/12 (Christopher): vuelve el selector del encabezado, visible en todas las pestañas; se guarda en esta PC y se sincroniza con el «Hola, …» de Auditorías */
+  .advisor-select-box.sin-nombre { border-color: var(--gold); background: rgba(232,184,75,.18); animation: pulsoNombre 1.6s ease-in-out infinite; }
+  @keyframes pulsoNombre { 0%,100% { box-shadow: 0 0 0 0 rgba(232,184,75,.55); } 50% { box-shadow: 0 0 0 6px rgba(232,184,75,0); } }
+  .vm-nombre { margin: 10px 0 0; font-size: 13.5px; background: #FFF6DD; border: 1px solid #EBD9A6; border-radius: 10px; padding: 8px 10px; color: #6B5310; }
   .hero-name { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
   .hola-sel-wrap { max-width: 100%; vertical-align: middle; }
   .hola-sel { max-width: min(62vw, 360px); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -1448,7 +1451,7 @@
   const freshEmbeddedData = db;
 
   /*==DATA_VERSION_START==*/
-  const DATA_VERSION = "2026-12-09T06:18:55.000Z";
+  const DATA_VERSION = "2026-12-09T12:53:20.000Z";
   /*==DATA_VERSION_END==*/
 
   function migrateSpeechesArray(list) {
@@ -2202,8 +2205,9 @@
     return localStorage.getItem('cgo_advisor_name') || '';
   }
   function onAdvisorChange(name) {
-    localStorage.setItem('cgo_advisor_name', name || '');
+    try { localStorage.setItem('cgo_advisor_name', name || ''); } catch (e) {}
     selectedEvalIdx = null;
+    try { renderAdvisorOptions(); } catch (e) {}
     activarPasoFoco();
     renderPasoTabs();
     renderAtencion();
@@ -2225,13 +2229,24 @@
     const sel = document.getElementById('advisorSelect');
     if (!sel) return;
     const names = getAdvisorNames();
-    const current = getSelectedAdvisor();
+    let current = getSelectedAdvisor();
+    // 09/12: si aún no eligió nombre aquí pero sí en la Biblioteca de Mensajes (misma PC), se toma ese.
+    if (!current && names.length) {
+      let bn = ''; try { const c = JSON.parse(localStorage.getItem('biblio_ctx') || 'null'); bn = (c && c.asesorNombre) || ''; } catch (e) {}
+      const t = normalizarTexto(bn).split(/\s+/).filter(Boolean);
+      if (t.length) {
+        const cand = names.filter(n => normalizarTexto(n).split(/\s+/).filter(Boolean).length && t.every(w => normalizarTexto(n).split(/\s+/).includes(w)));
+        if (cand.length === 1) { current = cand[0]; try { localStorage.setItem('cgo_advisor_name', current); } catch (e) {} }
+      }
+    }
     let html = `<option value="">Selecciona tu nombre...</option>`;
     names.forEach(n => { html += `<option value="${n}" ${n === current ? 'selected' : ''}>${n}</option>`; });
     if (current && !names.includes(current)) {
       html += `<option value="${current}" selected>${current} (no encontrado en el Sheet)</option>`;
     }
     sel.innerHTML = html;
+    const box = sel.closest('.advisor-select-box');
+    if (box) box.classList.toggle('sin-nombre', !current);
   }
 
   // ===================== DIAGNÓSTICO POR ASESOR (reemplaza el guion general) =====================
@@ -3599,6 +3614,10 @@
       + '<p>Se publicaron cambios en la Propuesta de Valor. Actualiza para trabajar con la información más reciente.</p>'
       + '<button type="button" class="vm-btn" onclick="actualizarAhora()">Actualizar versión <span class="vm-arrow">→</span></button>'
       + '<span class="vm-note">Toma un segundo. Tu nombre y tu diagnóstico se mantienen.</span>'
+      + (function () { let n = ''; try { n = localStorage.getItem('cgo_advisor_name') || ''; } catch (e) {}
+          const esc = function (t) { return String(t).replace(/[&<>"]/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); };
+          return n ? '<p class="vm-nombre">👤 Sigues como <b>' + esc(n) + '</b>. Si no eres tú, cámbialo arriba a la derecha (👤).</p>'
+                   : '<p class="vm-nombre">👤 Después de actualizar, <b>elige tu nombre</b> arriba a la derecha (👤). Así tus copias y tu Historial de Auditorías salen a tu nombre.</p>'; })()
       + (enEdicion ? '<button type="button" class="vm-skip" onclick="cerrarAvisoVersion()">Ahora no: estoy en modo edición y aún no exporto mis cambios</button>' : '')
       + '</div>';
     document.body.appendChild(ov);
