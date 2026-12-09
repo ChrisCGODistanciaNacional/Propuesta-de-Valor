@@ -31510,5 +31510,239 @@
     "evidencia": "Acordaste continuar el contacto por WhatsApp"
    }
   }
+ },
+ "37e1c879b1ff": {
+  "asesor": "Edward Nelson Gonzales Villaneda",
+  "fecha": "09/12/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "ok",
+    "evidencia": "Realizas una presentación adecuada"
+   },
+   "paso1_2": {
+    "estado": "pendiente",
+    "evidencia": "Fortalece la personalización utilizando el nombre del prospecto de manera recurrente"
+   },
+   "paso1_3": {
+    "estado": "ok",
+    "evidencia": "Brindas información clara sobre modalidad virtual, clases grabadas y certificaciones"
+   },
+   "paso1_4": {
+    "estado": "ok",
+    "evidencia": "Confirmas el interés del prospecto en Derecho"
+   },
+   "paso2_1": {
+    "estado": "pendiente",
+    "evidencia": "Continúa profundizando en las motivaciones del prospecto"
+   },
+   "paso2_2": {
+    "estado": "pendiente",
+    "evidencia": "Profundiza en sus objetivos para conectar la propuesta con sus expectativas"
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "ok",
+    "evidencia": "Explicas clases grabadas, certificaciones y beneficios académicos"
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "ok",
+    "evidencia": "Respondes las consultas del prospecto"
+   },
+   "paso3_6": {
+    "estado": "pendiente",
+    "evidencia": "Mantén el avance mediante cierres parciales orientados a concretar la siguiente acción"
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Asegúrate de realizar el cierre completo mencionando tu nombre y la Unidad CIE"
+   },
+   "paso4_4": {
+    "estado": "ok",
+    "evidencia": "Estableces un seguimiento concreto para la 1:00 p. m."
+   }
+  }
+ },
+ "4f889e1724c6": {
+  "asesor": "Edward Nelson Gonzales Villaneda",
+  "fecha": "09/12/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "ok",
+    "evidencia": "Te presentas con tu nombre y Universidad Continental desde el inicio"
+   },
+   "paso1_2": {
+    "estado": "ok",
+    "evidencia": "Utilizas el nombre del prospecto durante la atención"
+   },
+   "paso1_3": {
+    "estado": "ok",
+    "evidencia": "Vinculas las certificaciones progresivas y las clases en vivo y grabadas"
+   },
+   "paso1_4": {
+    "estado": "pendiente",
+    "evidencia": "Refuerza la validación inicial y evita reiterar preguntas ya respondidas"
+   },
+   "paso2_1": {
+    "estado": "pendiente",
+    "evidencia": "Consultaste horarios laborales; profundiza en sus motivaciones"
+   },
+   "paso2_2": {
+    "estado": "pendiente",
+    "evidencia": "Profundiza en sus objetivos profesionales y expectativas respecto a la carrera"
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "pendiente",
+    "evidencia": "Valida su capacidad de pago antes de avanzar con una propuesta económica"
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "ok",
+    "evidencia": "Explicaste certificaciones progresivas y beneficios de clases en vivo y grabadas"
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "pendiente",
+    "evidencia": "Escucha activamente y corrige la información incorrecta antes de continuar"
+   },
+   "paso3_6": {
+    "estado": "pendiente",
+    "evidencia": "Tras la oferta, confirma su interés y disposición a iniciar el proceso"
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Refuerza el protocolo de despedida mencionando tu nombre y la Unidad CIE"
+   },
+   "paso4_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   }
+  }
+ },
+ "dcd4ba80e55d": {
+  "asesor": "Jorge Luis Valencia Cardenas",
+  "fecha": "09/12/2026",
+  "items": {
+   "paso1_1": {
+    "estado": "ok",
+    "evidencia": "Te presentas con tu nombre y Universidad Continental desde el inicio"
+   },
+   "paso1_2": {
+    "estado": "ok",
+    "evidencia": "Utilizas el nombre del prospecto durante la atención"
+   },
+   "paso1_3": {
+    "estado": "ok",
+    "evidencia": "Vinculas las certificaciones progresivas y las clases en vivo y grabadas"
+   },
+   "paso1_4": {
+    "estado": "pendiente",
+    "evidencia": "Refuerza la validación inicial y evita reiterar preguntas ya respondidas"
+   },
+   "paso2_1": {
+    "estado": "pendiente",
+    "evidencia": "Consultaste horarios laborales; profundiza en sus motivaciones"
+   },
+   "paso2_2": {
+    "estado": "pendiente",
+    "evidencia": "Profundiza en sus objetivos profesionales y expectativas respecto a la carrera"
+   },
+   "paso2_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso2_4": {
+    "estado": "pendiente",
+    "evidencia": "Valida su capacidad de pago antes de avanzar con una propuesta económica"
+   },
+   "paso3_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_2": {
+    "estado": "ok",
+    "evidencia": "Explicaste certificaciones progresivas y beneficios de clases en vivo y grabadas"
+   },
+   "paso3_3": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_5": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso3_6": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_1": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_2": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   },
+   "paso4_3": {
+    "estado": "pendiente",
+    "evidencia": "Refuerza el protocolo de despedida mencionando tu nombre y la Unidad CIE"
+   },
+   "paso4_4": {
+    "estado": "sin_evidencia",
+    "evidencia": null
+   }
+  }
  }
 }
