@@ -149,6 +149,15 @@
   .duda-lbl { font-size: 12.5px; font-weight: 600; color: var(--navy, #0E2240); margin-right: 4px; }
   .duda-chip { border: 1px solid #D3DAE4; background: #fff; border-radius: 999px; padding: 6px 12px; font: inherit; font-size: 12.5px; cursor: pointer; color: #0E2240; }
   .duda-chip:hover { background: #E8B84A; border-color: #E8B84A; }
+  .pv-top { margin-top: 6px; }
+  .duda-bar .duda-chip { flex: 0 0 auto; white-space: nowrap; }
+  .pv-corta-btn.on { background: #0E2240; color: #fff; border-color: #0E2240; }
+  .pv-top-chip { background: #FFF6E0; border-color: #F0D58C; }
+  .speech-corta { display: none; color: #0F1B14; font-size: 14px; line-height: 1.55; white-space: pre-wrap; word-break: break-word; }
+  body.pv-corta:not(.edit-mode) .speech-box.alt-0 .speech-bubble { display: none; }
+  body.pv-corta:not(.edit-mode) .speech-box.alt-0 .speech-corta { display: block; }
+  @media (max-width: 640px) { .btn-copy { min-height: 42px; padding: 10px 16px; font-size: 14px; } .duda-chip { padding: 8px 12px; font-size: 13px; } .duda-bar { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .duda-bar::-webkit-scrollbar { display: none; } .duda-bar .duda-lbl { width: auto; white-space: nowrap; } }
+  .pv-flash { outline: 3px solid #E8B84A; outline-offset: 3px; transition: outline-color 1.5s; }
   .combo-btn { background: #E8B84A; color: #0E2240; border: 0; border-radius: 999px; padding: 7px 14px; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
   .pv-ov { position: fixed; inset: 0; background: rgba(14,34,64,.55); z-index: 9998; display: none; align-items: flex-start; justify-content: center; padding: 28px 12px; overflow: auto; }
   .pv-ov.on { display: flex; }
@@ -1269,6 +1278,11 @@
   <button class="duda-chip" onclick="abrirDuda('carrera')">🤔 No sé qué carrera</button>
   <button class="duda-chip" onclick="abrirDuda('afuera')">🌎 Algo internacional</button>
 </div>
+<div class="duda-bar pv-top" id="pvTopBar">
+  <button class="duda-chip pv-corta-btn" id="pvCortaBtn" onclick="pvToggleCorta()" title="Muestra y copia solo la idea principal de cada ficha">⚡ Versión corta</button>
+  <span class="duda-lbl pv-top-lbl" id="pvTopLbl" style="display:none">🔥 Lo más usado esta semana</span>
+  <span id="pvTopChips" style="display:contents"></span>
+</div>
 <details class="filter-bar" id="filterBarPropuesta" style="">
   <summary>🎯 Filtros comerciales por tipo de cliente u objeción</summary>
   <div class="filter-wrapper">
@@ -2058,6 +2072,49 @@
     try { const u = JSON.parse(b.getAttribute("data-u") || '[]'); usoReg(u[0], u[1], u[2], 'Pregunta sugerida'); } catch (e) {}
     navigator.clipboard.writeText(q).then(() => { const p = b.innerText; b.innerText = "Copiado ✓"; setTimeout(() => { b.innerText = p; }, 1200); });
   }
+  /* PV3 (10/12/2026): versión corta = el primer párrafo con idea completa (o item.corta si se escribió a mano) */
+  function pvCorta(sp, item) {
+    if (item && item.corta) return String(item.corta);
+    const ps = String(sp || '').split(/\n\s*\n/).map(x => x.trim()).filter(Boolean);
+    const p = ps.find(x => x.length >= 90 && !/:$/.test(x));
+    return p || ps.sort((a, b) => b.length - a.length)[0] || '';
+  }
+  function pvToggleCorta(on) {
+    if (on === undefined) on = !document.body.classList.contains('pv-corta');
+    document.body.classList.toggle('pv-corta', on);
+    const b = document.getElementById('pvCortaBtn'); if (b) { b.classList.toggle('on', on); b.textContent = on ? '⚡ Versión corta: ON' : '⚡ Versión corta'; }
+    try { localStorage.setItem('pv_corta', on ? '1' : ''); } catch (e) {}
+  }
+  /* PV9 (10/12/2026): las fichas que más copió el equipo en los últimos 7 días (usos.json) */
+  function pvMasUsado() {
+    fetch('usos.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.json()).then(d => {
+      const lim = new Date(Date.now() - 5 * 3600e3 - 7 * 864e5).toISOString().slice(0, 10);
+      const cnt = {};
+      (d.filas || []).forEach(r => { if (r[1] !== 'PV' || r[0] < lim || !r[5]) return; const k = [r[3], r[4], r[5]].join('|'); cnt[k] = (cnt[k] || 0) + (+r[7] || 1); });
+      const top = Object.entries(cnt).sort((a, b) => b[1] - a[1]).slice(0, 5);
+      if (!top.length) return;
+      document.getElementById('pvTopLbl').style.display = '';
+      const lab = k => { const [g, sub, f] = k.split('|'); return (g === 'Carreras' && sub ? sub.replace(/^Administración y /, 'Adm. ') + ': ' : '') + f; };
+      document.getElementById('pvTopChips').innerHTML = top.map(([k, n]) => `<button class="duda-chip pv-top-chip" title="${n} copias en 7 días">${lab(k).replace(/</g, '&lt;')} · ${n}</button>`).join('');
+      document.querySelectorAll('#pvTopChips .pv-top-chip').forEach((b, i) => b.onclick = () => { const [g, sub, f] = top[i][0].split('|'); pvIrFicha(f, g, sub); });
+    }).catch(() => {});
+  }
+  function pvIrFicha(titulo, grupo, sub) {
+    try {
+      const tab = grupo === 'Carreras' ? 'tab-carreras' : grupo === 'Universidad' ? 'tab-univ' : grupo === 'Modalidad' ? 'tab-modalidad' : '';
+      if (tab) { const b = document.querySelector('.tab-btn[onclick*="' + tab + '"]'); if (b) b.click(); }
+      if (grupo === 'Carreras' && sub) { const k = Object.keys(db.carreras).find(x => db.carreras[x].nombre === sub); if (k) selectCareer(k); }
+    } catch (e) {}
+    const norm = t => String(t || '').replace(/\s+/g, ' ').trim().toLowerCase();
+    const buscar = () => Array.from(document.querySelectorAll('.editable-title')).find(e => norm(e.innerText) === norm(titulo) && e.offsetParent);
+    let el = buscar();
+    if (!el) {
+      const inp = document.getElementById('liveSearchInput');
+      if (inp) { inp.value = titulo; triggerSearch(titulo); }
+      el = buscar();
+    }
+    if (el) { const c = el.closest('.card-prop') || el; c.scrollIntoView({ behavior: 'smooth', block: 'center' }); c.classList.add('pv-flash'); setTimeout(() => c.classList.remove('pv-flash'), 1800); }
+  }
   function getSpeechBoxGroupHTML(section, idx, speeches, isCareer) {
     const list = Array.isArray(speeches) ? speeches : [];
     const label = isCareer ? '💬 Speech de Impacto' : '💬 Speech Comercial';
@@ -2065,7 +2122,7 @@
       <div class="speech-alt-label alt-${spIdx}">Opción ${spIdx + 1}</div>
       <div class="speech-box alt-${spIdx}">
         <span class="speech-alt-del edit-only" onclick="deleteSpeechAlt('${section}', ${idx}, ${spIdx}, ${isCareer})" title="Eliminar esta alternativa">✕</span>
-        <div class="speech-bubble" data-section="${section}" data-idx="${idx}" data-spidx="${spIdx}" data-iscareer="${isCareer}" onclick="startEditSpeech(this)" title="Clic para editar el texto">${renderWhatsAppText(sp)}</div>
+        <div class="speech-bubble" data-section="${section}" data-idx="${idx}" data-spidx="${spIdx}" data-iscareer="${isCareer}" onclick="startEditSpeech(this)" title="Clic para editar el texto">${renderWhatsAppText(sp)}</div>${spIdx === 0 ? `<div class="speech-corta">${renderWhatsAppText(pvCorta(sp, (isCareer ? db.carreras[section].subcategories[idx] : db[section][idx]) || {}))}</div>` : ''}
         <button class="btn-copy" onclick="copySpeechAlt('${section}', ${idx}, ${spIdx}, ${isCareer}, this)">Copiar</button>
       </div>
     `).join('');
@@ -2108,8 +2165,10 @@
   }
   function copySpeechAlt(section, index, altIdx, isCareer, button) {
     const item = isCareer ? db.carreras[section].subcategories[index] : db[section][index];
-    const raw = (item && Array.isArray(item.speeches) && item.speeches[altIdx]) || '';
-    try { usoReg(isCareer ? 'Carreras' : (section === 'universidad' ? 'Universidad' : 'Modalidad'), isCareer ? db.carreras[section].nombre : '', isCareer ? item.item : item.titulo, 'Opción ' + (altIdx + 1)); } catch (e) {}
+    let raw = (item && Array.isArray(item.speeches) && item.speeches[altIdx]) || '';
+    const esCorta = altIdx === 0 && document.body.classList.contains('pv-corta') && !document.body.classList.contains('edit-mode');
+    if (esCorta) raw = pvCorta(raw, item || {});
+    try { usoReg(isCareer ? 'Carreras' : (section === 'universidad' ? 'Universidad' : 'Modalidad'), isCareer ? db.carreras[section].nombre : '', isCareer ? item.item : item.titulo, esCorta ? 'Corta' : 'Opción ' + (altIdx + 1)); } catch (e) {}
     navigator.clipboard.writeText(raw.trim()).then(() => {
       const prev = button.innerText; button.innerText = "Copiado ✓"; button.classList.add('copied');
       setTimeout(() => { button.innerText = prev; button.classList.remove('copied'); }, 1200);
@@ -4146,6 +4205,7 @@
 
   function exportHTML() {
     const clone = document.documentElement.cloneNode(true);
+    clone.querySelectorAll('[data-cgo-tmp]').forEach(e => e.remove());
 
     // Forzar que el archivo exportado SIEMPRE abra en Propuesta de Valor > Universidad,
     // sin importar en qué pestaña estaba el asesor al momento de exportar (normalmente
@@ -4263,6 +4323,8 @@
     });
   }
   initApp();
+  try { if (localStorage.getItem('pv_corta')) pvToggleCorta(true); } catch (e) {}
+  pvMasUsado();
 </script>
 <script>
   window.USO_CFG = { pag: 'PV', titulo: 'Propuesta de Valor', asesor: () => (localStorage.getItem('cgo_advisor_name') || '') };
@@ -4405,4 +4467,5 @@
   window.abrirUsos = async function () { ov.innerHTML = '<div class="us-box"><div class="us-bd">Cargando…</div></div>'; ov.classList.add('on'); await cargar(); pintar(); };
 })();
 </script>
+<script>window.CGOPLUS_APP='pv';</script><script src="https://chriscgodistancianacional.github.io/proceso-de-gesti-n/cgoplus.js" defer></script>
 </body></html>
