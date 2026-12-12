@@ -3509,6 +3509,8 @@
     const maxSem = Math.max(1, ...semanas.map(x => x.n));
     const prom4 = Math.round(semanas.slice(1, 5).reduce((s, x) => s + x.n, 0) / 4 * 10) / 10;
     const fmtFecha = d => d ? `${String(d.getDate()).padStart(2, '0')}/${String(d.getMonth() + 1).padStart(2, '0')}` : '—';
+    /* 11/12/2026 (Christopher): semanas por número de semana del año (ISO), no por fecha de inicio */
+    const nSem = d => { const t = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())); const day = (t.getUTCDay() + 6) % 7; t.setUTCDate(t.getUTCDate() - day + 3); const f = new Date(Date.UTC(t.getUTCFullYear(), 0, 4)); return 1 + Math.round(((t - f) / 864e5 - 3 + ((f.getUTCDay() + 6) % 7)) / 7); };
     const yo = getSelectedAdvisor() ? normalizarTexto(getSelectedAdvisor()) : '';
     body.innerHTML = `
       <div class="rk-section ev-box" data-capturable>
@@ -3516,15 +3518,15 @@
         <div class="rk-title">🎧 Llamadas evaluadas por calidad <small>· datos al ${eq.fecha || hoyDMY()}</small>${btnImgHTML('Llamadas evaluadas por calidad', 'Equipo CGO Distancia')}</div>
         <div class="ev-stats">
           <div class="ev-stat"><b>${total}</b><span>evaluadas en total</span></div>
-          <div class="ev-stat"><b>${totalPasada}</b><span>semana pasada<em>${rangoSemana(lunesPasado)}</em></span></div>
-          <div class="ev-stat ${totalActual ? '' : 'zero'}"><b>${totalActual}</b><span>esta semana<em>${rangoSemana(lunesActual)}</em></span></div>
+          <div class="ev-stat"><b>${totalPasada}</b><span>Semana ${nSem(lunesPasado)}<em>semana pasada</em></span></div>
+          <div class="ev-stat ${totalActual ? '' : 'zero'}"><b>${totalActual}</b><span>Semana ${nSem(lunesActual)}<em>esta semana</em></span></div>
           <div class="ev-stat"><b>${prom4}</b><span>por semana<em>promedio de las últimas 4</em></span></div>
         </div>
         <div class="ev-weeks" aria-label="Evaluaciones por semana, últimas 6 semanas">
-          ${semanas.map((x, i) => `<div class="ev-week ${i === 5 ? 'now' : ''}"><span class="ev-week-n">${x.n}</span><span class="ev-week-bar" style="height:${Math.max(4, Math.round(x.n / maxSem * 56))}px"></span><span class="ev-week-lbl">${fmtFecha(x.lunes)}</span></div>`).join('')}
+          ${semanas.map((x, i) => `<div class="ev-week ${i === 5 ? 'now' : ''}"><span class="ev-week-n">${x.n}</span><span class="ev-week-bar" style="height:${Math.max(4, Math.round(x.n / maxSem * 56))}px"></span><span class="ev-week-lbl" title="Desde el lunes ${fmtFecha(x.lunes)}">Sem ${nSem(x.lunes)}</span></div>`).join('')}
         </div>
         <table class="ev-table">
-          <thead><tr><th>Asesor</th><th>Total</th><th><span class="kit-lbl-long">Sem. pasada</span><span class="kit-lbl-short">Pasada</span></th><th><span class="kit-lbl-long">Esta semana</span><span class="kit-lbl-short">Esta sem.</span></th><th>Última</th></tr></thead>
+          <thead><tr><th>Asesor</th><th>Total</th><th><span class="kit-lbl-long">Semana ${nSem(lunesPasado)}</span><span class="kit-lbl-short">Sem ${nSem(lunesPasado)}</span></th><th><span class="kit-lbl-long">Semana ${nSem(lunesActual)}</span><span class="kit-lbl-short">Sem ${nSem(lunesActual)}</span></th><th>Última</th></tr></thead>
           <tbody>
             ${filas.map(f => `<tr class="${f.key === yo ? 'me' : ''} ${!f.actual && !f.pasada ? 'cold' : (!f.actual ? 'warm' : '')}"><td>${nombreCorto(f.nombre)}${f.key === yo ? ' <span class="me-tag no-img">tú</span>' : ''}</td><td>${f.total}</td><td>${f.pasada}</td><td>${f.actual || '·'}</td><td>${fmtFecha(f.ultima)}</td></tr>`).join('')}
           </tbody>
