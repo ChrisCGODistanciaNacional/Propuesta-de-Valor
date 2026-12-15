@@ -1,3 +1,5 @@
 sync/inputs/
 sync/pending.json
 sync/out/
+
+__pycache__/
