@@ -1,20 +1,20 @@
 {
- "actualizado": "14/12/2026",
+ "actualizado": "15/12/2026",
  "periodo": {
-  "desde": "08/12/2026",
-  "hasta": "14/12/2026"
+  "desde": "09/12/2026",
+  "hasta": "15/12/2026"
  },
  "base": {
-  "llamadas": 34,
-  "asesores": 17
+  "llamadas": 41,
+  "asesores": 19
  },
- "titular": "Lo que más se repitió: llamadas sin derivar a la encuesta (33), presentación incompleta (31) y proceso de admisión explicado a medias (19). Aparece con fuerza dar costos o descuentos antes de conocer la necesidad. Lo bueno: seguimientos con hora exacta y llamadas que retoman el contacto previo.",
+ "titular": "Lo que más se repitió: 40 de 41 llamadas sin derivar a la encuesta, 39 con presentación incompleta y 23 con el proceso de admisión explicado a medias. Lo bueno: seguimientos con hora exacta y llamadas que retoman el contacto previo.",
  "items": [
   {
    "tipo": "mala_costumbre",
    "titulo": "Pasos que se saltan: presentación, cierres parciales, hora de seguimiento y encuesta",
    "queVimos": "La llamada arranca sin nombre y Universidad Continental o sin usar el nombre del prospecto, avanza sin cierres parciales y termina sin día y hora de seguimiento, sin nombre del asesor ni universidad y sin derivar a la encuesta.",
-   "veces": "33 llamadas sin encuesta · 31 sin presentación completa · 12 sin cierres parciales · 11 sin día y hora · 17 asesores · 39.ª semana seguida",
+   "veces": "40 llamadas sin encuesta · 39 sin presentación completa · 11 sin cierres parciales · 17 sin día y hora · 19 asesores · 40.ª semana seguida",
    "asesores": [
     "Ana Maria Padilla Parra",
     "Betsabeth Alexandra Rojas Palacios",
@@ -22,8 +22,10 @@
     "Diana Carol Taipe Rojas",
     "Edward Nelson Gonzales Villaneda",
     "Isai Yuliño Mercado Bravo",
+    "Jean Carlos Espinoza Atoc",
     "Jimena del Rosario Vera Osores",
     "Jorge Luis Valencia Cardenas",
+    "Judith Rocio Vila Incaroca",
     "Justyn Flores Solano",
     "Lisette Valeria Blanco Chuco",
     "Maria Alejandra Pino Contreras",
@@ -34,7 +36,7 @@
     "Patricia Roxana Mercado Zacarias",
     "Ruth Alexandra Mauricio Verde"
    ],
-   "ejemplo": "«Completa el protocolo de despedida mencionando tu nombre, Unit CIE y realizando la transferencia a la encuesta de satisfacción» (calidad, 14/12/2026).",
+   "ejemplo": "«Refuerza el protocolo de despedida, mencionando al prospecto, Universidad Continental y la transferencia a la encuesta de satisfacción» (calidad, 15/12/2026).",
    "porQueImporta": "Son los puntos que más pesan en el score y los más fáciles de recuperar: sin presentación no hay confianza, sin día y hora la oportunidad se enfría y sin encuesta la llamada no se cierra completa.",
    "accion": "Abrir en los primeros 8 segundos con «Hola, [nombre], te saluda [tu nombre] de la Universidad Continental» y cerrar siempre con evaluación agendada con día y hora, tu nombre, Unit CIE y la transferencia a la encuesta.",
    "tecnica": "tec_16"
@@ -43,13 +45,15 @@
    "tipo": "mala_costumbre",
    "titulo": "Proceso de admisión explicado a medias",
    "queVimos": "Se menciona la evaluación de admisión sin detallar los pasos, requisitos, que es virtual y con cámara, ni se acuerda cuándo se rinde.",
-   "veces": "19 llamadas · 11 asesores · semana seguida",
+   "veces": "23 llamadas · 13 asesores · 2.ª semana seguida",
    "asesores": [
     "Ana Maria Padilla Parra",
     "Diana Carol Taipe Rojas",
     "Edward Nelson Gonzales Villaneda",
+    "Jean Carlos Espinoza Atoc",
     "Jimena del Rosario Vera Osores",
     "Jorge Luis Valencia Cardenas",
+    "Judith Rocio Vila Incaroca",
     "Maria Alejandra Pino Contreras",
     "Melissa Leslie Fernadez Avalos",
     "Milagros Torres Santos",
@@ -57,7 +61,7 @@
     "Patricia Roxana Mercado Zacarias",
     "Ruth Alexandra Mauricio Verde"
    ],
-   "ejemplo": "«Complementa la información con una explicación estructurada del proceso de admisión, indicando requisitos, pasos y acciones que debe realizar la prospecto para avanzar» (calidad, 14/12/2026).",
+   "ejemplo": "«Brinda información clara sobre el proceso de admisión y los requisitos para iniciar la postulación» (calidad, 15/12/2026).",
    "porQueImporta": "Si el prospecto no entiende qué sigue y cuándo, la decisión se posterga y la vacante se enfría.",
    "accion": "Explicar en tres pasos: evaluación virtual desde computadora o laptop con cámara (no es examen de conocimientos), qué necesita tener a mano y fecha y hora acordadas hoy o mañana.",
    "tecnica": "tec_32"
