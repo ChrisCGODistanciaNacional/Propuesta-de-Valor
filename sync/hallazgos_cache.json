@@ -1,20 +1,20 @@
 {
- "actualizado": "16/12/2026",
+ "actualizado": "17/12/2026",
  "periodo": {
-  "desde": "10/12/2026",
-  "hasta": "16/12/2026"
+  "desde": "11/12/2026",
+  "hasta": "17/12/2026"
  },
  "base": {
-  "llamadas": 48,
+  "llamadas": 72,
   "asesores": 20
  },
- "titular": "Lo que más se repitió: 46 de 48 llamadas sin derivar a la encuesta, 44 con presentación incompleta y 25 con el proceso de admisión explicado a medias. Nuevo y a corregir: se presentan descuentos y beneficios sin conocer cuánto puede pagar el prospecto y sin sus condiciones. Lo bueno: seguimientos con hora exacta y llamadas que retoman el contacto previo.",
+ "titular": "Lo que más se repitió: 70 de 72 llamadas sin derivar a la encuesta, 68 con presentación incompleta y 35 con el proceso de admisión explicado a medias. Se mantiene la mala práctica de presentar descuentos sin conocer cuánto puede pagar el prospecto, y aparece un argumento de escasez sin respaldo. Lo bueno: seguimientos con hora exacta y llamadas que retoman el contacto previo.",
  "items": [
   {
    "tipo": "mala_costumbre",
    "titulo": "Pasos que se saltan: presentación, encuesta, hora de seguimiento y cierres parciales",
    "queVimos": "La llamada arranca sin nombre del asesor ni Universidad Continental o sin pedir el nombre del prospecto, avanza sin cierres parciales y termina sin día y hora de seguimiento ni derivación a la encuesta.",
-   "veces": "46 llamadas sin encuesta · 44 sin presentación completa · 23 sin día y hora · 10 sin cierres parciales · 20 asesores · semana tras semana",
+   "veces": "70 llamadas sin encuesta · 68 sin presentación completa · 34 sin día y hora · 16 sin cierres parciales · 20 asesores · semana tras semana",
    "asesores": [
     "Ana Maria Padilla Parra",
     "Angelo Jaime Franco Sarmiento",
@@ -37,7 +37,7 @@
     "Patricia Roxana Mercado Zacarias",
     "Ruth Alexandra Mauricio Verde"
    ],
-   "ejemplo": "«Refuerza el protocolo de despedida utilizando el nombre del prospecto, mencionando Unit CIE y realizando la transferencia correspondiente a la encuesta de satisfacción» (calidad, 16/12/2026).",
+   "ejemplo": "«Cumple con el protocolo completo de despedida, mencionando el nombre del prospecto, la Unidad CIE y realizando la transferencia a la encuesta de satisfacción» (calidad, 17/12/2026).",
    "porQueImporta": "Son los puntos que más pesan en el score y los más fáciles de recuperar: sin presentación no hay confianza, sin día y hora la oportunidad se enfría y sin encuesta la llamada no se cierra completa.",
    "accion": "Abrir en los primeros 8 segundos con «Hola, [nombre], te saluda [tu nombre] de la Universidad Continental» y cerrar siempre con evaluación agendada con día y hora, nombre del prospecto, Unit CIE y transferencia a la encuesta.",
    "tecnica": "tec_16"
@@ -46,7 +46,7 @@
    "tipo": "mala_costumbre",
    "titulo": "Proceso de admisión explicado a medias",
    "queVimos": "Se menciona la evaluación de admisión sin detallar los pasos, los requisitos, que es virtual y con cámara, ni se acuerda cuándo se rinde.",
-   "veces": "25 llamadas · 16 asesores · 3.ª semana seguida",
+   "veces": "35 llamadas · 18 asesores · 4.ª semana seguida",
    "asesores": [
     "Ana Maria Padilla Parra",
     "Betsabeth Alexandra Rojas Palacios",
@@ -65,7 +65,7 @@
     "Patricia Roxana Mercado Zacarias",
     "Ruth Alexandra Mauricio Verde"
    ],
-   "ejemplo": "«Desarrolla el proceso de admisión y verifica que las dudas sobre las sedes y ubicación queden resueltas» (calidad, 16/12/2026).",
+   "ejemplo": "«Explica el proceso de admisión y presenta al menos dos diferenciales» (calidad, 17/12/2026).",
    "porQueImporta": "Si el prospecto no entiende qué sigue y cuándo, la decisión se posterga y la vacante se enfría.",
    "accion": "Explicar en tres pasos: evaluación virtual desde computadora o laptop con cámara (no es examen de conocimientos), qué necesita tener a mano y fecha y hora acordadas hoy o mañana.",
    "tecnica": "tec_32"
@@ -74,17 +74,18 @@
    "tipo": "mala_practica",
    "titulo": "Descuentos y beneficios antes de conocer cuánto puede invertir",
    "queVimos": "Ante una barrera económica se presentan descuentos y alternativas sin preguntar antes qué monto puede asumir el prospecto, ni cuándo cobra, ni qué ha cambiado respecto a lo que le informaron antes. En un caso se sugirió pedir dinero prestado.",
-   "veces": "9 llamadas · 7 asesores",
+   "veces": "10 llamadas · 8 asesores · 2.ª semana seguida",
    "asesores": [
+    "Edward Nelson Gonzales Villaneda",
+    "Jean Carlos Espinoza Atoc",
+    "Jorge Luis Valencia Cardenas",
+    "Judith Rocio Vila Incaroca",
     "Justyn Flores Solano",
     "Milagros Torres Santos",
-    "Nicol Alisson Romero Espinoza",
-    "Jean Carlos Espinoza Atoc",
     "Orlando Jesus Pintado Sandoval",
-    "Ruth Alexandra Mauricio Verde",
-    "Judith Rocio Vila Incaroca"
+    "Ruth Alexandra Mauricio Verde"
    ],
-   "ejemplo": "«Profundiza en la capacidad económica del prospecto antes de presentar alternativas comerciales» (calidad, 16/12/2026).",
+   "ejemplo": "«Profundiza en la capacidad económica y brinda información completa sobre la inversión» (calidad, 17/12/2026).",
    "porQueImporta": "El descuento sin contexto se vuelve una lista de datos que no responde a la preocupación real y deja al prospecto con la sensación de que el precio cambió.",
    "accion": "Primero preguntar «¿cuánto tenías previsto invertir y qué monto te sentirías cómodo asumiendo al mes?», luego conectar con dos diferenciadores y recién después presentar los descuentos vigentes. Nunca sugerir préstamos.",
    "tecnica": "tec_22"
@@ -92,33 +93,41 @@
   {
    "tipo": "mala_practica",
    "titulo": "Prometer lo que aún no está confirmado",
-   "queVimos": "Se asegura que los descuentos duran toda la carrera sin explicar sus condiciones, que se convalidan uno o dos años antes de la evaluación de la facultad o beneficios que no están autorizados, y se usa urgencia sin sustento.",
-   "veces": "6 llamadas · 6 asesores",
+   "queVimos": "Se asegura que los descuentos duran toda la carrera sin explicar sus condiciones, se estiman convalidaciones o se da a entender garantía antes de la evaluación, y se usa escasez sin respaldo, como decir que solo quedan tres vacantes.",
+   "veces": "17 llamadas · 11 asesores · 2.ª semana seguida",
    "asesores": [
     "Angelo Jaime Franco Sarmiento",
-    "Betsabeth Alexandra Rojas Palacios",
-    "Jimena del Rosario Vera Osores",
+    "Edward Nelson Gonzales Villaneda",
+    "Jean Carlos Espinoza Atoc",
+    "Jorge Luis Valencia Cardenas",
     "Judith Rocio Vila Incaroca",
+    "Justyn Flores Solano",
+    "Lisette Valeria Blanco Chuco",
+    "Melissa Leslie Fernadez Avalos",
+    "Orlando Jesus Pintado Sandoval",
     "Patricia Roxana Mercado Zacarias",
     "Ruth Alexandra Mauricio Verde"
    ],
-   "ejemplo": "«Evita asegurar que el prospecto podrá convalidar uno o dos años de estudios sin contar previamente con la evaluación de la facultad» (calidad, 16/12/2026).",
+   "ejemplo": "«Evita afirmar que existen únicamente tres vacantes si no cuentas con información verificable» (calidad, 17/12/2026).",
    "porQueImporta": "Genera expectativas incorrectas que se rompen al matricularse y dañan la confianza y la reputación de la universidad.",
    "accion": "Decir siempre la condición junto con el beneficio («el 10 % en cuotas aplica según términos y condiciones, te los envío ahora por WhatsApp») y la convalidación como «la evalúa el área académica por sílabos, no te prometo años».",
-   "tecnica": "tec_08"
+   "tecnica": "tec_06"
   },
   {
    "tipo": "buena_practica",
    "titulo": "Seguimiento con día y hora exactos",
    "queVimos": "Llamadas que terminan con la evaluación o el contacto agendado con día y hora concretos, en lugar de dejar la continuidad abierta.",
-   "veces": "7 llamadas · Judith (16/12, seguimiento el lunes), Melissa y Ruth (16/12, evaluación virtual al día siguiente a las 10:00 a. m.), Ruth (16/12, horario específico para retomar), Milagros (13/12), Nicol (14/12) y Patricia (14/12)",
+   "veces": "8 llamadas · Judith (16/12, seguimiento el lunes), Melissa y Ruth (16/12, evaluación virtual al día siguiente a las 10:00 a. m.), Jorge (17/12, seguimiento el viernes 18 por la tarde), María (17/12, nuevo contacto a las 3:00 p. m.), Jean (17/12, llamada al día siguiente) y Milagros (13/12)",
    "asesores": [
+    "Jean Carlos Espinoza Atoc",
+    "Jorge Luis Valencia Cardenas",
     "Judith Rocio Vila Incaroca",
+    "Maria Alejandra Pino Contreras",
     "Melissa Leslie Fernadez Avalos",
-    "Ruth Alexandra Mauricio Verde",
     "Milagros Torres Santos",
     "Nicol Alisson Romero Espinoza",
-    "Patricia Roxana Mercado Zacarias"
+    "Patricia Roxana Mercado Zacarias",
+    "Ruth Alexandra Mauricio Verde"
    ],
    "ejemplo": "«Consigues avances concretos en la gestión, coordinando la evaluación virtual para el día siguiente a las 10:00 a. m.» (calidad, 16/12/2026).",
    "porQueImporta": "Un compromiso con hora convierte una promesa vaga en un siguiente paso real y sube la probabilidad de que el prospecto rinda su evaluación.",
@@ -129,13 +138,16 @@
    "tipo": "buena_practica",
    "titulo": "Retomar el contacto previo y preguntar por qué no avanzó",
    "queVimos": "Se abre la llamada recordando la conversación o el WhatsApp anterior y se explora qué impidió avanzar la vez pasada, lo que acorta la confianza y ordena la indagación.",
-   "veces": "6 llamadas · Milagros (16/12, retomó su solicitud anterior y preguntó por qué no continuó), Melissa y Ruth (16/12, retomaron el WhatsApp previo), Betsabeth (14/12), Melissa (14/12) y Cecilia (11/12)",
+   "veces": "7 llamadas · Patricia, Lisette y Diana (17/12, retomaron el contacto o chat previo), Milagros (16/12), Melissa y Ruth (16/12) y Betsabeth (14/12)",
    "asesores": [
-    "Milagros Torres Santos",
-    "Melissa Leslie Fernadez Avalos",
-    "Ruth Alexandra Mauricio Verde",
     "Betsabeth Alexandra Rojas Palacios",
-    "Cecilia Esther Aliaga Lapa"
+    "Cecilia Esther Aliaga Lapa",
+    "Diana Carol Taipe Rojas",
+    "Lisette Valeria Blanco Chuco",
+    "Melissa Leslie Fernadez Avalos",
+    "Milagros Torres Santos",
+    "Patricia Roxana Mercado Zacarias",
+    "Ruth Alexandra Mauricio Verde"
    ],
    "ejemplo": "«Retomas el contacto previo por WhatsApp, confirmas el interés de la prospecto y mantienes una comunicación cercana desde el inicio» (calidad, 16/12/2026).",
    "porQueImporta": "El prospecto siente continuidad y no una llamada en frío; además revela el obstáculo real desde el primer minuto.",
@@ -159,6 +171,6 @@
  "acciones": [
   "Protocolo completo en cada llamada: presentación en 8 segundos, evaluación agendada con día y hora, nombre del prospecto, Unit CIE y encuesta.",
   "Briefing «primero la pregunta, después el descuento»: preguntar cuánto puede invertir y cuándo cobra antes de hablar de descuentos, y nunca sugerir préstamos.",
-  "Decir siempre la condición junto con el beneficio y la convalidación como «la evalúa el área académica», sin prometer años ni beneficios no autorizados."
+  "Decir siempre la condición junto con el beneficio, la convalidación como «la evalúa el área académica» y nunca usar escasez (como «solo quedan tres vacantes») sin dato verificable."
  ]
 }
