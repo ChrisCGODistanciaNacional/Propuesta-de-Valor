@@ -1,20 +1,20 @@
 {
- "actualizado": "21/12/2026",
+ "actualizado": "22/12/2026",
  "periodo": {
-  "desde": "15/12/2026",
-  "hasta": "21/12/2026"
+  "desde": "16/12/2026",
+  "hasta": "22/12/2026"
  },
  "base": {
   "llamadas": 109,
   "asesores": 20
  },
- "titular": "Lo que más se repitió: 107 de 109 llamadas sin derivar a la encuesta ni presentarse completo, y 44 con la admisión explicada a medias. Siguen las promesas sin respaldo (convalidación estimada, escasez de vacantes) y los descuentos propios. Lo bueno: seguimientos con hora exacta y explicaciones de inversión ordenadas.",
+ "titular": "Lo que más se repitió: 107 de 109 llamadas sin derivar a la encuesta ni presentarse completo, y 39 con la admisión explicada a medias. Siguen las promesas sin respaldo (convalidación estimada, escasez de vacantes) y los descuentos propios. Lo bueno: seguimientos con hora exacta e inversión explicada con orden.",
  "items": [
   {
    "tipo": "mala_costumbre",
    "titulo": "Pasos que se saltan: presentación, encuesta, hora de seguimiento y cierres parciales",
    "queVimos": "La llamada arranca sin el nombre del asesor y de la Universidad Continental, o sin usar el nombre del prospecto, avanza sin cierres parciales y termina sin día y hora de seguimiento ni transferencia a la encuesta.",
-   "veces": "107 llamadas sin encuesta · 107 sin presentación completa · 54 sin día y hora · 20 sin cierres parciales · 20 asesores · semana tras semana",
+   "veces": "107 llamadas sin encuesta · 107 sin presentación completa · 50 sin día y hora · 19 sin cierres parciales · 20 asesores · semana tras semana",
    "asesores": [
     "Ana Maria Padilla Parra",
     "Angelo Jaime Franco Sarmiento",
@@ -37,7 +37,7 @@
     "Patricia Roxana Mercado Zacarias",
     "Ruth Alexandra Mauricio Verde"
    ],
-   "ejemplo": "«Despídete con tu nombre y el de la institución, y deriva a la encuesta de satisfacción» (calidad, 21/12/2026).",
+   "ejemplo": "«Despídete con tu nombre y el de la institución, y deriva a la encuesta de satisfacción» (calidad, 22/12/2026).",
    "porQueImporta": "Son los puntos que más pesan en el score y los más fáciles de recuperar: sin presentación no hay confianza, sin día y hora la oportunidad se enfría y sin encuesta la llamada no queda completa.",
    "accion": "Abrir en los primeros 8 segundos con «Hola, [nombre], te saluda [tu nombre] de la Universidad Continental» y cerrar siempre con evaluación agendada con día y hora, nombre del prospecto, Unit CIE y transferencia a la encuesta.",
    "tecnica": "tec_16"
@@ -46,7 +46,7 @@
    "tipo": "mala_costumbre",
    "titulo": "Proceso de admisión explicado a medias",
    "queVimos": "Se menciona la evaluación de admisión sin detallar que es virtual, con cámara y no de conocimientos, sin acordar cuándo se rinde y, en algunos casos, llamándola examen o «no eliminatoria».",
-   "veces": "44 llamadas · 18 asesores · 6.ª semana seguida",
+   "veces": "39 llamadas · 16 asesores · 7.ª semana seguida",
    "asesores": [
     "Ana Maria Padilla Parra",
     "Angelo Jaime Franco Sarmiento",
@@ -55,14 +55,12 @@
     "Edward Nelson Gonzales Villaneda",
     "Isai Yuliño Mercado Bravo",
     "Jean Carlos Espinoza Atoc",
-    "Jimena del Rosario Vera Osores",
     "Jorge Luis Valencia Cardenas",
     "Judith Rocio Vila Incaroca",
     "Justyn Flores Solano",
     "Lisette Valeria Blanco Chuco",
     "Maria Alejandra Pino Contreras",
     "Milagros Torres Santos",
-    "Nicol Alisson Romero Espinoza",
     "Orlando Jesus Pintado Sandoval",
     "Patricia Roxana Mercado Zacarias",
     "Ruth Alexandra Mauricio Verde"
@@ -76,19 +74,18 @@
    "tipo": "mala_practica",
    "titulo": "Prometer o presionar con lo que no está confirmado",
    "queVimos": "Se estima cuántos cursos, ciclos o años se convalidarán antes de evaluar los sílabos, se presiona con vacantes limitadas o con que el beneficio pasa a otro estudiante, y se ofrecen descuentos o la exoneración del seguro sin que correspondan.",
-   "veces": "24 llamadas · 15 asesores · 4.ª semana seguida",
+   "veces": "32 llamadas · 14 asesores · 5.ª semana seguida",
    "asesores": [
     "Ana Maria Padilla Parra",
-    "Angelo Jaime Franco Sarmiento",
-    "Cecilia Esther Aliaga Lapa",
-    "Edward Nelson Gonzales Villaneda",
+    "Betsabeth Alexandra Rojas Palacios",
+    "Diana Carol Taipe Rojas",
     "Isai Yuliño Mercado Bravo",
+    "Jean Carlos Espinoza Atoc",
     "Jimena del Rosario Vera Osores",
     "Jorge Luis Valencia Cardenas",
     "Judith Rocio Vila Incaroca",
     "Lisette Valeria Blanco Chuco",
     "Maria Alejandra Pino Contreras",
-    "Melissa Leslie Fernadez Avalos",
     "Milagros Torres Santos",
     "Nicol Alisson Romero Espinoza",
     "Orlando Jesus Pintado Sandoval",
