@@ -1,20 +1,20 @@
 {
- "actualizado": "22/12/2026",
+ "actualizado": "23/12/2026",
  "periodo": {
-  "desde": "16/12/2026",
-  "hasta": "22/12/2026"
+  "desde": "17/12/2026",
+  "hasta": "23/12/2026"
  },
  "base": {
-  "llamadas": 109,
+  "llamadas": 110,
   "asesores": 20
  },
- "titular": "Lo que más se repitió: 107 de 109 llamadas sin derivar a la encuesta ni presentarse completo, y 39 con la admisión explicada a medias. Siguen las promesas sin respaldo (convalidación estimada, escasez de vacantes) y los descuentos propios. Lo bueno: seguimientos con hora exacta e inversión explicada con orden.",
+ "titular": "Lo que más se repitió: 110 de 110 llamadas sin presentación completa ni uso del nombre del prospecto, y 109 sin derivar a la encuesta. También siguen la admisión explicada a medias y los diminutivos. Lo bueno: seguimientos con día y hora y simulaciones de convalidación bien planteadas.",
  "items": [
   {
    "tipo": "mala_costumbre",
    "titulo": "Pasos que se saltan: presentación, encuesta, hora de seguimiento y cierres parciales",
    "queVimos": "La llamada arranca sin el nombre del asesor y de la Universidad Continental, o sin usar el nombre del prospecto, avanza sin cierres parciales y termina sin día y hora de seguimiento ni transferencia a la encuesta.",
-   "veces": "107 llamadas sin encuesta · 107 sin presentación completa · 50 sin día y hora · 19 sin cierres parciales · 20 asesores · semana tras semana",
+   "veces": "110 sin presentación completa · 109 sin encuesta · 54 sin día y hora · 18 sin cierres parciales · 20 asesores · semana tras semana",
    "asesores": [
     "Ana Maria Padilla Parra",
     "Angelo Jaime Franco Sarmiento",
@@ -37,44 +37,42 @@
     "Patricia Roxana Mercado Zacarias",
     "Ruth Alexandra Mauricio Verde"
    ],
-   "ejemplo": "«Despídete con tu nombre y el de la institución, y deriva a la encuesta de satisfacción» (calidad, 22/12/2026).",
+   "ejemplo": "«Despídete con tu nombre y el de la institución, y deriva a la encuesta de satisfacción» (calidad, 23/12/2026).",
    "porQueImporta": "Son los puntos que más pesan en el score y los más fáciles de recuperar: sin presentación no hay confianza, sin día y hora la oportunidad se enfría y sin encuesta la llamada no queda completa.",
-   "accion": "Abrir en los primeros 8 segundos con «Hola, [nombre], te saluda [tu nombre] de la Universidad Continental» y cerrar siempre con evaluación agendada con día y hora, nombre del prospecto, Unit CIE y transferencia a la encuesta.",
+   "accion": "Abrir en los primeros 8 segundos con «Hola, [nombre], te saluda [tu nombre] de la Universidad Continental» y cerrar siempre con evaluación agendada con día y hora, nombre del prospecto y transferencia a la encuesta.",
    "tecnica": "tec_16"
   },
   {
    "tipo": "mala_costumbre",
    "titulo": "Proceso de admisión explicado a medias",
-   "queVimos": "Se menciona la evaluación de admisión sin detallar que es virtual, con cámara y no de conocimientos, sin acordar cuándo se rinde y, en algunos casos, llamándola examen o «no eliminatoria».",
-   "veces": "39 llamadas · 16 asesores · 7.ª semana seguida",
+   "queVimos": "Se menciona la evaluación de admisión sin detallar que es virtual, con cámara y con una nota mínima, sin acordar cuándo se rinde y, en algunos casos, sin explicar que si la aprueba obtiene su ingreso.",
+   "veces": "35 llamadas · 14 asesores · 8.ª semana seguida",
    "asesores": [
     "Ana Maria Padilla Parra",
     "Angelo Jaime Franco Sarmiento",
     "Betsabeth Alexandra Rojas Palacios",
     "Diana Carol Taipe Rojas",
-    "Edward Nelson Gonzales Villaneda",
     "Isai Yuliño Mercado Bravo",
     "Jean Carlos Espinoza Atoc",
     "Jorge Luis Valencia Cardenas",
     "Judith Rocio Vila Incaroca",
     "Justyn Flores Solano",
-    "Lisette Valeria Blanco Chuco",
     "Maria Alejandra Pino Contreras",
-    "Milagros Torres Santos",
+    "Nicol Alisson Romero Espinoza",
     "Orlando Jesus Pintado Sandoval",
     "Patricia Roxana Mercado Zacarias",
     "Ruth Alexandra Mauricio Verde"
    ],
-   "ejemplo": "«No digas que la evaluación no es eliminatoria: explica que si la aprueba, obtiene su ingreso» (calidad, 21/12/2026).",
+   "ejemplo": "«Menciona la nota mínima de la evaluación» (calidad, 23/12/2026).",
    "porQueImporta": "Si el prospecto no entiende qué sigue y cuándo, la decisión se posterga y la vacante se enfría.",
-   "accion": "Explicar en tres pasos: evaluación virtual desde computadora o laptop con cámara (no es examen de conocimientos), qué necesita tener a mano y fecha y hora acordadas hoy o mañana. Decir «evaluación de admisión», sin garantizar el ingreso.",
+   "accion": "Explicar en tres pasos: evaluación virtual desde computadora o laptop con cámara (no es examen de conocimientos), nota mínima y qué necesita a mano, y fecha y hora acordadas hoy o mañana.",
    "tecnica": "tec_32"
   },
   {
-   "tipo": "mala_practica",
-   "titulo": "Prometer o presionar con lo que no está confirmado",
-   "queVimos": "Se estima cuántos cursos, ciclos o años se convalidarán antes de evaluar los sílabos, se presiona con vacantes limitadas o con que el beneficio pasa a otro estudiante, y se ofrecen descuentos o la exoneración del seguro sin que correspondan.",
-   "veces": "32 llamadas · 14 asesores · 5.ª semana seguida",
+   "tipo": "mala_costumbre",
+   "titulo": "Propuesta de valor sin dos diferenciales conectados con el prospecto",
+   "queVimos": "Se explica la modalidad y el proceso, pero no se presentan al menos dos diferenciales ni se conectan con la motivación y la situación del prospecto (por qué eligió la carrera, su trabajo, su meta).",
+   "veces": "40 llamadas · 15 asesores · 12 con indagación débil",
    "asesores": [
     "Ana Maria Padilla Parra",
     "Betsabeth Alexandra Rojas Palacios",
@@ -89,63 +87,92 @@
     "Milagros Torres Santos",
     "Nicol Alisson Romero Espinoza",
     "Orlando Jesus Pintado Sandoval",
+    "Patricia Roxana Mercado Zacarias",
     "Ruth Alexandra Mauricio Verde"
    ],
-   "ejemplo": "«Evita utilizar argumentos de escasez o afirmar que existen únicamente tres vacantes si no cuentas con información verificable» (calidad, 17/12/2026).",
-   "porQueImporta": "Una promesa que luego no se cumple rompe la confianza y deja al asesor y a la universidad expuestos; la transparencia vende más a mediano plazo.",
-   "accion": "Decir «la convalidación la define el área académica al evaluar tus sílabos» sin cifras; comunicar solo descuentos oficiales y plazos con fecha confirmada; ante una barrera económica, preguntar primero cuánto puede asumir.",
+   "ejemplo": "«Indaga por qué quiere estudiar la carrera y presenta al menos 2 diferenciales» (calidad, 23/12/2026).",
+   "porQueImporta": "Sin motivación descubierta, la propuesta suena genérica y el prospecto la compara solo por precio.",
+   "accion": "Preguntar «¿qué te motiva a estudiar esta carrera ahora?» y, con su respuesta, presentar dos diferenciales (clases grabadas, certificaciones progresivas, Nexus) ligados a su caso.",
+   "tecnica": "tec_09"
+  },
+  {
+   "tipo": "mala_practica",
+   "titulo": "Descuentos o escasez fuera de la política oficial",
+   "queVimos": "Se presentan descuentos como exclusivos de una ciudad o condicionados, se exonera el seguro o se presiona con vacantes limitadas sin información verificable.",
+   "veces": "14 llamadas · 10 asesores",
+   "asesores": [
+    "Ana Maria Padilla Parra",
+    "Isai Yuliño Mercado Bravo",
+    "Jimena del Rosario Vera Osores",
+    "Judith Rocio Vila Incaroca",
+    "Maria Alejandra Pino Contreras",
+    "Melissa Leslie Fernadez Avalos",
+    "Nicol Alisson Romero Espinoza",
+    "Orlando Jesus Pintado Sandoval",
+    "Patricia Roxana Mercado Zacarias",
+    "Ruth Alexandra Mauricio Verde"
+   ],
+   "ejemplo": "«Aplica los descuentos según la política oficial, sin presentarlos como exclusivos de cada ciudad» (calidad, 22/12/2026).",
+   "porQueImporta": "Una promesa que luego no se cumple rompe la confianza y deja al asesor y a la universidad expuestos.",
+   "accion": "Comunicar solo descuentos oficiales y vigencias con fecha confirmada; ante una duda de precio, preguntar primero cuánto puede asumir y motivar con Nexus y Taller de Excel certificado.",
    "tecnica": "tec_06"
   },
   {
    "tipo": "mala_practica",
-   "titulo": "Pedir al prospecto que rechace a otros asesores",
-   "queVimos": "Se le pide al prospecto que descarte a otros asesores para quedarse con uno solo, en lugar de resolver la asignación por los canales internos.",
-   "veces": "4 llamadas · 2 asesores · 2.ª semana seguida",
+   "titulo": "Diminutivos y muletillas que restan profesionalismo",
+   "queVimos": "Aparecen palabras como «mensajito», «llamadita» o «minutitos» y muletillas repetidas, que suavizan de más el mensaje.",
+   "veces": "14 llamadas · 8 asesores",
    "asesores": [
-    "Betsabeth Alexandra Rojas Palacios",
-    "Jimena del Rosario Vera Osores"
+    "Ana Maria Padilla Parra",
+    "Angelo Jaime Franco Sarmiento",
+    "Jean Carlos Espinoza Atoc",
+    "Judith Rocio Vila Incaroca",
+    "Melissa Leslie Fernadez Avalos",
+    "Milagros Torres Santos",
+    "Nicol Alisson Romero Espinoza",
+    "Orlando Jesus Pintado Sandoval"
    ],
-   "ejemplo": "«…sin pedir al prospecto que rechace a otros asesores» (calidad, 17/12/2026).",
-   "porQueImporta": "Pone al prospecto en medio de un tema interno y daña la imagen de la universidad.",
-   "accion": "Asignar el contacto por los canales internos y mantener un solo canal con el prospecto: el WhatsApp institucional.",
+   "ejemplo": "«Evita diminutivos como \"mensajito\"» (calidad, 17/12/2026).",
+   "porQueImporta": "El lenguaje cercano ayuda, pero los diminutivos minimizan la seriedad de una decisión de estudios.",
+   "accion": "Cambiar «mensajito» por «mensaje», «llamadita» por «llamada»; mantener la calidez con el nombre del prospecto y preguntas abiertas.",
    "tecnica": null
   },
   {
    "tipo": "buena_practica",
-   "titulo": "Seguimiento con día y hora exactos",
-   "queVimos": "Se deja el siguiente paso con hora concreta, por ejemplo una respuesta en una hora, una llamada a las 4:00 p. m. o la evaluación agendada con fecha y hora.",
-   "veces": "5 llamadas · 5 asesores · Cecilia (18/12), Ana (18/12), María (20/12), Angelo (20/12) y Jean (21/12)",
+   "titulo": "Simulación de convalidación presentada como referencial",
+   "queVimos": "Ante la duda de convalidación, se ofreció una simulación con el récord de notas, aclarando que es referencial y que la define el área académica, sin estimar cursos.",
+   "veces": "3 llamadas · 3 asesores · Jimena (18/12), Isai (21/12) y Patricia (23/12)",
    "asesores": [
-    "Cecilia Esther Aliaga Lapa",
-    "Ana Maria Padilla Parra",
-    "Maria Alejandra Pino Contreras",
-    "Angelo Jaime Franco Sarmiento",
-    "Jean Carlos Espinoza Atoc"
+    "Jimena del Rosario Vera Osores",
+    "Isai Yuliño Mercado Bravo",
+    "Patricia Roxana Mercado Zacarias"
    ],
-   "ejemplo": "«Agendaste la evaluación con fecha y hora, explicaste la regla de reprogramación» (calidad, 21/12/2026).",
-   "porQueImporta": "Una hora acordada convierte el interés en un compromiso y evita que la oportunidad se enfríe.",
-   "accion": "Enseñar este cierre en el equipo: proponer dos horas concretas, anotarlas y confirmarlas por el WhatsApp institucional.",
-   "tecnica": "tec_16"
+   "ejemplo": "«Ofreciste una simulación con su récord de notas, aclarando que es referencial» (calidad, 18/12/2026).",
+   "porQueImporta": "Convierte la duda en un dato concreto sin prometer de más y mantiene al prospecto avanzando.",
+   "accion": "Enseñar la frase: «con tu récord de notas hacemos una simulación referencial; la convalidación oficial la define el área académica por sílabos».",
+   "tecnica": "tec_14"
   },
   {
    "tipo": "buena_practica",
-   "titulo": "Inversión explicada desde el monto regular hacia los beneficios",
-   "queVimos": "Se parte del monto regular, se aplica cada beneficio paso a paso, se explican las cuotas y los cálculos salen correctos.",
-   "veces": "3 llamadas · 3 asesores · Jean, Ana y Ruth (21/12)",
+   "titulo": "Seguimiento con día y hora exactos",
+   "queVimos": "Se cerró la llamada con fecha y hora concretas de seguimiento y envío de información por WhatsApp durante la llamada.",
+   "veces": "5 llamadas · 5 asesores · Judith, Ana, Edward, Nicol y Angelo (22 y 23/12) · 2.ª semana seguida",
    "asesores": [
-    "Jean Carlos Espinoza Atoc",
+    "Judith Rocio Vila Incaroca",
     "Ana Maria Padilla Parra",
-    "Ruth Alexandra Mauricio Verde"
+    "Edward Nelson Gonzales Villaneda",
+    "Nicol Alisson Romero Espinoza",
+    "Angelo Jaime Franco Sarmiento"
    ],
-   "ejemplo": "«Partiste del monto regular, aplicaste cada beneficio, explicaste el costo por crédito y las cinco cuotas» (calidad, 21/12/2026).",
-   "porQueImporta": "El prospecto entiende de dónde sale cada número y deja de ver el precio como una sorpresa.",
-   "accion": "Replicar el orden: valor regular, beneficio, monto final, una idea por frase, validando después de cada cifra.",
-   "tecnica": "tec_10"
+   "ejemplo": "«Agendaste la llamada con fecha y hora (domingo a las 10 a. m.)» (calidad, 23/12/2026).",
+   "porQueImporta": "Un seguimiento con día y hora mantiene el avance y evita que la oportunidad se enfríe.",
+   "accion": "Replicar el cierre: acordar día y hora, confirmar que el WhatsApp llegó y, mejor aún, agendar la evaluación en lugar de otra llamada.",
+   "tecnica": "tec_16"
   }
  ],
  "acciones": [
-  "Protocolo completo en cada llamada: presentación en 8 segundos, evaluación agendada con día y hora, nombre del prospecto, Unit CIE y encuesta.",
-  "Briefing «la convalidación la evalúa el área académica»: sin estimar cursos, sin presionar con vacantes y solo con descuentos oficiales.",
-  "Explicar la evaluación de admisión en tres pasos y un solo canal: WhatsApp institucional, sin pedirle al prospecto que rechace a otros asesores."
+  "Protocolo completo en cada llamada: presentación en 8 segundos con nombre y Universidad Continental, uso del nombre del prospecto, evaluación con día y hora y encuesta.",
+  "Indagar la motivación («¿por qué esta carrera ahora?») y presentar dos diferenciales conectados con su caso antes de hablar de pagos.",
+  "Explicar la evaluación en tres pasos (virtual con cámara, nota mínima, fecha hoy o mañana) y comunicar solo descuentos oficiales, sin diminutivos."
  ]
 }

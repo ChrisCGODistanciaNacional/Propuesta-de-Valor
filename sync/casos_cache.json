@@ -1317,11 +1317,211 @@
  },
  "Edward Nelson Gonzales Villaneda|paso3": {
   "stage": "paso3",
-  "base": "2fe047d0de85",
+  "base": "a562e5a06115",
   "v": 2,
-  "conclusion": "Respondiste bien sus dudas de conectividad y prácticas con las clases grabadas y los convenios a nivel nacional, y dejaste acordada una llamada de seguimiento para fin de mes.",
-  "tecId": null,
-  "tipo": "speech"
+  "conclusion": "Indicaste el plazo de los documentos de convalidación y los horarios de la evaluación. Evita decir que en la evaluación 'no se desaprueba': explica que, si la aprueba, obtiene su ingreso, y diferencia el curso adelantado de enero del inicio regular en marzo.",
+  "tecId": "tec_10",
+  "tipo": "speech",
+  "titulo": "Si aprueba, obtiene su ingreso",
+  "grupo": "resolver",
+  "porQue": "Reemplaza una frase imprecisa por una explicación honesta: se evalúa, se aprueba y se ingresa.",
+  "dialogo": [
+   {
+    "quien": "cliente",
+    "texto": "¿Y si desapruebo la evaluación?"
+   },
+   {
+    "quien": "asesor",
+    "texto": "Edward, la evaluación es virtual con un docente y tiene una nota mínima; si la aprueba, obtienes tu ingreso. Te explico qué se evalúa para que llegues tranquilo. ¿Vamos bien?"
+   },
+   {
+    "quien": "cliente",
+    "texto": "Ya, ¿qué me preguntan?"
+   },
+   {
+    "quien": "asesor",
+    "texto": "Es una conversación guiada, desde computadora o laptop con cámara, no es un examen de conocimientos de memoria. ¿Eso te da más seguridad?"
+   },
+   {
+    "quien": "cliente",
+    "texto": "Sí, me preocupaba."
+   },
+   {
+    "quien": "asesor",
+    "texto": "Con tu experiencia previa te irá bien. Y si algo no sale a la primera, lo vemos en el proceso. ¿Hasta ahí claro?"
+   },
+   {
+    "quien": "cliente",
+    "texto": "Claro."
+   },
+   {
+    "quien": "asesor",
+    "texto": "Perfecto, entonces el siguiente paso es elegir tu día. ¿Hoy o mañana?"
+   }
+  ],
+  "speech": "Edward, la evaluación es virtual con un docente y tiene una nota mínima; si la aprueba, obtienes tu ingreso. Te explico qué se evalúa para que llegues tranquilo. ¿Vamos bien?\n\nEs una conversación guiada, desde computadora o laptop con cámara, no es un examen de conocimientos de memoria. ¿Eso te da más seguridad?\n\nCon tu experiencia previa te irá bien. Y si algo no sale a la primera, lo vemos en el proceso. ¿Hasta ahí claro?\n\nPerfecto, entonces el siguiente paso es elegir tu día. ¿Hoy o mañana?",
+  "variantes": [
+   {
+    "titulo": "Nexus de enero vs. inicio de marzo",
+    "grupo": "resolver",
+    "porQue": "Evita la confusión entre el curso adelantado y el inicio regular, y convierte Nexus en motivación.",
+    "dialogo": [
+     {
+      "quien": "cliente",
+      "texto": "¿Entonces empiezo en enero?"
+     },
+     {
+      "quien": "asesor",
+      "texto": "Casi, Edward. En enero llevas Nexus, que son cursos adelantados; las clases regulares de 2027-1 comienzan en marzo. ¿Te queda clara la diferencia?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Ah, entonces enero es opcional."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Es un regalo por matricularte: adelantas cursos y llegas a marzo con ventaja. ¿Te imaginas empezar tu carrera ya con cursos avanzados?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Eso me gusta."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Y si te matriculas con tiempo, aseguras tu lugar en Nexus. ¿Cómo lo ves?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Me interesa."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Genial, vamos a dejar lista tu evaluación para entrar a ambos."
+     }
+    ],
+    "speech": "Casi, Edward. En enero llevas Nexus, que son cursos adelantados; las clases regulares de 2027-1 comienzan en marzo. ¿Te queda clara la diferencia?\n\nEs un regalo por matricularte: adelantas cursos y llegas a marzo con ventaja. ¿Te imaginas empezar tu carrera ya con cursos avanzados?\n\nY si te matriculas con tiempo, aseguras tu lugar en Nexus. ¿Cómo lo ves?\n\nGenial, vamos a dejar lista tu evaluación para entrar a ambos."
+   },
+   {
+    "titulo": "Partir del miedo a desaprobar",
+    "grupo": "resolver",
+    "porQue": "Atiende la emoción detrás de la pregunta y reemplaza una promesa vacía por información verificable.",
+    "dialogo": [
+     {
+      "quien": "cliente",
+      "texto": "No quiero gastar y que me digan que no ingresé."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Tiene sentido, Edward. Por eso te explico cómo funciona: la evaluación tiene una nota mínima y quien la aprueba ingresa. ¿Hasta ahí claro?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "¿Y cómo me preparo?"
+     },
+     {
+      "quien": "asesor",
+      "texto": "Es virtual, con un docente, y revisa tu perfil y motivación. Te doy una guía por WhatsApp antes de rendirla. ¿Te sirve así?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Sí, mándamela."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Además, hay descuentos vigentes para quien decide ahora, y Nexus de regalo. ¿Quieres que fijemos tu evaluación?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Sí, veamos."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Perfecto, ¿te acomoda hoy o mañana?"
+     }
+    ],
+    "speech": "Tiene sentido, Edward. Por eso te explico cómo funciona: la evaluación tiene una nota mínima y quien la aprueba ingresa. ¿Hasta ahí claro?\n\nEs virtual, con un docente, y revisa tu perfil y motivación. Te doy una guía por WhatsApp antes de rendirla. ¿Te sirve así?\n\nAdemás, hay descuentos vigentes para quien decide ahora, y Nexus de regalo. ¿Quieres que fijemos tu evaluación?\n\nPerfecto, ¿te acomoda hoy o mañana?"
+   },
+   {
+    "titulo": "Siguiente objeción: plazo de documentos",
+    "grupo": "cerrar",
+    "porQue": "Anticipa la siguiente duda de convalidación con fechas claras y un siguiente paso concreto.",
+    "dialogo": [
+     {
+      "quien": "cliente",
+      "texto": "¿Hasta cuándo envío mis documentos de convalidación?"
+     },
+     {
+      "quien": "asesor",
+      "texto": "Hasta el plazo que te envío por WhatsApp, Edward; te lo marco para que no se pase. ¿Tienes tus documentos a la mano?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Los tengo en casa."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Entonces prepárate: certificado de estudios y sílabos. El área académica los revisa y no hay un número de cursos asegurado antes de eso. ¿Vamos bien?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Entiendo."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Mientras tanto avanzamos con tu evaluación para no perder fecha. ¿Cuál te acomoda?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Mañana en la tarde."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Anotado, te confirmo por WhatsApp."
+     }
+    ],
+    "speech": "Hasta el plazo que te envío por WhatsApp, Edward; te lo marco para que no se pase. ¿Tienes tus documentos a la mano?\n\nEntonces prepárate: certificado de estudios y sílabos. El área académica los revisa y no hay un número de cursos asegurado antes de eso. ¿Vamos bien?\n\nMientras tanto avanzamos con tu evaluación para no perder fecha. ¿Cuál te acomoda?\n\nAnotado, te confirmo por WhatsApp."
+   },
+   {
+    "titulo": "Cierre parcial y evaluación",
+    "grupo": "cerrar",
+    "porQue": "Cierra el paso 3 con una confirmación de que todo quedó claro y lleva a la evaluación de admisión.",
+    "dialogo": [
+     {
+      "quien": "cliente",
+      "texto": "Creo que ya entendí."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Excelente, Edward. Resumo: si aprueba la evaluación obtiene su ingreso, Nexus es en enero y las clases regulares en marzo. ¿Todo claro?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Sí."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Entonces el siguiente paso es tu evaluación, virtual, desde laptop con cámara. ¿La rindes hoy o mañana?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Mañana."
+     },
+     {
+      "quien": "asesor",
+      "texto": "¿Temprano o por la tarde?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Por la tarde."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Listo. Te escribo por WhatsApp para confirmarte la hora y los documentos."
+     }
+    ],
+    "speech": "Excelente, Edward. Resumo: si aprueba la evaluación obtiene su ingreso, Nexus es en enero y las clases regulares en marzo. ¿Todo claro?\n\nEntonces el siguiente paso es tu evaluación, virtual, desde laptop con cámara. ¿La rindes hoy o mañana?\n\n¿Temprano o por la tarde?\n\nListo. Te escribo por WhatsApp para confirmarte la hora y los documentos."
+   }
+  ]
  },
  "Jorge Luis Valencia Cardenas|paso3": {
   "stage": "paso3",
@@ -2533,15 +2733,211 @@
  },
  "Melissa Leslie Fernadez Avalos|paso3": {
   "stage": "paso3",
-  "base": "974771297975",
+  "base": "fb00c6d23813",
   "v": 2,
-  "conclusion": "Respondiste sus dudas entre Enfermería y Psicología, la orientaste a la alternativa disponible y compartiste información por WhatsApp con un seguimiento acordado. Te faltó dejar bien documentada su información y la gestión en el sistema para dar continuidad a la atención.",
-  "tecId": null,
-  "tipo": "accion",
-  "titulo": "Documenta la gestión en el sistema",
+  "conclusion": "Aclaraste el canal de contacto directo y le diste tu WhatsApp corporativo. Ahora explica la convalidación con los criterios oficiales (similitud de sílabos) y ofrece alternativas, como una carrera afín o una simulación, en lugar de desalentarla.",
+  "tecId": "tec_01",
+  "tipo": "speech",
+  "titulo": "Convalidación por sílabos",
   "grupo": "resolver",
-  "porQue": "Tu observación de esta llamada no es de speech sino de registro.",
-  "speech": "Al colgar, registra en el CRM su carrera de interés (Psicología), sus estudios previos, las dudas que resolviste y lo que enviaste por WhatsApp.\nTipifica el resultado de la llamada y agenda el seguimiento con fecha y hora exactas en el sistema.\nAsí cualquier asesor retoma su caso sin volver a preguntarle lo mismo."
+  "porQue": "Explica el criterio oficial sin prometer ni desalentar, y deja abierta una vía concreta de evaluación.",
+  "dialogo": [
+   {
+    "quien": "cliente",
+    "texto": "Ya estudié Administración, ¿me convalidan algo si estudio otra carrera?"
+   },
+   {
+    "quien": "asesor",
+    "texto": "César, eso lo define el área académica comparando sílabos, curso por curso; no hay un porcentaje fijo. ¿Qué cursos llevaste?"
+   },
+   {
+    "quien": "cliente",
+    "texto": "Contabilidad, Marketing, Estadística."
+   },
+   {
+    "quien": "asesor",
+    "texto": "Justo esos suelen compararse bien con otras carreras de gestión. Con tu documentación se revisa y ahí sabes con certeza. ¿Vamos bien?"
+   },
+   {
+    "quien": "cliente",
+    "texto": "¿Y si me dicen que no me convalidan casi nada?"
+   },
+   {
+    "quien": "asesor",
+    "texto": "Aun así avanzas con tu carrera nueva y hay beneficios como Nexus y certificaciones progresivas. Pero primero veamos tu caso real. ¿Te animas?"
+   },
+   {
+    "quien": "cliente",
+    "texto": "Sí, mándame lo que necesito."
+   },
+   {
+    "quien": "asesor",
+    "texto": "Perfecto, te envío por WhatsApp los documentos que se piden y lo revisamos juntos."
+   }
+  ],
+  "speech": "César, eso lo define el área académica comparando sílabos, curso por curso; no hay un porcentaje fijo. ¿Qué cursos llevaste?\n\nJusto esos suelen compararse bien con otras carreras de gestión. Con tu documentación se revisa y ahí sabes con certeza. ¿Vamos bien?\n\nAun así avanzas con tu carrera nueva y hay beneficios como Nexus y certificaciones progresivas. Pero primero veamos tu caso real. ¿Te animas?\n\nPerfecto, te envío por WhatsApp los documentos que se piden y lo revisamos juntos.",
+  "variantes": [
+   {
+    "titulo": "Carrera afín a su formación",
+    "grupo": "resolver",
+    "porQue": "Ofrece una alternativa en lugar de cerrar la puerta, conectando la formación previa con una carrera que aproveche más convalidación.",
+    "dialogo": [
+     {
+      "quien": "cliente",
+      "texto": "Creo que Derecho no me convalidaría nada."
+     },
+     {
+      "quien": "asesor",
+      "texto": "No lo descartemos, César. Dependerá de los sílabos, pero también podemos ver una carrera afín a tu formación en Administración, que pueda aprovechar más. ¿Qué te interesa de Derecho?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Me gusta la parte de contratos."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Eso conecta con gestión y negocios. Podemos comparar ambas opciones con tus cursos. ¿Te parece que revisemos cuál te conviene?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Sí, no había pensado en eso."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Y las dos se estudian a distancia, con clases en vivo y grabadas, ideal si vives en provincia. ¿Cuál te gustaría explorar primero?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Veamos las dos."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Perfecto, armo la comparación y te la envío por WhatsApp ahora mismo."
+     }
+    ],
+    "speech": "No lo descartemos, César. Dependerá de los sílabos, pero también podemos ver una carrera afín a tu formación en Administración, que pueda aprovechar más. ¿Qué te interesa de Derecho?\n\nEso conecta con gestión y negocios. Podemos comparar ambas opciones con tus cursos. ¿Te parece que revisemos cuál te conviene?\n\nY las dos se estudian a distancia, con clases en vivo y grabadas, ideal si vives en provincia. ¿Cuál te gustaría explorar primero?\n\nPerfecto, armo la comparación y te la envío por WhatsApp ahora mismo."
+   },
+   {
+    "titulo": "Ofrecer simulación de convalidación",
+    "grupo": "resolver",
+    "porQue": "La simulación convierte una duda en un dato concreto y mantiene al prospecto avanzando en el proceso.",
+    "dialogo": [
+     {
+      "quien": "cliente",
+      "texto": "Entonces no sé si vale la pena, mejor lo pienso."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Te entiendo, César. Para que decidas con datos, podemos hacer una simulación de convalidación con tus cursos. ¿Te parece?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "¿Y cuánto demora?"
+     },
+     {
+      "quien": "asesor",
+      "texto": "Solo necesito tu certificado de estudios o la lista de cursos; el área académica la revisa. ¿Lo tienes a la mano?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Sí, lo tengo en el celular."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Perfecto, envíamelo por mi WhatsApp corporativo. Mientras tanto, ¿qué carrera te gustaría simular?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Derecho y Administración."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Anotado. Con la simulación sabrás qué avanzas desde el inicio."
+     }
+    ],
+    "speech": "Te entiendo, César. Para que decidas con datos, podemos hacer una simulación de convalidación con tus cursos. ¿Te parece?\n\nSolo necesito tu certificado de estudios o la lista de cursos; el área académica la revisa. ¿Lo tienes a la mano?\n\nPerfecto, envíamelo por mi WhatsApp corporativo. Mientras tanto, ¿qué carrera te gustaría simular?\n\nAnotado. Con la simulación sabrás qué avanzas desde el inicio."
+   },
+   {
+    "titulo": "Siguiente objeción: vivir en provincia",
+    "grupo": "cerrar",
+    "porQue": "Resuelve la duda geográfica con la modalidad a distancia y deja la puerta abierta al cambio a presencial, sin desalentar.",
+    "dialogo": [
+     {
+      "quien": "cliente",
+      "texto": "Vivo en provincia, ¿tendría que viajar?"
+     },
+     {
+      "quien": "asesor",
+      "texto": "No, César: estudias a distancia, con clases en vivo y grabadas, y puedes cambiar a presencial más adelante si quieres. ¿Eso te ayuda?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Sí, eso me gusta."
+     },
+     {
+      "quien": "asesor",
+      "texto": "La evaluación de admisión también es virtual, desde computadora o laptop con cámara. ¿Tienes una cerca?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Sí, tengo laptop."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Genial. Con tu laptop y tu WhatsApp ya tienes todo para empezar. Hay descuentos vigentes para decidir en esta llamada. ¿Cómo lo ves?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Quiero ver lo de la convalidación primero."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Perfecto, eso lo hacemos hoy mismo con la simulación."
+     }
+    ],
+    "speech": "No, César: estudias a distancia, con clases en vivo y grabadas, y puedes cambiar a presencial más adelante si quieres. ¿Eso te ayuda?\n\nLa evaluación de admisión también es virtual, desde computadora o laptop con cámara. ¿Tienes una cerca?\n\nGenial. Con tu laptop y tu WhatsApp ya tienes todo para empezar. Hay descuentos vigentes para decidir en esta llamada. ¿Cómo lo ves?\n\nPerfecto, eso lo hacemos hoy mismo con la simulación."
+   },
+   {
+    "titulo": "Cierre parcial y evaluación",
+    "grupo": "cerrar",
+    "porQue": "Confirma que la convalidación quedó clara y lleva a la fecha de evaluación en la misma llamada.",
+    "dialogo": [
+     {
+      "quien": "cliente",
+      "texto": "Ya me quedó claro lo de la convalidación."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Me alegra, César. Entonces: se evalúa por sílabos, sin porcentajes fijos, y hay simulación y carrera afín como opciones. ¿Resuelve tu duda?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Sí, ahora lo veo mejor."
+     },
+     {
+      "quien": "asesor",
+      "texto": "El siguiente paso es tu evaluación de admisión, virtual, desde laptop con cámara. ¿La rindes hoy o mañana?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Mejor mañana."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Perfecto, ¿a qué hora te acomoda mañana, temprano o por la tarde?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Por la tarde."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Anotado. Además, al matricularte accedes a Nexus y al Taller de Excel certificado, sin costo. Te escribo por WhatsApp para confirmarte la hora."
+     }
+    ],
+    "speech": "Me alegra, César. Entonces: se evalúa por sílabos, sin porcentajes fijos, y hay simulación y carrera afín como opciones. ¿Resuelve tu duda?\n\nEl siguiente paso es tu evaluación de admisión, virtual, desde laptop con cámara. ¿La rindes hoy o mañana?\n\nPerfecto, ¿a qué hora te acomoda mañana, temprano o por la tarde?\n\nAnotado. Además, al matricularte accedes a Nexus y al Taller de Excel certificado, sin costo. Te escribo por WhatsApp para confirmarte la hora."
+   }
+  ]
  },
  "Rosa Victoria Guzman Bonilla|paso3": {
   "stage": "paso3",
@@ -8655,229 +9051,209 @@
  },
  "Isai Yuliño Mercado Bravo|paso2": {
   "stage": "paso2",
-  "base": "ae760013aa98",
+  "base": "7143e24b1dca",
   "v": 2,
-  "conclusion": "Explicaste bien que los cursos convalidados dependen de evaluar los sílabos. Antes de eso, pregunta por su trabajo, horarios y objetivo, conecta dos diferenciales con su caso y no des rangos de ciclos antes de la simulación.",
+  "conclusion": "Explicaste con claridad cómo funcionan las clases a distancia en horario nocturno. Ahora pregunta por su carrera previa y por qué quiere estudiar la nueva, y explica el proceso de admisión y los pagos antes de generar el código.",
   "tecId": "tec_09",
   "tipo": "speech",
-  "titulo": "Primero conocerte, luego convalidar",
+  "titulo": "Pregunta por su carrera previa",
   "grupo": "resolver",
-  "porQue": "Responde la duda sin dar cifras y usa la pregunta para conocer su día a día; deja listo el resumen del paso 3.",
+  "porQue": "Descubres su motivo real y su base académica antes de hablar de pagos, y dejas lista la solución personalizada del paso 3.",
   "dialogo": [
    {
+    "quien": "cliente",
+    "texto": "Trabajo en el día, por eso quiero estudiar de noche."
+   },
+   {
     "quien": "asesor",
-    "texto": "Los cursos que te convalidan salen de evaluar tus sílabos, [nombre], y eso lo hace el área académica. Antes de la simulación, cuéntame: ¿hoy trabajas?"
+    "texto": "Gracias por contarme, Yasmin. Antes de seguir, ¿ya estudiaste algo antes, una carrera técnica o universitaria?"
    },
    {
     "quien": "cliente",
-    "texto": "Sí, en una empresa de transporte."
+    "texto": "Sí, hice dos años de Contabilidad en un instituto."
    },
    {
     "quien": "asesor",
-    "texto": "Qué bien. ¿En qué horario? Así veo cómo encajan tus clases con tu día."
+    "texto": "¡Qué bien, ya avanzaste bastante! ¿Y qué te hizo cambiar de rumbo? ¿Qué quieres lograr con esta nueva carrera?"
    },
    {
     "quien": "cliente",
-    "texto": "Salgo a las seis, a veces más tarde."
+    "texto": "Quiero ascender en mi trabajo, ahí piden título universitario."
    },
    {
     "quien": "asesor",
-    "texto": "Entiendo, entonces lo tuyo es estudiar de noche. ¿Y qué quieres lograr con esta carrera?"
+    "texto": "Entonces tu meta es el título para crecer en tu empresa, y tus dos años previos podrían ayudarte: el área académica los revisa por sílabos. ¿Vamos bien?"
    },
    {
     "quien": "cliente",
-    "texto": "Subir de puesto, ahí me piden título."
+    "texto": "Sí, eso me interesa."
    },
    {
     "quien": "asesor",
-    "texto": "Ese es tu motivo y lo vamos a cuidar. Con clases grabadas las ves cuando salgas, y con el Ciclo Nexus adelantas cursos antes de marzo. ¿Cómo lo ves?"
-   },
-   {
-    "quien": "cliente",
-    "texto": "Eso sí me sirve."
-   },
-   {
-    "quien": "asesor",
-    "texto": "Entonces: trabajas hasta tarde, quieres ascender y necesitas flexibilidad. Con eso y tus sílabos armamos tu simulación. ¿Tienes tus documentos a la mano?"
+    "texto": "Perfecto, Yasmin. Ahora te explico cómo es el proceso, qué pagas y cómo es la evaluación de admisión, para que decidas con todo claro. ¿Te parece?"
    }
   ],
-  "speech": "Los cursos que te convalidan salen de evaluar tus sílabos, [nombre], y eso lo hace el área académica. Antes de la simulación, cuéntame: ¿hoy trabajas?\n\nQué bien. ¿En qué horario? Así veo cómo encajan tus clases con tu día.\n\nEntiendo, entonces lo tuyo es estudiar de noche. ¿Y qué quieres lograr con esta carrera?\n\nEse es tu motivo y lo vamos a cuidar. Con clases grabadas las ves cuando salgas, y con el Ciclo Nexus adelantas cursos antes de marzo. ¿Cómo lo ves?\n\nEntonces: trabajas hasta tarde, quieres ascender y necesitas flexibilidad. Con eso y tus sílabos armamos tu simulación. ¿Tienes tus documentos a la mano?",
+  "speech": "Gracias por contarme, Yasmin. Antes de seguir, ¿ya estudiaste algo antes, una carrera técnica o universitaria?\n\n¡Qué bien, ya avanzaste bastante! ¿Y qué te hizo cambiar de rumbo? ¿Qué quieres lograr con esta nueva carrera?\n\nEntonces tu meta es el título para crecer en tu empresa, y tus dos años previos podrían ayudarte: el área académica los revisa por sílabos. ¿Vamos bien?\n\nPerfecto, Yasmin. Ahora te explico cómo es el proceso, qué pagas y cómo es la evaluación de admisión, para que decidas con todo claro. ¿Te parece?",
   "variantes": [
    {
-    "titulo": "Empieza por el beneficio",
+    "titulo": "Empezar por el beneficio Nexus",
     "grupo": "resolver",
-    "porQue": "Abre con dos diferenciales y los ata a lo que el cliente responde, así la indagación no suena a interrogatorio.",
+    "porQue": "Engancha con un beneficio y de ahí indaga su historia académica y su motivación, sin sonar a interrogatorio.",
     "dialogo": [
      {
+      "quien": "cliente",
+      "texto": "¿Y las clases grabadas se pueden ver cuando yo pueda?"
+     },
+     {
       "quien": "asesor",
-      "texto": "Mira, [nombre], antes de ver tus cursos te cuento dos cosas de la modalidad: clases grabadas y el Ciclo Nexus para adelantar cursos. ¿Te imaginas avanzar así mientras trabajas?"
+      "texto": "Claro, Yasmin, así no pierdes ninguna aunque se cruce tu trabajo. Y antes de marzo puedes entrar al ciclo Nexus y llegar con ventaja. ¿Te imaginas empezar adelantada?"
      },
      {
       "quien": "cliente",
-      "texto": "Mmm, depende de mi horario."
+      "texto": "Suena bien. ¿Qué es Nexus?"
      },
      {
       "quien": "asesor",
-      "texto": "Justo por eso te pregunto: ¿en qué horario trabajas?"
+      "texto": "Son cursos que adelantas antes del inicio regular. Por eso cuéntame, ¿estudiaste algo antes? Así veo cuánto puedes aprovechar."
      },
      {
       "quien": "cliente",
-      "texto": "De ocho a seis, y los sábados medio día."
+      "texto": "Estudié enfermería técnica un tiempo."
      },
      {
       "quien": "asesor",
-      "texto": "Entonces las grabadas son para ti: las ves de noche o el domingo. ¿Y para qué quieres el título, para tu trabajo actual?"
+      "texto": "Qué valioso. ¿Y por qué ahora quieres estudiar algo distinto? ¿Qué cambió para ti?"
      },
      {
       "quien": "cliente",
-      "texto": "Sí, quiero ascender, pero también por mi familia."
+      "texto": "Quiero otra área, algo con más futuro."
      },
      {
       "quien": "asesor",
-      "texto": "Qué bueno, así das el ejemplo en casa. La convalidación se define con tus sílabos, sin adelantar cifras, y eso lo vemos en tu simulación. ¿Vamos bien?"
-     },
-     {
-      "quien": "cliente",
-      "texto": "Sí, claro."
-     },
-     {
-      "quien": "asesor",
-      "texto": "Perfecto. Con lo que me contaste, el siguiente paso es tu simulación con tus documentos. ¿Los tienes a la mano?"
+      "texto": "Entonces buscas un cambio con futuro y un horario que se acomode a tu trabajo. Te cuento cómo lo logramos, ¿vamos?"
      }
     ],
-    "speech": "Mira, [nombre], antes de ver tus cursos te cuento dos cosas de la modalidad: clases grabadas y el Ciclo Nexus para adelantar cursos. ¿Te imaginas avanzar así mientras trabajas?\n\nJusto por eso te pregunto: ¿en qué horario trabajas?\n\nEntonces las grabadas son para ti: las ves de noche o el domingo. ¿Y para qué quieres el título, para tu trabajo actual?\n\nQué bueno, así das el ejemplo en casa. La convalidación se define con tus sílabos, sin adelantar cifras, y eso lo vemos en tu simulación. ¿Vamos bien?\n\nPerfecto. Con lo que me contaste, el siguiente paso es tu simulación con tus documentos. ¿Los tienes a la mano?"
+    "speech": "Claro, Yasmin, así no pierdes ninguna aunque se cruce tu trabajo. Y antes de marzo puedes entrar al ciclo Nexus y llegar con ventaja. ¿Te imaginas empezar adelantada?\n\nSon cursos que adelantas antes del inicio regular. Por eso cuéntame, ¿estudiaste algo antes? Así veo cuánto puedes aprovechar.\n\nQué valioso. ¿Y por qué ahora quieres estudiar algo distinto? ¿Qué cambió para ti?\n\nEntonces buscas un cambio con futuro y un horario que se acomode a tu trabajo. Te cuento cómo lo logramos, ¿vamos?"
    },
    {
-    "titulo": "Parte de su duda de ciclos",
+    "titulo": "Partir de su duda sobre pagos",
     "grupo": "resolver",
-    "porQue": "Toma la duda del cliente como puerta: explica por qué no se adelantan cifras y pide su situación para personalizar.",
+    "porQue": "Responde a lo que pregunta el cliente y lo usa de puente para indagar; explica por partes qué incluye cada pago sin soltar cifras de golpe.",
     "dialogo": [
      {
+      "quien": "cliente",
+      "texto": "¿Cuánto tengo que pagar para empezar?"
+     },
+     {
       "quien": "asesor",
-      "texto": "Entiendo que quieras saber cuántos ciclos te convalidan, [nombre]. Cada institución tiene una malla distinta, por eso se evalúa sílabo por sílabo. Para orientarte mejor, ¿a qué te dedicas hoy?"
+      "texto": "Buena pregunta, Yasmin. Para explicártelo bien necesito conocerte un poco: ¿ya estudiaste antes o sería tu primera carrera?"
      },
      {
       "quien": "cliente",
-      "texto": "Soy supervisor en un almacén."
+      "texto": "Ya estudié algo en un instituto."
      },
      {
       "quien": "asesor",
-      "texto": "Con razón te sirve avanzar rápido. ¿Cuántas horas al día tienes libres para estudiar?"
+      "texto": "Entonces lo organizamos mejor. Hay un pago de admisión, luego una primera cuota que incluye matrícula, seguro y examen médico, y las demás cuotas dependen de tus créditos. Hay descuentos vigentes y el detalle te llega por WhatsApp. ¿Hasta ahí claro?"
      },
      {
       "quien": "cliente",
-      "texto": "Unas dos o tres, de noche."
+      "texto": "Sí, entiendo."
      },
      {
       "quien": "asesor",
-      "texto": "Eso calza con clases grabadas y evaluaciones en línea. ¿Qué te gustaría lograr al terminar?"
+      "texto": "Y la evaluación de admisión tiene una nota mínima que te explico antes de generar tu código de pago, para que no haya sorpresas. ¿Qué carrera previa tienes, para ver cómo te conviene?"
      },
      {
       "quien": "cliente",
-      "texto": "Ser jefe de área."
+      "texto": "Contabilidad."
      },
      {
       "quien": "asesor",
-      "texto": "Te imagino ahí. Además, el Taller de Excel certificado te suma al CV desde el inicio. ¿Te sirve así?"
-     },
-     {
-      "quien": "cliente",
-      "texto": "Sí, el Excel me ayudaría."
-     },
-     {
-      "quien": "asesor",
-      "texto": "Entonces con tu horario y tu meta, pasamos a ver cómo te acompañamos. Pásame tus documentos y hacemos la simulación juntos."
+      "texto": "Perfecto, con eso armamos tu caso. ¿Por qué esta nueva carrera ahora?"
      }
     ],
-    "speech": "Entiendo que quieras saber cuántos ciclos te convalidan, [nombre]. Cada institución tiene una malla distinta, por eso se evalúa sílabo por sílabo. Para orientarte mejor, ¿a qué te dedicas hoy?\n\nCon razón te sirve avanzar rápido. ¿Cuántas horas al día tienes libres para estudiar?\n\nEso calza con clases grabadas y evaluaciones en línea. ¿Qué te gustaría lograr al terminar?\n\nTe imagino ahí. Además, el Taller de Excel certificado te suma al CV desde el inicio. ¿Te sirve así?\n\nEntonces con tu horario y tu meta, pasamos a ver cómo te acompañamos. Pásame tus documentos y hacemos la simulación juntos."
+    "speech": "Buena pregunta, Yasmin. Para explicártelo bien necesito conocerte un poco: ¿ya estudiaste antes o sería tu primera carrera?\n\nEntonces lo organizamos mejor. Hay un pago de admisión, luego una primera cuota que incluye matrícula, seguro y examen médico, y las demás cuotas dependen de tus créditos. Hay descuentos vigentes y el detalle te llega por WhatsApp. ¿Hasta ahí claro?\n\nY la evaluación de admisión tiene una nota mínima que te explico antes de generar tu código de pago, para que no haya sorpresas. ¿Qué carrera previa tienes, para ver cómo te conviene?\n\nPerfecto, con eso armamos tu caso. ¿Por qué esta nueva carrera ahora?"
    },
    {
-    "titulo": "Cuando pregunta cuánto cuesta",
+    "titulo": "Siguiente objeción: pagar con tiempo",
     "grupo": "cerrar",
-    "porQue": "Resuelve la siguiente objeción típica sin cifras: ganchos y descuentos vigentes, y vuelve al avance del paso 3.",
+    "porQue": "Anticipa la objeción típica de quien trabaja de día: se resuelve explicando el orden de pasos y manteniendo el avance en la misma llamada.",
     "dialogo": [
      {
+      "quien": "cliente",
+      "texto": "Estoy trabajando, ¿puedo pagar más tarde?"
+     },
+     {
       "quien": "asesor",
-      "texto": "Ya te conozco mejor, [nombre]: trabajas hasta tarde y quieres ascender. ¿Qué te gustaría saber ahora?"
+      "texto": "Claro, Yasmin, te voy guiando para que sea rápido. Antes de generar el código te explico qué incluye cada pago y cómo es la evaluación. ¿Tienes un minuto?"
      },
      {
       "quien": "cliente",
-      "texto": "¿Y cuánto sale todo?"
+      "texto": "Ya, dime."
      },
      {
       "quien": "asesor",
-      "texto": "Buena pregunta. El detalle completo, con lo que pagas en cada momento, te llega por WhatsApp según tu carrera. Hoy hay descuentos vigentes para quien inicia ya. ¿Te parece?"
+      "texto": "El código de pago es el primer paso y hay descuentos vigentes para decidir hoy. Después viene la evaluación virtual, desde computadora o laptop con cámara, con una nota mínima que te cuento ahora. ¿Vamos bien?"
      },
      {
       "quien": "cliente",
-      "texto": "Pero dime un aproximado."
+      "texto": "¿Y si no apruebo?"
      },
      {
       "quien": "asesor",
-      "texto": "Prefiero no darte un número suelto, porque cambia según tus créditos y quiero que sea exacto. Lo que sí te adelanto: matriculándote te registramos sin costo en Nexus y en el Taller de Excel certificado."
+      "texto": "Se evalúa con calma y te acompaño en el proceso; lo importante es que sepas qué se pide. Con tu meta de ascender, vale la pena asegurar tu vacante. ¿Cómo lo ves?"
      },
      {
       "quien": "cliente",
-      "texto": "Ah, eso está bien."
+      "texto": "Está bien, sigamos."
      },
      {
       "quien": "asesor",
-      "texto": "Y ese beneficio es para quien se decide en esta etapa. ¿Qué te falta saber para avanzar?"
-     },
-     {
-      "quien": "cliente",
-      "texto": "Solo cómo es el ingreso."
-     },
-     {
-      "quien": "asesor",
-      "texto": "Perfecto, te lo explico ahora mismo: es una evaluación virtual, desde computadora o laptop con cámara. ¿La rendirías hoy o mañana?"
+      "texto": "Genial. Te envío la guía por WhatsApp mientras seguimos, así tienes todo a la mano."
      }
     ],
-    "speech": "Ya te conozco mejor, [nombre]: trabajas hasta tarde y quieres ascender. ¿Qué te gustaría saber ahora?\n\nBuena pregunta. El detalle completo, con lo que pagas en cada momento, te llega por WhatsApp según tu carrera. Hoy hay descuentos vigentes para quien inicia ya. ¿Te parece?\n\nPrefiero no darte un número suelto, porque cambia según tus créditos y quiero que sea exacto. Lo que sí te adelanto: matriculándote te registramos sin costo en Nexus y en el Taller de Excel certificado.\n\nY ese beneficio es para quien se decide en esta etapa. ¿Qué te falta saber para avanzar?\n\nPerfecto, te lo explico ahora mismo: es una evaluación virtual, desde computadora o laptop con cámara. ¿La rendirías hoy o mañana?"
+    "speech": "Claro, Yasmin, te voy guiando para que sea rápido. Antes de generar el código te explico qué incluye cada pago y cómo es la evaluación. ¿Tienes un minuto?\n\nEl código de pago es el primer paso y hay descuentos vigentes para decidir hoy. Después viene la evaluación virtual, desde computadora o laptop con cámara, con una nota mínima que te cuento ahora. ¿Vamos bien?\n\nSe evalúa con calma y te acompaño en el proceso; lo importante es que sepas qué se pide. Con tu meta de ascender, vale la pena asegurar tu vacante. ¿Cómo lo ves?\n\nGenial. Te envío la guía por WhatsApp mientras seguimos, así tienes todo a la mano."
    },
    {
-    "titulo": "Resumen y puente al paso 3",
+    "titulo": "Resumen y paso a la solución",
     "grupo": "cerrar",
-    "porQue": "Cierra el paso 2 devolviendo lo que dijo el cliente y abre la solución con una pregunta que pide permiso.",
+    "porQue": "Cierra la indagación con un resumen en sus palabras y una pregunta puente que abre la presentación de la carrera y el proceso.",
     "dialogo": [
      {
+      "quien": "cliente",
+      "texto": "Eso es todo lo que te puedo contar de mí."
+     },
+     {
       "quien": "asesor",
-      "texto": "Déjame ver si te entendí bien, [nombre]: trabajas hasta las seis, quieres estudiar de noche y ascender en tu empresa, y te preocupa cuánto te convalidan. ¿Es así?"
+      "texto": "Gracias, Yasmin. Resumo para ver si lo entendí: trabajas de día, quieres estudiar de noche, ya llevaste una carrera previa y tu meta es ascender con el título. ¿Es así?"
      },
      {
       "quien": "cliente",
-      "texto": "Sí, exacto."
+      "texto": "Sí, así es."
      },
      {
       "quien": "asesor",
-      "texto": "Para tu horario, las clases grabadas son la solución. Para tu ascenso, la carrera con certificaciones desde los primeros ciclos te da algo que mostrar pronto. ¿Te imaginas eso?"
+      "texto": "Entonces lo que necesitas es horario nocturno, clases grabadas por si se cruza el trabajo y aprovechar lo que ya estudiaste. ¿Algo más que te preocupe?"
      },
      {
       "quien": "cliente",
-      "texto": "Sí, me motiva."
+      "texto": "Solo lo de la evaluación."
      },
      {
       "quien": "asesor",
-      "texto": "Y lo de la convalidación lo definimos con tus sílabos, sin adelantarte números que luego cambien. ¿Te hace sentido?"
+      "texto": "Justo te lo explico: es virtual, desde computadora o laptop con cámara, con una nota mínima que te detallo ahora, y hay descuentos vigentes para empezar. ¿Te parece que sigamos?"
      },
      {
       "quien": "cliente",
-      "texto": "Claro, mejor así."
+      "texto": "Sí, dime."
      },
      {
       "quien": "asesor",
-      "texto": "Entonces te cuento cómo es el proceso de admisión, paso por paso, y qué descuentos vigentes puedes aprovechar. ¿Seguimos?"
-     },
-     {
-      "quien": "cliente",
-      "texto": "Dale."
-     },
-     {
-      "quien": "asesor",
-      "texto": "Perfecto, empiezo por lo más sencillo: la evaluación es virtual, desde tu computadora o laptop con cámara."
+      "texto": "Perfecto, empiezo por cómo se organiza tu primer ciclo."
      }
     ],
-    "speech": "Déjame ver si te entendí bien, [nombre]: trabajas hasta las seis, quieres estudiar de noche y ascender en tu empresa, y te preocupa cuánto te convalidan. ¿Es así?\n\nPara tu horario, las clases grabadas son la solución. Para tu ascenso, la carrera con certificaciones desde los primeros ciclos te da algo que mostrar pronto. ¿Te imaginas eso?\n\nY lo de la convalidación lo definimos con tus sílabos, sin adelantarte números que luego cambien. ¿Te hace sentido?\n\nEntonces te cuento cómo es el proceso de admisión, paso por paso, y qué descuentos vigentes puedes aprovechar. ¿Seguimos?\n\nPerfecto, empiezo por lo más sencillo: la evaluación es virtual, desde tu computadora o laptop con cámara."
+    "speech": "Gracias, Yasmin. Resumo para ver si lo entendí: trabajas de día, quieres estudiar de noche, ya llevaste una carrera previa y tu meta es ascender con el título. ¿Es así?\n\nEntonces lo que necesitas es horario nocturno, clases grabadas por si se cruza el trabajo y aprovechar lo que ya estudiaste. ¿Algo más que te preocupe?\n\nJusto te lo explico: es virtual, desde computadora o laptop con cámara, con una nota mínima que te detallo ahora, y hay descuentos vigentes para empezar. ¿Te parece que sigamos?\n\nPerfecto, empiezo por cómo se organiza tu primer ciclo."
    }
   ]
  },
@@ -10567,38 +10943,38 @@
  },
  "Jimena del Rosario Vera Osores|paso2": {
   "stage": "paso2",
-  "base": "09b6fede4267",
+  "base": "5e7d42e91acc",
   "v": 2,
-  "conclusion": "Preguntaste por su carrera, su instituto y su año de egreso, y explicaste muy bien la diferencia entre la simulación y la evaluación real de los sílabos. Falta presentar dos diferenciales y nombrar todos los conceptos del primer pago.",
-  "tecId": "tec_10",
+  "conclusion": "Preguntaste por su carrera técnica e instituto, identificaste el convenio y explicaste el orden del proceso. Ahora verifica la tarifa de la carrera correcta antes de dar montos, explica cómo es la evaluación y presenta al menos dos diferenciales.",
+  "tecId": "tec_14",
   "tipo": "speech",
-  "titulo": "Indagar y mostrar dos diferenciales",
+  "titulo": "Verificar carrera antes de los montos",
   "grupo": "resolver",
-  "porQue": "Conecta lo que ella contó (instituto, egreso) con dos diferenciales concretos antes de hablar del primer pago.",
+  "porQue": "Confirmar la carrera correcta evita montos errados y protege la confianza del prospecto.",
   "dialogo": [
    {
     "quien": "cliente",
-    "texto": "Salí del instituto hace dos años y ahora trabajo."
+    "texto": "Estudié en un instituto, quiero seguir Ingeniería."
    },
    {
     "quien": "asesor",
-    "texto": "Qué bien, [nombre]. ¿Y qué buscas con la carrera: un ascenso o cambiar de rubro?"
+    "texto": "Gracias, Jimena. Antes de darte montos confirmo: ¿es Ingeniería de Sistemas la carrera que quieres?"
    },
    {
     "quien": "cliente",
-    "texto": "Un ascenso."
+    "texto": "Sí, esa."
    },
    {
     "quien": "asesor",
-    "texto": "Entonces te ayuda que las clases queden grabadas y que tengas certificaciones progresivas para tu CV. Y con el ciclo Nexus adelantas cursos. ¿Cómo lo ves?"
+    "texto": "Perfecto, con el convenio de tu instituto verifico la tarifa de esa carrera para no darte datos equivocados. ¿Vamos bien?"
    },
    {
     "quien": "cliente",
-    "texto": "Suena bien."
+    "texto": "Ya, gracias."
    },
    {
     "quien": "asesor",
-    "texto": "Resumo: trabajas, quieres ascender y necesitas flexibilidad. ¿Dije bien?"
+    "texto": "Hay descuentos vigentes y el detalle exacto te llega por WhatsApp, con el convenio incluido. ¿Te sirve así?"
    },
    {
     "quien": "cliente",
@@ -10606,118 +10982,39 @@
    },
    {
     "quien": "asesor",
-    "texto": "Perfecto. Te cuento cómo es tu primer pago para que no haya sorpresas."
+    "texto": "Y cuéntame, ¿cómo te ves en tu carrera en unos años?"
    }
   ],
-  "speech": "Qué bien, [nombre]. ¿Y qué buscas con la carrera: un ascenso o cambiar de rubro?\n\nEntonces te ayuda que las clases queden grabadas y que tengas certificaciones progresivas para tu CV. Y con el ciclo Nexus adelantas cursos. ¿Cómo lo ves?\n\nResumo: trabajas, quieres ascender y necesitas flexibilidad. ¿Dije bien?\n\nPerfecto. Te cuento cómo es tu primer pago para que no haya sorpresas.",
+  "speech": "Gracias, Jimena. Antes de darte montos confirmo: ¿es Ingeniería de Sistemas la carrera que quieres?\n\nPerfecto, con el convenio de tu instituto verifico la tarifa de esa carrera para no darte datos equivocados. ¿Vamos bien?\n\nHay descuentos vigentes y el detalle exacto te llega por WhatsApp, con el convenio incluido. ¿Te sirve así?\n\nY cuéntame, ¿cómo te ves en tu carrera en unos años?",
   "variantes": [
    {
-    "titulo": "Primer pago por conceptos",
+    "titulo": "Explicar cómo es la evaluación",
     "grupo": "resolver",
+    "porQue": "Disminuye la ansiedad sobre la evaluación y la prepara para el paso de cierre.",
     "dialogo": [
      {
       "quien": "cliente",
-      "texto": "¿Y qué voy a pagar al inicio?"
+      "texto": "¿Cómo es la evaluación?"
      },
      {
       "quien": "asesor",
-      "texto": "Tu primer pago se hace 24 horas después de tu evaluación y trae cuatro conceptos: tus créditos del ciclo, la matrícula, el seguro y el examen médico. ¿Hasta ahí claro?"
+      "texto": "Es virtual, Jimena, desde computadora o laptop con cámara. No es un examen de conocimientos; tiene una nota mínima que te explico. ¿Hasta ahí claro?"
      },
      {
       "quien": "cliente",
-      "texto": "¿Y qué es lo de los créditos?"
+      "texto": "No tengo laptop ahora."
      },
      {
       "quien": "asesor",
-      "texto": "Es lo que pagas según los cursos que llevas: más créditos, más cuota. Tú eliges cuántos llevar. ¿Te sirve así?"
+      "texto": "No te preocupes: la rindes cuando tengas una a disposición, y mientras avanzamos con tu registro. ¿Cuándo podrías conseguir una?"
      },
      {
       "quien": "cliente",
-      "texto": "Ah, ya."
+      "texto": "Mañana en la noche."
      },
      {
       "quien": "asesor",
-      "texto": "Hoy hay descuentos vigentes en la matrícula y en tus cuotas. El monto exacto te llega por WhatsApp. ¿Cómo lo ves?"
-     }
-    ],
-    "speech": "Tu primer pago se hace 24 horas después de tu evaluación y trae cuatro conceptos: tus créditos del ciclo, la matrícula, el seguro y el examen médico. ¿Hasta ahí claro?\n\nEs lo que pagas según los cursos que llevas: más créditos, más cuota. Tú eliges cuántos llevar. ¿Te sirve así?\n\nHoy hay descuentos vigentes en la matrícula y en tus cuotas. El monto exacto te llega por WhatsApp. ¿Cómo lo ves?",
-    "porQue": "Nombra los cuatro conceptos del primer pago y su orden, con un concepto por frase."
-   },
-   {
-    "titulo": "Partir de la simulación de sílabos",
-    "grupo": "resolver",
-    "dialogo": [
-     {
-      "quien": "cliente",
-      "texto": "Ya me hicieron una simulación de sílabos."
-     },
-     {
-      "quien": "asesor",
-      "texto": "Perfecto, [nombre]: la simulación es una guía, la evaluación real la hace el área académica después de la matrícula. ¿Hasta ahí claro?"
-     },
-     {
-      "quien": "cliente",
-      "texto": "Sí. ¿Y el pago?"
-     },
-     {
-      "quien": "asesor",
-      "texto": "Te cuento los dos diferenciales que más te sirven y luego el pago: clases grabadas para tu horario y certificaciones progresivas para tu CV. ¿Te sirve?"
-     },
-     {
-      "quien": "cliente",
-      "texto": "Claro."
-     },
-     {
-      "quien": "asesor",
-      "texto": "Ahora sí: tu primer pago incluye créditos, matrícula, seguro y examen médico, 24 horas después de tu evaluación."
-     }
-    ],
-    "speech": "Perfecto, [nombre]: la simulación es una guía, la evaluación real la hace el área académica después de la matrícula. ¿Hasta ahí claro?\n\nTe cuento los dos diferenciales que más te sirven y luego el pago: clases grabadas para tu horario y certificaciones progresivas para tu CV. ¿Te sirve?\n\nAhora sí: tu primer pago incluye créditos, matrícula, seguro y examen médico, 24 horas después de tu evaluación.",
-    "porQue": "Reutiliza su fortaleza (explicar simulación vs. evaluación real) para introducir los diferenciales y el pago."
-   },
-   {
-    "titulo": "Si pregunta si el examen médico es obligatorio",
-    "grupo": "cerrar",
-    "dialogo": [
-     {
-      "quien": "cliente",
-      "texto": "¿El seguro y el examen médico son obligatorios?"
-     },
-     {
-      "quien": "asesor",
-      "texto": "Sí, [nombre], forman parte del primer pago. El seguro se puede exonerar si ya tienes SIS o EsSalud. ¿Vamos bien?"
-     },
-     {
-      "quien": "cliente",
-      "texto": "Tengo EsSalud."
-     },
-     {
-      "quien": "asesor",
-      "texto": "Entonces te lo evaluamos. Te mando por WhatsApp cómo hacerlo. ¿Te sirve?"
-     },
-     {
-      "quien": "cliente",
-      "texto": "Sí, ok."
-     },
-     {
-      "quien": "asesor",
-      "texto": "Y recuerda: por matricularte te llevas Nexus y el Taller de Excel certificado."
-     }
-    ],
-    "speech": "Sí, [nombre], forman parte del primer pago. El seguro se puede exonerar si ya tienes SIS o EsSalud. ¿Vamos bien?\n\nEntonces te lo evaluamos. Te mando por WhatsApp cómo hacerlo. ¿Te sirve?\n\nY recuerda: por matricularte te llevas Nexus y el Taller de Excel certificado.",
-    "porQue": "Responde la objeción puntual sobre conceptos del primer pago y mantiene el avance."
-   },
-   {
-    "titulo": "Cierre de la etapa y paso a soluciones",
-    "grupo": "cerrar",
-    "dialogo": [
-     {
-      "quien": "cliente",
-      "texto": "Ya entendí todo."
-     },
-     {
-      "quien": "asesor",
-      "texto": "Te resumo: trabajas, buscas un ascenso, necesitas clases grabadas y quieres avanzar con Nexus. ¿Es así?"
+      "texto": "Perfecto, así avanzamos hoy con lo demás. ¿Te parece?"
      },
      {
       "quien": "cliente",
@@ -10725,11 +11022,130 @@
      },
      {
       "quien": "asesor",
-      "texto": "Entonces resolvamos lo que falta. El siguiente paso es tu evaluación de admisión, virtual y desde tu laptop con cámara. ¿La vemos hoy o mañana?"
+      "texto": "Genial, te envío la guía por WhatsApp para que llegues preparada."
      }
     ],
-    "speech": "Te resumo: trabajas, buscas un ascenso, necesitas clases grabadas y quieres avanzar con Nexus. ¿Es así?\n\nEntonces resolvamos lo que falta. El siguiente paso es tu evaluación de admisión, virtual y desde tu laptop con cámara. ¿La vemos hoy o mañana?",
-    "porQue": "Resume y abre el paso 3 con la evaluación como siguiente paso."
+    "speech": "Es virtual, Jimena, desde computadora o laptop con cámara. No es un examen de conocimientos; tiene una nota mínima que te explico. ¿Hasta ahí claro?\n\nNo te preocupes: la rindes cuando tengas una a disposición, y mientras avanzamos con tu registro. ¿Cuándo podrías conseguir una?\n\nPerfecto, así avanzamos hoy con lo demás. ¿Te parece?\n\nGenial, te envío la guía por WhatsApp para que llegues preparada."
+   },
+   {
+    "titulo": "Presentar dos diferenciales",
+    "grupo": "resolver",
+    "porQue": "Conecta dos diferenciales con su perfil técnico para que vea valor más allá del convenio.",
+    "dialogo": [
+     {
+      "quien": "cliente",
+      "texto": "¿Y por qué estudiar en Continental?"
+     },
+     {
+      "quien": "asesor",
+      "texto": "Dos cosas, Jimena. Primero, estudias a distancia y con clases grabadas, ideal si trabajas. Segundo, tienes certificaciones progresivas desde los primeros ciclos para tu CV. ¿Te hacen sentido?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Sí, la segunda me interesa."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Y con tu base técnica puedes aprovechar la convalidación, que se revisa por sílabos. ¿Qué te gustaría lograr con tu título?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Mejor trabajo."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Entonces tu meta se alinea con lo que te ofrecemos. ¿Vamos avanzando?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Sí."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Perfecto, te explico el proceso paso a paso."
+     }
+    ],
+    "speech": "Dos cosas, Jimena. Primero, estudias a distancia y con clases grabadas, ideal si trabajas. Segundo, tienes certificaciones progresivas desde los primeros ciclos para tu CV. ¿Te hacen sentido?\n\nY con tu base técnica puedes aprovechar la convalidación, que se revisa por sílabos. ¿Qué te gustaría lograr con tu título?\n\nEntonces tu meta se alinea con lo que te ofrecemos. ¿Vamos avanzando?\n\nPerfecto, te explico el proceso paso a paso."
+   },
+   {
+    "titulo": "Siguiente objeción: carrera con otra modalidad",
+    "grupo": "cerrar",
+    "porQue": "Presenta el cambio de modalidad como posibilidad sujeta a disponibilidad y no promete porcentajes ni años de convalidación.",
+    "dialogo": [
+     {
+      "quien": "cliente",
+      "texto": "¿Puedo cambiar de modalidad después?"
+     },
+     {
+      "quien": "asesor",
+      "texto": "Es posible sujeto a disponibilidad, Jimena; te lo confirmo cuando estés avanzando. ¿Te sirve esa respuesta?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Sí, está bien."
+     },
+     {
+      "quien": "asesor",
+      "texto": "No te prometo años ni porcentajes de convalidación porque el área académica lo evalúa por sílabos. ¿Hasta ahí claro?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Claro."
+     },
+     {
+      "quien": "asesor",
+      "texto": "El siguiente paso es tu evaluación. ¿La fijamos para mañana?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Ya."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Perfecto, te escribo por WhatsApp para confirmar la hora."
+     }
+    ],
+    "speech": "Es posible sujeto a disponibilidad, Jimena; te lo confirmo cuando estés avanzando. ¿Te sirve esa respuesta?\n\nNo te prometo años ni porcentajes de convalidación porque el área académica lo evalúa por sílabos. ¿Hasta ahí claro?\n\nEl siguiente paso es tu evaluación. ¿La fijamos para mañana?\n\nPerfecto, te escribo por WhatsApp para confirmar la hora."
+   },
+   {
+    "titulo": "Resumen y puente a la solución",
+    "grupo": "cerrar",
+    "porQue": "Cierra la indagación con un resumen y una pregunta puente.",
+    "dialogo": [
+     {
+      "quien": "cliente",
+      "texto": "Eso es todo de mi parte."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Resumo, Jimena: tienes una carrera técnica, quieres Ingeniería de Sistemas y buscas avanzar con tu convenio. ¿Es así?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Sí."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Entonces te cuento cómo es la evaluación, cómo funciona la convalidación y las ventajas de estudiar a distancia. ¿Seguimos?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Dale."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Y también te explico los pagos con la tarifa correcta. ¿Te parece?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Sí."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Perfecto, empiezo por la evaluación."
+     }
+    ],
+    "speech": "Resumo, Jimena: tienes una carrera técnica, quieres Ingeniería de Sistemas y buscas avanzar con tu convenio. ¿Es así?\n\nEntonces te cuento cómo es la evaluación, cómo funciona la convalidación y las ventajas de estudiar a distancia. ¿Seguimos?\n\nY también te explico los pagos con la tarifa correcta. ¿Te parece?\n\nPerfecto, empiezo por la evaluación."
    }
   ]
  },
@@ -15279,86 +15695,110 @@
  },
  "Edward Nelson Gonzales Villaneda|paso2": {
   "stage": "paso2",
-  "base": "da33382f303d",
+  "base": "02c529f6e9e7",
   "v": 2,
-  "conclusion": "Indagaste muy bien su formación, documentos, presupuesto y fecha de inicio, y explicaste clases grabadas y convalidación. Cuando te diga su presupuesto, explica cómo se arma el desembolso real y no estimes cuántos semestres se convalidan.",
+  "conclusion": "Preguntaste por su carrera previa y explicaste la evaluación virtual y el ciclo Nexus. Ahora pregunta por qué quiere estudiar Psicología después de Sociología, conecta su experiencia, explica la inversión completa y evita dar un número de cursos convalidados.",
   "tecId": "tec_09",
   "tipo": "speech",
-  "titulo": "Desglosa lo que se paga",
+  "titulo": "Pregunta por qué Psicología",
   "grupo": "resolver",
-  "porQue": "Convierte el presupuesto del cliente en un orden de pagos claro, sin cifras, y ata cada concepto a su momento.",
+  "porQue": "Descubre el motivo real del cambio de carrera y usa su experiencia previa como puente, sin prometer cursos convalidados.",
   "dialogo": [
    {
+    "quien": "cliente",
+    "texto": "Estudié Sociología antes y ahora quiero Psicología."
+   },
+   {
     "quien": "asesor",
-    "texto": "Gracias por decirme tu presupuesto, Edward. Para que lo veas real, te explico cómo se arma: primero tu evaluación de admisión, que hoy tiene un descuento vigente. ¿Hasta ahí claro?"
+    "texto": "Qué interesante, Edward. ¿Qué te llevó de Sociología a Psicología? ¿Qué quieres lograr con ella?"
    },
    {
     "quien": "cliente",
-    "texto": "Sí."
+    "texto": "Me gusta ayudar a las personas de forma más directa."
    },
    {
     "quien": "asesor",
-    "texto": "Después, 24 horas de rendirla, va tu primera cuota, que es un poco distinta porque junta tus créditos, la matrícula, el seguro y el examen médico. ¿Cómo lo ves?"
+    "texto": "Entonces Sociología te dio la mirada social y Psicología te permite acompañar a las personas. ¿Es así?"
    },
    {
     "quien": "cliente",
-    "texto": "Entonces es más que una cuota normal."
+    "texto": "Exacto."
    },
    {
     "quien": "asesor",
-    "texto": "Exacto, solo la primera. Y hoy hay descuento en la matrícula y en las cuotas. ¿Te ayuda saberlo así?"
+    "texto": "Esa combinación es valiosa. Cuántos cursos se convalidan lo define el área académica por sílabos, no hay un número previo. ¿Vamos bien?"
    },
    {
     "quien": "cliente",
-    "texto": "Sí, así entiendo mejor."
+    "texto": "Ya, ¿y cuánto pago?"
    },
    {
     "quien": "asesor",
-    "texto": "Para darte el monto exacto de tu carrera, te lo envío por WhatsApp con el desglose, porque la cuota depende de los créditos. ¿Te parece?"
-   },
-   {
-    "quien": "cliente",
-    "texto": "Dale, mándame."
-   },
-   {
-    "quien": "asesor",
-    "texto": "Perfecto. Y mientras llega, sigamos con tu evaluación: se rinde virtual desde laptop con cámara. ¿Hoy o mañana?"
+    "texto": "Te explico con calma qué incluye cada pago y hay descuentos vigentes. ¿Seguimos?"
    }
   ],
-  "speech": "Gracias por decirme tu presupuesto, Edward. Para que lo veas real, te explico cómo se arma: primero tu evaluación de admisión, que hoy tiene un descuento vigente. ¿Hasta ahí claro?\n\nDespués, 24 horas de rendirla, va tu primera cuota, que es un poco distinta porque junta tus créditos, la matrícula, el seguro y el examen médico. ¿Cómo lo ves?\n\nExacto, solo la primera. Y hoy hay descuento en la matrícula y en las cuotas. ¿Te ayuda saberlo así?\n\nPara darte el monto exacto de tu carrera, te lo envío por WhatsApp con el desglose, porque la cuota depende de los créditos. ¿Te parece?\n\nPerfecto. Y mientras llega, sigamos con tu evaluación: se rinde virtual desde laptop con cámara. ¿Hoy o mañana?",
+  "speech": "Qué interesante, Edward. ¿Qué te llevó de Sociología a Psicología? ¿Qué quieres lograr con ella?\n\nEntonces Sociología te dio la mirada social y Psicología te permite acompañar a las personas. ¿Es así?\n\nEsa combinación es valiosa. Cuántos cursos se convalidan lo define el área académica por sílabos, no hay un número previo. ¿Vamos bien?\n\nTe explico con calma qué incluye cada pago y hay descuentos vigentes. ¿Seguimos?",
   "variantes": [
    {
-    "titulo": "Pregunta primero su fecha de cobro",
+    "titulo": "Conectar su experiencia con la carrera",
     "grupo": "resolver",
-    "porQue": "Cruza su presupuesto con su calendario de pagos para que el desembolso inicial se vea manejable.",
+    "porQue": "Hace sentir al prospecto que su trayectoria suma y no es empezar de cero.",
     "dialogo": [
      {
+      "quien": "cliente",
+      "texto": "No sé si me sirva lo que estudié."
+     },
+     {
       "quien": "asesor",
-      "texto": "Me dices que tu presupuesto es limitado, Edward. Para ayudarte, ¿cuándo cobras normalmente?"
+      "texto": "Claro que sirve, Edward. Sociología te da una base para entender comportamiento social, justo lo que se usa en Psicología. ¿Te lo imaginabas así?"
      },
      {
       "quien": "cliente",
-      "texto": "A fin de mes."
+      "texto": "No tanto."
      },
      {
       "quien": "asesor",
-      "texto": "Entonces armemos tu inicio pensando en eso. Lo primero que se paga es la evaluación, y hoy tiene descuento vigente. ¿Cómo lo ves?"
+      "texto": "Sí, y por eso te haces mejor profesional. Cuéntame, ¿qué te motiva ahora a estudiar Psicología?"
      },
      {
       "quien": "cliente",
-      "texto": "Eso sí lo puedo."
+      "texto": "Quiero atender personas."
      },
      {
       "quien": "asesor",
-      "texto": "Lo segundo es tu primera cuota, que va 24 horas después de la evaluación y trae créditos, matrícula, seguro y examen médico. ¿Hasta ahí claro?"
+      "texto": "Con ese objetivo te va a servir la práctica y las certificaciones progresivas que ganas desde los primeros ciclos para tu CV. ¿Cómo lo ves?"
      },
      {
       "quien": "cliente",
-      "texto": "Sí, claro."
+      "texto": "Se oye bien."
      },
      {
       "quien": "asesor",
-      "texto": "Y las demás cuotas ya vienen desde abril. Te envío el monto exacto por WhatsApp, porque depende de tus créditos. ¿Te sirve así?"
+      "texto": "Perfecto, ahora te cuento cómo seguimos."
+     }
+    ],
+    "speech": "Claro que sirve, Edward. Sociología te da una base para entender comportamiento social, justo lo que se usa en Psicología. ¿Te lo imaginabas así?\n\nSí, y por eso te haces mejor profesional. Cuéntame, ¿qué te motiva ahora a estudiar Psicología?\n\nCon ese objetivo te va a servir la práctica y las certificaciones progresivas que ganas desde los primeros ciclos para tu CV. ¿Cómo lo ves?\n\nPerfecto, ahora te cuento cómo seguimos."
+   },
+   {
+    "titulo": "Corregir montos sin soltar cifras",
+    "grupo": "resolver",
+    "porQue": "Corrige una idea errada sobre los montos con orden y sin saturar con números: primero qué incluye, luego el detalle por WhatsApp.",
+    "dialogo": [
+     {
+      "quien": "cliente",
+      "texto": "Me dijeron que todo cuesta menos de lo que vi."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Edward, aclaremos juntos para que no haya sorpresas: hay un pago de admisión y una primera cuota que incluye matrícula, seguro y examen médico. ¿Hasta ahí claro?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Eso no lo sabía."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Las demás cuotas dependen de tus créditos, y hay descuentos vigentes para decidir en esta llamada. El detalle exacto te llega por WhatsApp. ¿Te sirve así?"
      },
      {
       "quien": "cliente",
@@ -15366,115 +15806,39 @@
      },
      {
       "quien": "asesor",
-      "texto": "Perfecto. Y por matricularte, te registramos sin costo en Nexus y en el Taller de Excel certificado. ¿Rendimos tu evaluación hoy o mañana?"
+      "texto": "Y por matricularte tienes Nexus y el Taller de Excel certificado sin costo. ¿Cómo lo ves?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Está bien."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Perfecto, te lo envío ahora mismo."
      }
     ],
-    "speech": "Me dices que tu presupuesto es limitado, Edward. Para ayudarte, ¿cuándo cobras normalmente?\n\nEntonces armemos tu inicio pensando en eso. Lo primero que se paga es la evaluación, y hoy tiene descuento vigente. ¿Cómo lo ves?\n\nLo segundo es tu primera cuota, que va 24 horas después de la evaluación y trae créditos, matrícula, seguro y examen médico. ¿Hasta ahí claro?\n\nY las demás cuotas ya vienen desde abril. Te envío el monto exacto por WhatsApp, porque depende de tus créditos. ¿Te sirve así?\n\nPerfecto. Y por matricularte, te registramos sin costo en Nexus y en el Taller de Excel certificado. ¿Rendimos tu evaluación hoy o mañana?"
+    "speech": "Edward, aclaremos juntos para que no haya sorpresas: hay un pago de admisión y una primera cuota que incluye matrícula, seguro y examen médico. ¿Hasta ahí claro?\n\nLas demás cuotas dependen de tus créditos, y hay descuentos vigentes para decidir en esta llamada. El detalle exacto te llega por WhatsApp. ¿Te sirve así?\n\nY por matricularte tienes Nexus y el Taller de Excel certificado sin costo. ¿Cómo lo ves?\n\nPerfecto, te lo envío ahora mismo."
    },
    {
-    "titulo": "Evita estimar los semestres",
-    "grupo": "resolver",
-    "porQue": "Responde la duda de tiempo sin prometer semestres y la reemplaza por lo que sí se puede asegurar.",
-    "dialogo": [
-     {
-      "quien": "asesor",
-      "texto": "Me preguntas cuántos semestres te convalidan, Edward. No quiero prometerte un número: se define cuando el área académica evalúa tus sílabos. ¿Te parece justo?"
-     },
-     {
-      "quien": "cliente",
-      "texto": "Pero para calcular cuánto me falta."
-     },
-     {
-      "quien": "asesor",
-      "texto": "Te entiendo. Por eso, primero hacemos tu simulación con tus documentos, y ahí sale lo real. ¿Los tienes a la mano?"
-     },
-     {
-      "quien": "cliente",
-      "texto": "Sí, los tengo."
-     },
-     {
-      "quien": "asesor",
-      "texto": "Perfecto. Mientras, para tu presupuesto: la admisión tiene descuento vigente y la primera cuota viene 24 horas después con varios conceptos. ¿Quieres que te lo desglose por WhatsApp?"
-     },
-     {
-      "quien": "cliente",
-      "texto": "Sí, mejor."
-     },
-     {
-      "quien": "asesor",
-      "texto": "Hecho. Además, el Ciclo Nexus te permite adelantar cursos antes de marzo. ¿Te imaginas ganar tiempo?"
-     },
-     {
-      "quien": "cliente",
-      "texto": "Sí, me interesa."
-     },
-     {
-      "quien": "asesor",
-      "texto": "Entonces avancemos: tu evaluación es virtual, con laptop y cámara. ¿Hoy o mañana?"
-     }
-    ],
-    "speech": "Me preguntas cuántos semestres te convalidan, Edward. No quiero prometerte un número: se define cuando el área académica evalúa tus sílabos. ¿Te parece justo?\n\nTe entiendo. Por eso, primero hacemos tu simulación con tus documentos, y ahí sale lo real. ¿Los tienes a la mano?\n\nPerfecto. Mientras, para tu presupuesto: la admisión tiene descuento vigente y la primera cuota viene 24 horas después con varios conceptos. ¿Quieres que te lo desglose por WhatsApp?\n\nHecho. Además, el Ciclo Nexus te permite adelantar cursos antes de marzo. ¿Te imaginas ganar tiempo?\n\nEntonces avancemos: tu evaluación es virtual, con laptop y cámara. ¿Hoy o mañana?"
-   },
-   {
-    "titulo": "Si dice me falta presupuesto",
+    "titulo": "Siguiente objeción: cuántos cursos convalidan",
     "grupo": "cerrar",
-    "porQue": "Sigue la objeción económica habitual: motiva con ganchos y descuento vigente y busca un paso pequeño en la misma llamada.",
+    "porQue": "Maneja la pregunta clásica sin inventar un número: promesa honesta y siguiente paso concreto.",
     "dialogo": [
      {
+      "quien": "cliente",
+      "texto": "¿Cuántos cursos me convalidan?"
+     },
+     {
       "quien": "asesor",
-      "texto": "Entonces, Edward, con lo que me dices de tu presupuesto, ¿qué te gustaría resolver primero?"
+      "texto": "Edward, no te daré un número sin revisar tus sílabos, porque lo define el área académica. ¿Tienes tu certificado de estudios?"
      },
      {
       "quien": "cliente",
-      "texto": "Es que no me alcanza para todo junto."
+      "texto": "Sí, lo tengo."
      },
      {
       "quien": "asesor",
-      "texto": "Por eso el inicio es por partes: primero la evaluación con descuento vigente, y recién 24 horas después la primera cuota. ¿Te ayuda?"
-     },
-     {
-      "quien": "cliente",
-      "texto": "Un poco."
-     },
-     {
-      "quien": "asesor",
-      "texto": "Y hay algo más: por matricularte, Nexus y el Taller de Excel certificado van sin costo. ¿Qué te parece?"
-     },
-     {
-      "quien": "cliente",
-      "texto": "Eso está bien."
-     },
-     {
-      "quien": "asesor",
-      "texto": "Entonces dime, ¿qué parte aún te preocupa, el primer pago o las cuotas siguientes?"
-     },
-     {
-      "quien": "cliente",
-      "texto": "El primer pago."
-     },
-     {
-      "quien": "asesor",
-      "texto": "Te envío el desglose exacto por WhatsApp ahora mismo y lo revisamos juntos. ¿Rendimos la evaluación hoy o mañana?"
-     }
-    ],
-    "speech": "Entonces, Edward, con lo que me dices de tu presupuesto, ¿qué te gustaría resolver primero?\n\nPor eso el inicio es por partes: primero la evaluación con descuento vigente, y recién 24 horas después la primera cuota. ¿Te ayuda?\n\nY hay algo más: por matricularte, Nexus y el Taller de Excel certificado van sin costo. ¿Qué te parece?\n\nEntonces dime, ¿qué parte aún te preocupa, el primer pago o las cuotas siguientes?\n\nTe envío el desglose exacto por WhatsApp ahora mismo y lo revisamos juntos. ¿Rendimos la evaluación hoy o mañana?"
-   },
-   {
-    "titulo": "Resumen y puente a la solución",
-    "grupo": "cerrar",
-    "porQue": "Cierra la indagación devolviendo lo que dijo y abre el paso 3 con una pregunta sobre el proceso.",
-    "dialogo": [
-     {
-      "quien": "asesor",
-      "texto": "Repasemos, Edward: terminaste tu técnica, tienes tus documentos, quieres empezar pronto y tu presupuesto es ajustado. ¿Es así?"
-     },
-     {
-      "quien": "cliente",
-      "texto": "Sí, exacto."
-     },
-     {
-      "quien": "asesor",
-      "texto": "Entonces lo ideal es una carrera con clases grabadas, que ya viste, y un inicio ordenado por partes. ¿Te hace sentido?"
+      "texto": "Con eso se hace la evaluación y sabrás exactamente. ¿Te parece?"
      },
      {
       "quien": "cliente",
@@ -15482,15 +15846,39 @@
      },
      {
       "quien": "asesor",
-      "texto": "La convalidación la define el área académica con tus sílabos, sin adelantar números. ¿Hasta ahí claro?"
+      "texto": "Mientras tanto avanzamos con tu evaluación de admisión, virtual y desde laptop con cámara. ¿Hoy o mañana?"
      },
      {
       "quien": "cliente",
-      "texto": "Claro."
+      "texto": "Mañana."
      },
      {
       "quien": "asesor",
-      "texto": "Te cuento ahora cómo sería tu proceso paso a paso, con los descuentos vigentes. ¿Seguimos?"
+      "texto": "Perfecto, te confirmo la hora por WhatsApp."
+     }
+    ],
+    "speech": "Edward, no te daré un número sin revisar tus sílabos, porque lo define el área académica. ¿Tienes tu certificado de estudios?\n\nCon eso se hace la evaluación y sabrás exactamente. ¿Te parece?\n\nMientras tanto avanzamos con tu evaluación de admisión, virtual y desde laptop con cámara. ¿Hoy o mañana?\n\nPerfecto, te confirmo la hora por WhatsApp."
+   },
+   {
+    "titulo": "Resumen y puente a la solución",
+    "grupo": "cerrar",
+    "porQue": "Cierra la indagación con resumen y pregunta puente al paso 3.",
+    "dialogo": [
+     {
+      "quien": "cliente",
+      "texto": "Eso es lo que quiero estudiar."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Resumo, Edward: estudiaste Sociología, ahora quieres Psicología para ayudar de forma más directa, y buscas un horario compatible. ¿Es así?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Sí."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Entonces te cuento cómo lo logramos: clases a distancia, Nexus para llegar con ventaja y convalidación evaluada por sílabos. ¿Seguimos?"
      },
      {
       "quien": "cliente",
@@ -15498,10 +15886,18 @@
      },
      {
       "quien": "asesor",
-      "texto": "Perfecto, empiezo por tu evaluación de admisión: virtual, desde laptop con cámara."
+      "texto": "Y también te explico la inversión completa, con todos sus conceptos. ¿Te parece?"
+     },
+     {
+      "quien": "cliente",
+      "texto": "Sí."
+     },
+     {
+      "quien": "asesor",
+      "texto": "Perfecto, empiezo por tu primer ciclo."
      }
     ],
-    "speech": "Repasemos, Edward: terminaste tu técnica, tienes tus documentos, quieres empezar pronto y tu presupuesto es ajustado. ¿Es así?\n\nEntonces lo ideal es una carrera con clases grabadas, que ya viste, y un inicio ordenado por partes. ¿Te hace sentido?\n\nLa convalidación la define el área académica con tus sílabos, sin adelantar números. ¿Hasta ahí claro?\n\nTe cuento ahora cómo sería tu proceso paso a paso, con los descuentos vigentes. ¿Seguimos?\n\nPerfecto, empiezo por tu evaluación de admisión: virtual, desde laptop con cámara."
+    "speech": "Resumo, Edward: estudiaste Sociología, ahora quieres Psicología para ayudar de forma más directa, y buscas un horario compatible. ¿Es así?\n\nEntonces te cuento cómo lo logramos: clases a distancia, Nexus para llegar con ventaja y convalidación evaluada por sílabos. ¿Seguimos?\n\nY también te explico la inversión completa, con todos sus conceptos. ¿Te parece?\n\nPerfecto, empiezo por tu primer ciclo."
    }
   ]
  },
