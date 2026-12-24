@@ -1,20 +1,20 @@
 {
- "actualizado": "23/12/2026",
+ "actualizado": "24/12/2026",
  "periodo": {
-  "desde": "17/12/2026",
-  "hasta": "23/12/2026"
+  "desde": "18/12/2026",
+  "hasta": "24/12/2026"
  },
  "base": {
-  "llamadas": 110,
+  "llamadas": 92,
   "asesores": 20
  },
- "titular": "Lo que más se repitió: 110 de 110 llamadas sin presentación completa ni uso del nombre del prospecto, y 109 sin derivar a la encuesta. También siguen la admisión explicada a medias y los diminutivos. Lo bueno: seguimientos con día y hora y simulaciones de convalidación bien planteadas.",
+ "titular": "Lo que más se repitió: 92 de 92 llamadas sin presentación completa ni uso del nombre del prospecto y 91 sin derivar a la encuesta. Siguen la admisión explicada a medias (26) y los diferenciales sin conectar (39). Lo bueno: simulaciones de convalidación referenciales y seguimientos con día y hora.",
  "items": [
   {
    "tipo": "mala_costumbre",
    "titulo": "Pasos que se saltan: presentación, encuesta, hora de seguimiento y cierres parciales",
    "queVimos": "La llamada arranca sin el nombre del asesor y de la Universidad Continental, o sin usar el nombre del prospecto, avanza sin cierres parciales y termina sin día y hora de seguimiento ni transferencia a la encuesta.",
-   "veces": "110 sin presentación completa · 109 sin encuesta · 54 sin día y hora · 18 sin cierres parciales · 20 asesores · semana tras semana",
+   "veces": "92 sin presentación completa · 91 sin encuesta · 48 sin día y hora · 11 sin cierres parciales · 20 asesores · semana tras semana",
    "asesores": [
     "Ana Maria Padilla Parra",
     "Angelo Jaime Franco Sarmiento",
@@ -37,7 +37,7 @@
     "Patricia Roxana Mercado Zacarias",
     "Ruth Alexandra Mauricio Verde"
    ],
-   "ejemplo": "«Despídete con tu nombre y el de la institución, y deriva a la encuesta de satisfacción» (calidad, 23/12/2026).",
+   "ejemplo": "«Despídete con tu nombre y el de la institución, y deriva a la encuesta de satisfacción» (calidad, 24/12/2026).",
    "porQueImporta": "Son los puntos que más pesan en el score y los más fáciles de recuperar: sin presentación no hay confianza, sin día y hora la oportunidad se enfría y sin encuesta la llamada no queda completa.",
    "accion": "Abrir en los primeros 8 segundos con «Hola, [nombre], te saluda [tu nombre] de la Universidad Continental» y cerrar siempre con evaluación agendada con día y hora, nombre del prospecto y transferencia a la encuesta.",
    "tecnica": "tec_16"
@@ -46,12 +46,11 @@
    "tipo": "mala_costumbre",
    "titulo": "Proceso de admisión explicado a medias",
    "queVimos": "Se menciona la evaluación de admisión sin detallar que es virtual, con cámara y con una nota mínima, sin acordar cuándo se rinde y, en algunos casos, sin explicar que si la aprueba obtiene su ingreso.",
-   "veces": "35 llamadas · 14 asesores · 8.ª semana seguida",
+   "veces": "26 llamadas · 13 asesores · 9.ª semana seguida",
    "asesores": [
     "Ana Maria Padilla Parra",
     "Angelo Jaime Franco Sarmiento",
     "Betsabeth Alexandra Rojas Palacios",
-    "Diana Carol Taipe Rojas",
     "Isai Yuliño Mercado Bravo",
     "Jean Carlos Espinoza Atoc",
     "Jorge Luis Valencia Cardenas",
@@ -72,9 +71,10 @@
    "tipo": "mala_costumbre",
    "titulo": "Propuesta de valor sin dos diferenciales conectados con el prospecto",
    "queVimos": "Se explica la modalidad y el proceso, pero no se presentan al menos dos diferenciales ni se conectan con la motivación y la situación del prospecto (por qué eligió la carrera, su trabajo, su meta).",
-   "veces": "40 llamadas · 15 asesores · 12 con indagación débil",
+   "veces": "39 llamadas · 16 asesores · 11 con indagación débil",
    "asesores": [
     "Ana Maria Padilla Parra",
+    "Angelo Jaime Franco Sarmiento",
     "Betsabeth Alexandra Rojas Palacios",
     "Diana Carol Taipe Rojas",
     "Isai Yuliño Mercado Bravo",
@@ -90,7 +90,7 @@
     "Patricia Roxana Mercado Zacarias",
     "Ruth Alexandra Mauricio Verde"
    ],
-   "ejemplo": "«Indaga por qué quiere estudiar la carrera y presenta al menos 2 diferenciales» (calidad, 23/12/2026).",
+   "ejemplo": "«Presenta al menos dos diferenciales y conéctalos con el perfil del prospecto» (calidad, 24/12/2026).",
    "porQueImporta": "Sin motivación descubierta, la propuesta suena genérica y el prospecto la compara solo por precio.",
    "accion": "Preguntar «¿qué te motiva a estudiar esta carrera ahora?» y, con su respuesta, presentar dos diferenciales (clases grabadas, certificaciones progresivas, Nexus) ligados a su caso.",
    "tecnica": "tec_09"
@@ -121,7 +121,7 @@
    "tipo": "mala_practica",
    "titulo": "Diminutivos y muletillas que restan profesionalismo",
    "queVimos": "Aparecen palabras como «mensajito», «llamadita» o «minutitos» y muletillas repetidas, que suavizan de más el mensaje.",
-   "veces": "14 llamadas · 8 asesores",
+   "veces": "11 llamadas · 8 asesores · 2.ª semana seguida",
    "asesores": [
     "Ana Maria Padilla Parra",
     "Angelo Jaime Franco Sarmiento",
@@ -132,7 +132,7 @@
     "Nicol Alisson Romero Espinoza",
     "Orlando Jesus Pintado Sandoval"
    ],
-   "ejemplo": "«Evita diminutivos como \"mensajito\"» (calidad, 17/12/2026).",
+   "ejemplo": "«Evita los diminutivos («minutitos», «llamadita», «mensajitos»)» (calidad, 23/12/2026).",
    "porQueImporta": "El lenguaje cercano ayuda, pero los diminutivos minimizan la seriedad de una decisión de estudios.",
    "accion": "Cambiar «mensajito» por «mensaje», «llamadita» por «llamada»; mantener la calidez con el nombre del prospecto y preguntas abiertas.",
    "tecnica": null
@@ -141,13 +141,14 @@
    "tipo": "buena_practica",
    "titulo": "Simulación de convalidación presentada como referencial",
    "queVimos": "Ante la duda de convalidación, se ofreció una simulación con el récord de notas, aclarando que es referencial y que la define el área académica, sin estimar cursos.",
-   "veces": "3 llamadas · 3 asesores · Jimena (18/12), Isai (21/12) y Patricia (23/12)",
+   "veces": "5 llamadas · 4 asesores · Jimena (18 y 22/12), Isai (21/12), Patricia y Melissa (23/12)",
    "asesores": [
     "Jimena del Rosario Vera Osores",
     "Isai Yuliño Mercado Bravo",
-    "Patricia Roxana Mercado Zacarias"
+    "Patricia Roxana Mercado Zacarias",
+    "Melissa Leslie Fernadez Avalos"
    ],
-   "ejemplo": "«Ofreciste una simulación con su récord de notas, aclarando que es referencial» (calidad, 18/12/2026).",
+   "ejemplo": "«Ante su duda, ofreciste una simulación de convalidación para que decida con información concreta» (calidad, 23/12/2026).",
    "porQueImporta": "Convierte la duda en un dato concreto sin prometer de más y mantiene al prospecto avanzando.",
    "accion": "Enseñar la frase: «con tu récord de notas hacemos una simulación referencial; la convalidación oficial la define el área académica por sílabos».",
    "tecnica": "tec_14"
