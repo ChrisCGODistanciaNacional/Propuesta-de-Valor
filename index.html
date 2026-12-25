@@ -164,6 +164,13 @@
   .duda-lbl { font-size: 12.5px; font-weight: 600; color: var(--navy, #0E2240); margin-right: 4px; }
   .duda-chip { border: 1px solid #D3DAE4; background: #fff; border-radius: 999px; padding: 6px 12px; font: inherit; font-size: 12.5px; cursor: pointer; color: #0E2240; }
   .duda-chip:hover { background: #E8B84A; border-color: #E8B84A; }
+  .pv-busca { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; max-width: 1240px; margin: 12px auto 0; padding: 0 24px; }
+  .pv-busca-lbl { font-size: 12.5px; font-weight: 600; color: #0E2240; margin-right: 4px; }
+  .pv-busca-nota { font-size: 12.5px; color: #5B6B82; }
+  .pv-busca .duda-chip b { margin-left: 4px; color: #8A6A12; }
+  .pv-busca .duda-chip.on { background: #0E2240; border-color: #0E2240; color: #fff; }
+  .pv-busca .duda-chip.on b { color: #E8B84A; }
+  @media (max-width: 640px) { .pv-busca { padding: 0 12px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .pv-busca::-webkit-scrollbar { display: none; } .pv-busca > * { flex: 0 0 auto; white-space: nowrap; } }
   .pv-top { margin-top: 6px; }
   .duda-bar .duda-chip { flex: 0 0 auto; white-space: nowrap; }
   .pv-top-chip { background: #FFF6E0; border-color: #F0D58C; }
@@ -1655,6 +1662,8 @@
     document.getElementById('dudaBar').style.display = (modId === 'propuesta') ? '' : 'none';
     document.getElementById('headerRowBottom').style.display = (modId === 'publicar') ? 'none' : '';
     if (modId === 'publicar') { updateHeaderCount(); renderFotosAdmin(); }
+    if (modId !== 'propuesta') { try { asegurarDatos(); } catch (e) {} }
+    try { pvPintarBusqueda(); } catch (e) {}
     window.scrollTo({ top: 0 });
   }
 
@@ -1662,6 +1671,7 @@
     document.querySelectorAll('#module-propuesta .view-panel').forEach(p => p.classList.remove('active'));
     document.querySelectorAll('#navTabsPropuesta .tab-btn').forEach(b => b.classList.remove('active'));
     document.getElementById(tabId).classList.add('active'); btn.classList.add('active');
+    try { pvPintarBusqueda(); } catch (e) {}
   }
 
   // ===================== BÚSQUEDA Y FILTROS (Propuesta de Valor) =====================
@@ -1705,7 +1715,8 @@
     renderAllViews();
   }
 
-  function isItemVisible(itemTitle, itemConcept, itemSpeech, itemTags, itemLinks) {
+  function pvNorm(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+  function isItemVisible(itemTitle, itemConcept, itemSpeech, itemTags, itemLinks, itemExtra) {
     let matchesFilter = true;
     let matchesSearch = true;
 
@@ -1715,8 +1726,8 @@
     }
 
     if (activeSearchQuery) {
-      const compositeText = `${itemTitle} ${itemConcept} ${itemSpeech} ${itemTags} ${itemLinks || ''}`.toLowerCase();
-      if (!compositeText.includes(activeSearchQuery)) matchesSearch = false;
+      const compositeText = pvNorm(`${itemTitle} ${itemConcept} ${itemSpeech} ${itemTags} ${itemLinks || ''} ${itemExtra || ''}`);
+      if (!compositeText.includes(pvNorm(activeSearchQuery))) matchesSearch = false;
     }
 
     return matchesFilter && matchesSearch;
@@ -1725,6 +1736,62 @@
   function triggerSearch(val) {
     activeSearchQuery = val.toLowerCase().trim();
     renderAllViews();
+    pvBuscarEnTodo();
+  }
+
+  // ===== BUSCADOR GLOBAL (23/12): busca en Universidad, Modalidad y las 18 carreras, sin tildes =====
+  function pvCortaSegura(item, section) { try { return pvCorta((item.speeches || [])[0] || '', item, section) || ''; } catch (e) { return ''; } }
+  function pvLugaresBusqueda(q) {
+    const cuenta = (lista, sec, extra) => (lista || []).filter(it => pvNorm(`${it.titulo || it.item} ${it.concepto} ${(it.speeches || []).join(' ')} ${it.tags} ${it.links || ''} ${extra || ''} ${pvCortaSegura(it, sec)}`).includes(q)).length;
+    const lugares = [
+      { id: 'tab-univ', tab: 'tab-univ', label: '🏛️ Universidad', n: cuenta(db.universidad, 'universidad') },
+      { id: 'tab-modalidad', tab: 'tab-modalidad', label: '💻 Modalidad', n: cuenta(db.modalidad, 'modalidad') }
+    ];
+    Object.keys(db.carreras).forEach(k => {
+      const c = db.carreras[k];
+      lugares.push({ id: 'car:' + k, tab: 'tab-carreras', key: k, label: '🎓 ' + c.nombre, n: cuenta(c.subcategories, k, c.nombre), porNombre: pvNorm(c.nombre).includes(q) });
+    });
+    return lugares.filter(l => l.n > 0).sort((a, b) => (b.porNombre ? 1 : 0) - (a.porNombre ? 1 : 0) || (a.key ? 1 : 0) - (b.key ? 1 : 0) || b.n - a.n);
+  }
+  function pvLugarActual() {
+    const p = document.querySelector('#module-propuesta .view-panel.active');
+    if (!p) return '';
+    return p.id === 'tab-carreras' ? 'car:' + carreraActivaKey : p.id;
+  }
+  function pvIrALugar(id) {
+    const l = id.indexOf('car:') === 0 ? { tab: 'tab-carreras', key: id.slice(4) } : { tab: id };
+    const b = document.querySelector('#navTabsPropuesta .tab-btn[onclick*="' + l.tab + '"]');
+    if (b) switchTab(l.tab, b);
+    if (l.key && db.carreras[l.key]) selectCareer(l.key);
+    pvPintarBusqueda();
+    window.scrollTo({ top: 0 });
+  }
+  function pvPintarBusqueda() {
+    let bar = document.getElementById('pvBusca');
+    const q = pvNorm(activeSearchQuery);
+    const enPropuesta = document.getElementById('module-propuesta').classList.contains('active');
+    if (!q || !enPropuesta) { if (bar) bar.style.display = 'none'; return []; }
+    if (!bar) {
+      bar = document.createElement('div'); bar.id = 'pvBusca'; bar.className = 'pv-busca'; bar.setAttribute('data-cgo-tmp', '1');
+      const mod = document.getElementById('module-propuesta'); mod.parentNode.insertBefore(bar, mod);
+    }
+    const lugares = pvLugaresBusqueda(q), actual = pvLugarActual();
+    const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    bar.style.display = '';
+    bar.innerHTML = lugares.length
+      ? '<span class="pv-busca-lbl">«' + esc(activeSearchQuery) + '» está en:</span>' + lugares.map(l => '<button class="duda-chip' + (l.id === actual ? ' on' : '') + '" onclick="pvIrALugar(\'' + l.id + '\')">' + esc(l.label) + ' <b>' + l.n + '</b></button>').join('')
+      : '<span class="pv-busca-lbl">No encontré «' + esc(activeSearchQuery) + '».</span><span class="pv-busca-nota">Prueba con otra palabra o con el nombre de la carrera.</span>';
+    return lugares;
+  }
+  function pvBuscarEnTodo() {
+    const lugares = pvPintarBusqueda();
+    if (!lugares.length || pvNorm(activeSearchQuery).length < 3) return;
+    const actual = pvLugarActual();
+    // Si donde estoy no hay nada, voy solo al primer lugar que sí tiene (primero la carrera que se llama así).
+    const porNombre = lugares.filter(l => l.porNombre);
+    // Si escribió el nombre de una carrera, se abre esa carrera aunque la palabra también salga en otra pestaña.
+    if (porNombre.length && pvNorm(activeSearchQuery).length >= 4 && !porNombre.some(l => l.id === actual)) { pvIrALugar(porNombre[0].id); return; }
+    if (!lugares.some(l => l.id === actual)) pvIrALugar(lugares[0].id);
   }
 
   function deleteFilterTag(type, val) {
@@ -1854,7 +1921,7 @@
   function renderUniversidadYModalidad() {
     const containerUniv = document.getElementById("container-universidad");
     containerUniv.innerHTML = db.universidad.map((item, idx) => {
-      const visible = isItemVisible(item.titulo, item.concepto, (item.speeches || []).join(' '), item.tags, item.links);
+      const visible = isItemVisible(item.titulo, item.concepto, (item.speeches || []).join(' '), item.tags, item.links, pvCortaSegura(item, 'universidad'));
       return `
         <div class="card-prop" style="display: ${visible ? 'flex' : 'none'}">
           <div class="card-actions edit-only">
@@ -1881,7 +1948,7 @@
 
     const containerMod = document.getElementById("container-modalidad");
     containerMod.innerHTML = db.modalidad.map((item, idx) => {
-      const visible = isItemVisible(item.titulo, item.concepto, (item.speeches || []).join(' '), item.tags, item.links);
+      const visible = isItemVisible(item.titulo, item.concepto, (item.speeches || []).join(' '), item.tags, item.links, pvCortaSegura(item, 'modalidad'));
       return `
         <div class="card-prop" style="display: ${visible ? 'flex' : 'none'}">
           <div class="card-actions edit-only">
@@ -1951,7 +2018,7 @@
       </div>
       <div class="props-grid">
         ${data.subcategories.map((sub, idx) => {
-          const visible = isItemVisible(sub.item, sub.concepto, (sub.speeches || []).join(' '), sub.tags, sub.links);
+          const visible = isItemVisible(sub.item, sub.concepto, (sub.speeches || []).join(' '), sub.tags, sub.links, data.nombre + ' ' + pvCortaSegura(sub, carreraActivaKey));
           return `
             <div class="card-prop" style="display: ${visible ? 'flex' : 'none'}">
               <div class="card-actions edit-only">
@@ -2008,7 +2075,7 @@
 
   function updateField(section, index, field, value) { db[section][index][field] = value.trim(); persistState(); }
   function updateCareerField(careerKey, index, field, value) { db.carreras[careerKey].subcategories[index][field] = value.trim(); persistState(); }
-  function selectCareer(key) { carreraActivaKey = key; renderSidebarCarreras(); renderContenidoCarrera(); }
+  function selectCareer(key) { carreraActivaKey = key; renderSidebarCarreras(); renderContenidoCarrera(); try { pvPintarBusqueda(); } catch (e) {} }
 
   function copySpeech(button) {
     const textNode = button.previousElementSibling;
@@ -2313,7 +2380,7 @@
   }
   function getAdvisorNames() {
     const activos = sheetDataCache.equipo && Array.isArray(sheetDataCache.equipo.activos) && sheetDataCache.equipo.activos.length ? sheetDataCache.equipo.activos : null;
-    if (activos) return activos.slice().sort((a, b) => a.localeCompare(b, 'es'));
+    if (activos) return pvSoloVigentes(activos).sort((a, b) => a.localeCompare(b, 'es'));
     const names = new Set();
     sheetDataCache.evaluacion.forEach(r => { const n = findField(r, ['asesor']); if (n) names.add(String(n).trim()); });
     sheetDataCache.tecnicas.forEach(r => { const n = findField(r, ['asesor']); if (n) names.add(String(n).trim()); });
@@ -2322,6 +2389,27 @@
     const seen = new Map();
     names.forEach(n => { const k = normalizarTexto(n); if (!seen.has(k)) seen.set(k, n); });
     return Array.from(seen.values()).sort((a, b) => a.localeCompare(b, 'es'));
+  }
+  // 24/12: la lista de nombres se cruza con las fichas vigentes de Proceso de Gestión (se actualizan solas
+  // 3 veces al día): quien ya no labora deja de salir y quien es nuevo aparece sin tocar nada a mano.
+  let pvFichasVigentes = null;
+  function pvTokensNombre(n) { return pvNorm(n).split(/[^a-zñ]+/).filter(t => t.length > 2); }
+  function pvMismoAsesor(a, b) { const A = pvTokensNombre(a), B = new Set(pvTokensNombre(b)); return A.filter(t => B.has(t)).length >= 2; }
+  function pvSoloVigentes(lista) {
+    if (!pvFichasVigentes || !pvFichasVigentes.length) return lista.slice();
+    const quedan = lista.filter(n => pvFichasVigentes.some(f => pvMismoAsesor(n, f)));
+    if (quedan.length < 5) return lista.slice();   // si el cruce falla, se deja la lista como estaba
+    const nuevos = pvFichasVigentes.filter(f => !lista.some(n => pvMismoAsesor(n, f)))
+      .map(f => f.toLowerCase().replace(/(^|\s)\S/g, c => c.toUpperCase()));
+    return quedan.concat(nuevos);
+  }
+  async function pvCargarVigentes() {
+    try {
+      const r = await fetch('../Proceso-de-Gesti-n/fichas/index.json?v=' + Math.floor(Date.now() / 3600000), { cache: 'no-store' });
+      if (!r.ok) return;
+      const j = await r.json();
+      pvFichasVigentes = (j.asesores || []).map(a => a.n).filter(Boolean);
+    } catch (e) {}
   }
   function renderAdvisorOptions() {
     const sel = document.getElementById('advisorSelect');
@@ -2340,7 +2428,7 @@
     let html = `<option value="">Selecciona tu nombre...</option>`;
     names.forEach(n => { html += `<option value="${n}" ${n === current ? 'selected' : ''}>${n}</option>`; });
     if (current && !names.includes(current)) {
-      html += `<option value="${current}" selected>${current} (no encontrado en el Sheet)</option>`;
+      html += `<option value="${current}" selected>${current}${sheetDataCache.loaded ? ' (no encontrado en el Sheet)' : ''}</option>`;
     }
     sel.innerHTML = html;
     const box = sel.closest('.advisor-select-box');
@@ -3767,6 +3855,7 @@
   let datosUltimaFecha = null, datosPendientes = false;
   async function revisarDatosPublicados() {
     if (!/^https?:$/.test(location.protocol) || (db.config && db.config.sheets_api_url)) return;
+    if (!datosPedidos) return;   // aún no se han bajado los datos: no hay nada que refrescar
     try {
       if (!datosPendientes) {
         const h = await fetch('./data.json?v=' + Date.now(), { method: 'HEAD', cache: 'no-store' });
@@ -4346,7 +4435,17 @@
     applyEditMode();
     // El diagnóstico (data.json) se pide en segundo plano: cuando llega, se
     // refresca la lista de asesores, el diagnóstico y las técnicas dominadas.
-    fetchSheetData().then(() => {
+    // 23/12: data.json pesa 5 MB. Quien ya eligió su nombre y solo viene a copiar mensajes no lo baja:
+    // se pide recién al entrar a Proceso, Auditorías o ⚙️, o al tocar el selector de nombre.
+    let conNombre = ''; try { conNombre = localStorage.getItem('cgo_advisor_name') || ''; } catch (e) {}
+    const enPropuesta = document.getElementById('module-propuesta').classList.contains('active');
+    if (!conNombre || editMode || !enPropuesta) asegurarDatos();
+    const selAsesor = document.getElementById('advisorSelect');
+    if (selAsesor) ['pointerdown', 'touchstart', 'focus', 'keydown'].forEach(ev => selAsesor.addEventListener(ev, () => asegurarDatos(), { passive: true }));
+  }
+  let datosPedidos = null;
+  function asegurarDatos() {
+    if (!datosPedidos) datosPedidos = Promise.all([fetchSheetData(), pvCargarVigentes()]).then(() => {
       renderAdvisorOptions();
       activarPasoFoco(true);
       renderPasoTabs();
@@ -4355,6 +4454,7 @@
       updateHeaderCount();
       renderFotosAdmin();
     });
+    return datosPedidos;
   }
   initApp();
 </script>
@@ -4437,6 +4537,7 @@
     if (DATA) return DATA;
     try { const r = await fetch(DATOS + '?v=' + Date.now(), { cache: 'no-store' }); if (r.ok) DATA = await r.json(); } catch (e) {}
     if (!DATA) DATA = { actualizado: '', filas: [] };
+    { const ALIAS = { 'Allison Romero': 'Alisson Romero' }; (DATA.filas || []).forEach(r => { const n = String(r[2] || '').replace(/\s+/g, ' ').trim(); r[2] = ALIAS[n] || n; }); }
     return DATA;
   }
   function filasLocales() {
