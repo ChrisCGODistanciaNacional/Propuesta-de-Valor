@@ -445,229 +445,209 @@
  },
  "Ana Maria Padilla Parra|paso3": {
   "stage": "paso3",
-  "base": "0d55a50da163",
+  "base": "6ed9efdf904f",
   "v": 2,
-  "conclusion": "Respondiste con honestidad si la cuota sube y diste los plazos para regularizar los documentos. Aplica solo los descuentos de la política oficial y pregunta si ya tiene su título antes de explicarle los requisitos.",
-  "tecId": "tec_10",
+  "conclusion": "Respondiste bien sobre la duración y las carreras de Educación. Cuando pregunten si las mensualidades están congeladas, sé honesta: el costo por crédito puede actualizarse, sin topes inventados; y da la vigencia del descuento y la asistencia según lo oficial.",
+  "tecId": "tec_14",
   "tipo": "speech",
-  "titulo": "Pregunta primero por su título",
+  "titulo": "Honestidad primero, luego el valor",
   "grupo": "resolver",
-  "porQue": "Saber si ya tiene el título te permite explicar solo los requisitos que le aplican y evita ruido. Lo resuelves por partes y dejas abierto el proceso.",
+  "porQue": "Reconocer que el costo puede actualizarse genera confianza; el beneficio vigente y el cierre pronto dan urgencia real sin prometer lo que no es.",
   "dialogo": [
    {
+    "quien": "cliente",
+    "texto": "¿Y las mensualidades se quedan congeladas toda la carrera? No quiero sorpresas después."
+   },
+   {
     "quien": "asesor",
-    "texto": "Antes de contarte los requisitos, [nombre], cuéntame: ¿ya tienes tu título o aún está en trámite?"
+    "texto": "Qué bueno que lo preguntes, [nombre], prefiero ser honesta contigo. El costo por crédito puede actualizarse con el tiempo, así que no te prometo que quede fijo toda la carrera. ¿Hasta ahí claro?"
    },
    {
     "quien": "cliente",
-    "texto": "Aún no lo recojo, me falta un trámite."
+    "texto": "Ah, o sea que sí podría subir."
    },
    {
     "quien": "asesor",
-    "texto": "Gracias por decírmelo, así te explico solo lo que te aplica. ¿Qué trámite te falta?"
+    "texto": "Puede actualizarse, sí, y no te voy a poner un tope que no existe. Lo que sí te aseguro es el beneficio vigente en tus cuotas desde que te inscribes. Por eso conviene asegurarlo ahora. ¿Te parece justo así?"
    },
    {
     "quien": "cliente",
-    "texto": "Recoger el diploma en mi instituto."
+    "texto": "Bueno... ¿y hasta cuándo está ese descuento?"
    },
    {
     "quien": "asesor",
-    "texto": "Perfecto. Puedes empezar tu proceso y regularizar ese documento dentro de los plazos oficiales, así no pierdes este ciclo. ¿Vamos bien?"
+    "texto": "Tiene fecha de cierre oficial y te la envío por escrito a tu WhatsApp, para que no dependa de mi palabra. Si rindes tu evaluación pronto, entras con el beneficio. ¿Cómo lo ves?"
    },
    {
     "quien": "cliente",
-    "texto": "Sí, ¿y hasta cuándo tengo?"
+    "texto": "Ya. ¿Y hay que asistir a clases a una hora fija?"
    },
    {
     "quien": "asesor",
-    "texto": "Te confirmo el plazo exacto de la política vigente y te lo envío por WhatsApp con la lista de documentos, para que no se te pase nada. ¿Te parece?"
-   },
-   {
-    "quien": "cliente",
-    "texto": "Ok, mándamelo."
-   },
-   {
-    "quien": "asesor",
-    "texto": "Hecho. Con tu inicio de ciclo asegurado, ¿qué te gustaría ver primero: tus datos o cómo es tu evaluación de admisión?"
+    "texto": "Son a distancia, con clases en vivo y grabadas: si un día no puedes conectarte, la ves después. La política de asistencia es la oficial y también te la mando por escrito. ¿Con esto queda claro lo de las cuotas y las clases?"
    }
   ],
-  "speech": "Antes de contarte los requisitos, [nombre], cuéntame: ¿ya tienes tu título o aún está en trámite?\n\nGracias por decírmelo, así te explico solo lo que te aplica. ¿Qué trámite te falta?\n\nPerfecto. Puedes empezar tu proceso y regularizar ese documento dentro de los plazos oficiales, así no pierdes este ciclo. ¿Vamos bien?\n\nTe confirmo el plazo exacto de la política vigente y te lo envío por WhatsApp con la lista de documentos, para que no se te pase nada. ¿Te parece?\n\nHecho. Con tu inicio de ciclo asegurado, ¿qué te gustaría ver primero: tus datos o cómo es tu evaluación de admisión?",
+  "speech": "Qué bueno que lo preguntes, [nombre], prefiero ser honesta contigo. El costo por crédito puede actualizarse con el tiempo, así que no te prometo que quede fijo toda la carrera. ¿Hasta ahí claro?\n\nPuede actualizarse, sí, y no te voy a poner un tope que no existe. Lo que sí te aseguro es el beneficio vigente en tus cuotas desde que te inscribes. Por eso conviene asegurarlo ahora. ¿Te parece justo así?\n\nTiene fecha de cierre oficial y te la envío por escrito a tu WhatsApp, para que no dependa de mi palabra. Si rindes tu evaluación pronto, entras con el beneficio. ¿Cómo lo ves?\n\nSon a distancia, con clases en vivo y grabadas: si un día no puedes conectarte, la ves después. La política de asistencia es la oficial y también te la mando por escrito. ¿Con esto queda claro lo de las cuotas y las clases?",
   "variantes": [
    {
-    "titulo": "Descuentos solo los oficiales",
-    "porQue": "Decir con claridad que solo aplicas lo que la política permite genera confianza y evita promesas que luego no se cumplen.",
+    "titulo": "Parte de lo que te preocupa",
+    "grupo": "resolver",
     "dialogo": [
      {
+      "quien": "cliente",
+      "texto": "Me da miedo que suban las mensualidades a mitad de carrera."
+     },
+     {
       "quien": "asesor",
-      "texto": "Me preguntas por el descuento, [nombre]. Te explico solo los que están vigentes y te corresponden por política oficial, para que no haya sorpresas después. ¿Va bien?"
+      "texto": "Es una duda muy válida, [nombre], y qué bueno que la dices. Te cuento cómo funciona: el costo por crédito puede actualizarse, y por eso lo más sano es conocer bien lo que hoy sí tienes vigente. ¿Te sirve que te lo explique así?"
      },
      {
       "quien": "cliente",
-      "texto": "Sí, pero un amigo me dijo que a él le dieron más."
+      "texto": "Sí, dime."
      },
      {
       "quien": "asesor",
-      "texto": "Es posible que su caso fuera distinto. Yo te ofrezco solo lo que la política oficial permite en el tuyo, así lo que te diga hoy es lo que de verdad tendrás. ¿Te sirve así?"
+      "texto": "Hoy hay un descuento de campaña vigente y, al matricularte, te registramos sin costo en Nexus para que adelantes cursos y llegues a marzo con ventaja. Eso es tuyo desde el inicio. ¿Te imaginas empezando con cursos ya avanzados?"
      },
      {
       "quien": "cliente",
-      "texto": "Bueno, eso es honesto."
+      "texto": "Eso suena bien. ¿Pero el descuento se acaba?"
      },
      {
       "quien": "asesor",
-      "texto": "Lo vigente es el descuento de campaña por decidir ahora y los beneficios al matricularte: Nexus y el Taller de Excel certificado, sin costo. ¿Cuál te llama más?"
+      "texto": "Sí, tiene fecha de cierre; la confirmo en tu WhatsApp con el comunicado oficial. Por eso la idea es no dejarlo para después. ¿Hasta ahí vamos bien?"
      },
      {
       "quien": "cliente",
-      "texto": "El Nexus, para adelantar cursos."
+      "texto": "Vamos bien. Solo falta saber qué sigue."
      },
      {
       "quien": "asesor",
-      "texto": "Excelente elección: llegas a marzo con ventaja. Y como el descuento es de campaña, se asegura al iniciar tu proceso. ¿Cómo lo ves?"
-     },
-     {
-      "quien": "cliente",
-      "texto": "Ok, entonces ¿qué sigue?"
-     },
-     {
-      "quien": "asesor",
-      "texto": "Lo siguiente es revisar tu título para decirte qué documentos necesitas. ¿Ya lo tienes en mano?"
+      "texto": "Tu evaluación de admisión, virtual, desde computadora o laptop con cámara; no es un examen de conocimientos. ¿Qué te acomoda más, rendirla hoy o mañana?"
      }
     ],
-    "speech": "Me preguntas por el descuento, [nombre]. Te explico solo los que están vigentes y te corresponden por política oficial, para que no haya sorpresas después. ¿Va bien?\n\nEs posible que su caso fuera distinto. Yo te ofrezco solo lo que la política oficial permite en el tuyo, así lo que te diga hoy es lo que de verdad tendrás. ¿Te sirve así?\n\nLo vigente es el descuento de campaña por decidir ahora y los beneficios al matricularte: Nexus y el Taller de Excel certificado, sin costo. ¿Cuál te llama más?\n\nExcelente elección: llegas a marzo con ventaja. Y como el descuento es de campaña, se asegura al iniciar tu proceso. ¿Cómo lo ves?\n\nLo siguiente es revisar tu título para decirte qué documentos necesitas. ¿Ya lo tienes en mano?",
-    "grupo": "resolver"
+    "speech": "Es una duda muy válida, [nombre], y qué bueno que la dices. Te cuento cómo funciona: el costo por crédito puede actualizarse, y por eso lo más sano es conocer bien lo que hoy sí tienes vigente. ¿Te sirve que te lo explique así?\n\nHoy hay un descuento de campaña vigente y, al matricularte, te registramos sin costo en Nexus para que adelantes cursos y llegues a marzo con ventaja. Eso es tuyo desde el inicio. ¿Te imaginas empezando con cursos ya avanzados?\n\nSí, tiene fecha de cierre; la confirmo en tu WhatsApp con el comunicado oficial. Por eso la idea es no dejarlo para después. ¿Hasta ahí vamos bien?\n\nTu evaluación de admisión, virtual, desde computadora o laptop con cámara; no es un examen de conocimientos. ¿Qué te acomoda más, rendirla hoy o mañana?",
+    "porQue": "Valida la preocupación económica antes de responder y la convierte en un dato claro y manejable, con regalo de Nexus para sumar valor."
    },
    {
-    "titulo": "Parte de su miedo a que la cuota cambie",
-    "porQue": "Nombrar el miedo y explicar con transparencia cómo se define la cuota convierte la duda en confianza antes de pedir documentos.",
+    "titulo": "Cuéntame qué es lo que más te preocupa",
+    "grupo": "resolver",
     "dialogo": [
      {
+      "quien": "cliente",
+      "texto": "Lo que no me queda claro es si luego me suben la mensualidad."
+     },
+     {
       "quien": "asesor",
-      "texto": "Me dijiste que te preocupa si la cuota cambia al convalidar. Tu duda es válida, [nombre]. Te lo explico con transparencia. ¿Vamos?"
+      "texto": "Gracias por decírmelo, [nombre]. Para responderte bien: ¿lo que más te preocupa es que suba el monto o no poder planificar tus pagos?"
      },
      {
       "quien": "cliente",
-      "texto": "Sí, no quiero sorpresas después."
+      "texto": "Poder planificar. Mi presupuesto es justo."
      },
      {
       "quien": "asesor",
-      "texto": "Cuando el área académica evalúa tus sílabos, puede variar tu carga de créditos y por eso la cuota puede subir o bajar. Te lo confirmo apenas se defina. ¿Hasta ahí claro?"
+      "texto": "Entonces te digo la verdad completa: el costo por crédito puede actualizarse, pero sabrás tus cuotas de cada ciclo antes de pagarlas. Y hoy hay un descuento vigente para inscribirte con tranquilidad. ¿Eso te ayuda a planificar?"
      },
      {
       "quien": "cliente",
-      "texto": "Ah ok, ¿y quién lo define?"
+      "texto": "Algo sí. ¿Y qué pasa si no puedo conectarme un día?"
      },
      {
       "quien": "asesor",
-      "texto": "Lo define el área académica por evaluación de sílabos; yo te acompaño en el proceso. Antes de eso, ¿ya tienes tu título en mano?"
+      "texto": "Las clases quedan grabadas, así que no pierdes el contenido. La asistencia se rige por el reglamento oficial y te lo mando por WhatsApp para que lo tengas por escrito. ¿Te sirve así?"
      },
      {
       "quien": "cliente",
-      "texto": "Sí, ya lo tengo."
+      "texto": "Sí, eso me deja más tranquila."
      },
      {
       "quien": "asesor",
-      "texto": "Genial, eso nos ahorra pasos. Te envío por WhatsApp los requisitos que te aplican. ¿Te los mando ahora?"
-     },
-     {
-      "quien": "cliente",
-      "texto": "Sí, por favor."
-     },
-     {
-      "quien": "asesor",
-      "texto": "Listo. Y sobre descuentos, solo te ofrezco los de la política oficial, para que lo que te diga hoy sea lo que tengas. ¿Cómo lo ves?"
+      "texto": "Perfecto. Con esto ya resolvimos lo del costo y las clases; el siguiente paso es tu evaluación de admisión. ¿La damos hoy en la noche o mañana temprano?"
      }
     ],
-    "speech": "Me dijiste que te preocupa si la cuota cambia al convalidar. Tu duda es válida, [nombre]. Te lo explico con transparencia. ¿Vamos?\n\nCuando el área académica evalúa tus sílabos, puede variar tu carga de créditos y por eso la cuota puede subir o bajar. Te lo confirmo apenas se defina. ¿Hasta ahí claro?\n\nLo define el área académica por evaluación de sílabos; yo te acompaño en el proceso. Antes de eso, ¿ya tienes tu título en mano?\n\nGenial, eso nos ahorra pasos. Te envío por WhatsApp los requisitos que te aplican. ¿Te los mando ahora?\n\nListo. Y sobre descuentos, solo te ofrezco los de la política oficial, para que lo que te diga hoy sea lo que tengas. ¿Cómo lo ves?",
-    "grupo": "resolver"
+    "speech": "Gracias por decírmelo, [nombre]. Para responderte bien: ¿lo que más te preocupa es que suba el monto o no poder planificar tus pagos?\n\nEntonces te digo la verdad completa: el costo por crédito puede actualizarse, pero sabrás tus cuotas de cada ciclo antes de pagarlas. Y hoy hay un descuento vigente para inscribirte con tranquilidad. ¿Eso te ayuda a planificar?\n\nLas clases quedan grabadas, así que no pierdes el contenido. La asistencia se rige por el reglamento oficial y te lo mando por WhatsApp para que lo tengas por escrito. ¿Te sirve así?\n\nPerfecto. Con esto ya resolvimos lo del costo y las clases; el siguiente paso es tu evaluación de admisión. ¿La damos hoy en la noche o mañana temprano?",
+    "porQue": "Pregunta primero qué le preocupa del costo y responde a eso, evitando soltar información que no pidió."
    },
    {
-    "titulo": "Si dice «lo voy a pensar»",
-    "porQue": "Preguntar qué parte necesita pensar saca la objeción real y permite resolverla en la misma llamada, antes de pasar a la evaluación.",
+    "titulo": "Siguiente objeción: lo conversaré en casa",
+    "grupo": "cerrar",
     "dialogo": [
      {
+      "quien": "cliente",
+      "texto": "Todo bien, pero lo quiero conversar en mi casa antes de decidir."
+     },
+     {
       "quien": "asesor",
-      "texto": "¿Te quedó claro lo del título y los documentos, [nombre]?"
+      "texto": "Me parece muy bien, [nombre], es una decisión importante. ¿Qué es lo que más quisieras conversar: el costo, el tiempo o si podrás con todo?"
      },
      {
       "quien": "cliente",
-      "texto": "Sí, pero lo voy a pensar."
+      "texto": "Más el tiempo, trabajo todo el día."
      },
      {
       "quien": "asesor",
-      "texto": "Claro. ¿Qué parte te gustaría pensar: los documentos, el tiempo o el descuento?"
+      "texto": "Justo por eso la modalidad a distancia te calza: clases grabadas para verlas cuando tu día lo permita. ¿Te imaginas viéndolas a tu ritmo?"
      },
      {
       "quien": "cliente",
-      "texto": "El descuento, no sé si me conviene."
+      "texto": "Sí, así podría."
      },
      {
       "quien": "asesor",
-      "texto": "Entiendo. Lo vigente es el descuento de campaña por iniciar ahora; después puede cambiar. Además, Nexus y el Taller de Excel certificado son sin costo al matricularte. ¿Qué te falta para sentirte seguro?"
+      "texto": "Y rendir hoy la evaluación no te obliga a decidir todo: te asegura el beneficio vigente mientras lo conversas. ¿Quieres que te explique cómo es?"
      },
      {
       "quien": "cliente",
-      "texto": "Saber que no me van a cobrar de más."
+      "texto": "Ya, cuéntame."
      },
      {
       "quien": "asesor",
-      "texto": "Eso lo cuidamos: solo aplico descuentos de política oficial y te lo envío por escrito a WhatsApp. ¿Eso te da tranquilidad?"
-     },
-     {
-      "quien": "cliente",
-      "texto": "Sí, eso sí."
-     },
-     {
-      "quien": "asesor",
-      "texto": "Perfecto. Entonces demos el siguiente paso: te cuento tu evaluación de admisión, virtual y desde tu computadora o laptop con cámara. ¿La vemos hoy o mañana?"
+      "texto": "Es virtual, desde computadora o laptop con cámara, y no es de conocimientos. ¿La rindes hoy o mañana, y se lo cuentas a tu familia con tu vacante asegurada?"
      }
     ],
-    "speech": "¿Te quedó claro lo del título y los documentos, [nombre]?\n\nClaro. ¿Qué parte te gustaría pensar: los documentos, el tiempo o el descuento?\n\nEntiendo. Lo vigente es el descuento de campaña por iniciar ahora; después puede cambiar. Además, Nexus y el Taller de Excel certificado son sin costo al matricularte. ¿Qué te falta para sentirte seguro?\n\nEso lo cuidamos: solo aplico descuentos de política oficial y te lo envío por escrito a WhatsApp. ¿Eso te da tranquilidad?\n\nPerfecto. Entonces demos el siguiente paso: te cuento tu evaluación de admisión, virtual y desde tu computadora o laptop con cámara. ¿La vemos hoy o mañana?",
-    "grupo": "cerrar"
+    "speech": "Me parece muy bien, [nombre], es una decisión importante. ¿Qué es lo que más quisieras conversar: el costo, el tiempo o si podrás con todo?\n\nJusto por eso la modalidad a distancia te calza: clases grabadas para verlas cuando tu día lo permita. ¿Te imaginas viéndolas a tu ritmo?\n\nY rendir hoy la evaluación no te obliga a decidir todo: te asegura el beneficio vigente mientras lo conversas. ¿Quieres que te explique cómo es?\n\nEs virtual, desde computadora o laptop con cámara, y no es de conocimientos. ¿La rindes hoy o mañana, y se lo cuentas a tu familia con tu vacante asegurada?",
+    "porQue": "Muestra la objeción que sigue y la resuelve sin mandar a otra llamada: ayuda a decidir ahora y reduce la fricción con el beneficio vigente."
    },
    {
-    "titulo": "Cierre parcial y evaluación",
-    "porQue": "El cierre parcial confirma que se resolvió la duda y abre el proceso: evaluación de admisión hoy o mañana, con un regalo que motiva a decidir.",
+    "titulo": "Cierro el paso 3 y abro la admisión",
+    "grupo": "cerrar",
     "dialogo": [
      {
+      "quien": "cliente",
+      "texto": "Creo que ya entendí cómo funciona, solo me falta saber qué sigue."
+     },
+     {
       "quien": "asesor",
-      "texto": "Resumo, [nombre]: ya sabemos si tienes tu título, qué documentos te piden y que los descuentos son los oficiales. ¿Esto resuelve lo que te preocupaba?"
+      "texto": "Qué bien, [nombre]. Antes de seguir, ¿te quedó claro lo de las cuotas, la vigencia del descuento y las clases?"
      },
      {
       "quien": "cliente",
-      "texto": "Sí, ya quedó claro."
+      "texto": "Sí, que el costo puede actualizarse pero hoy hay descuento y las clases quedan grabadas."
      },
      {
       "quien": "asesor",
-      "texto": "Genial. El siguiente paso es tu evaluación de admisión: virtual, desde computadora o laptop con cámara, y no es examen de conocimientos. ¿Te la explico?"
+      "texto": "Exacto, lo resumiste perfecto. Eso lo tienes por escrito en tu WhatsApp. ¿Hay algo más que te frene para empezar?"
      },
      {
       "quien": "cliente",
-      "texto": "Sí."
+      "texto": "No, nada más."
      },
      {
       "quien": "asesor",
-      "texto": "Es corta y yo te acompaño en el proceso. Al matricularte, además, te registramos sin costo en Nexus y en el Taller de Excel certificado. ¿Te imaginas llegando a marzo con ventaja?"
+      "texto": "Entonces el siguiente paso es tu evaluación de admisión: virtual, desde computadora o laptop con cámara, y no es un examen de conocimientos. Con ella aseguras tu vacante y el beneficio. ¿La rindes hoy o mañana?"
      },
      {
       "quien": "cliente",
-      "texto": "Sí, suena bien."
+      "texto": "Mañana temprano me sirve."
      },
      {
       "quien": "asesor",
-      "texto": "¿Qué te acomoda más para rendirla: hoy en la noche o mañana temprano?"
-     },
-     {
-      "quien": "cliente",
-      "texto": "Mañana temprano."
-     },
-     {
-      "quien": "asesor",
-      "texto": "Perfecto, mañana temprano. Te escribo por mi WhatsApp corporativo para confirmar la hora. ¿La rendirás desde laptop o computadora?"
+      "texto": "Perfecto, mañana temprano. Te confirmo por WhatsApp lo que necesitas tener a la mano. ¿Algo más antes de dejarlo agendado?"
      }
     ],
-    "speech": "Resumo, [nombre]: ya sabemos si tienes tu título, qué documentos te piden y que los descuentos son los oficiales. ¿Esto resuelve lo que te preocupaba?\n\nGenial. El siguiente paso es tu evaluación de admisión: virtual, desde computadora o laptop con cámara, y no es examen de conocimientos. ¿Te la explico?\n\nEs corta y yo te acompaño en el proceso. Al matricularte, además, te registramos sin costo en Nexus y en el Taller de Excel certificado. ¿Te imaginas llegando a marzo con ventaja?\n\n¿Qué te acomoda más para rendirla: hoy en la noche o mañana temprano?\n\nPerfecto, mañana temprano. Te escribo por mi WhatsApp corporativo para confirmar la hora. ¿La rendirás desde laptop o computadora?",
-    "grupo": "cerrar"
+    "speech": "Qué bien, [nombre]. Antes de seguir, ¿te quedó claro lo de las cuotas, la vigencia del descuento y las clases?\n\nExacto, lo resumiste perfecto. Eso lo tienes por escrito en tu WhatsApp. ¿Hay algo más que te frene para empezar?\n\nEntonces el siguiente paso es tu evaluación de admisión: virtual, desde computadora o laptop con cámara, y no es un examen de conocimientos. Con ella aseguras tu vacante y el beneficio. ¿La rindes hoy o mañana?\n\nPerfecto, mañana temprano. Te confirmo por WhatsApp lo que necesitas tener a la mano. ¿Algo más antes de dejarlo agendado?",
+    "porQue": "Cierre parcial que confirma que todo quedó claro y abre el proceso: deja la evaluación de admisión como siguiente paso real."
    }
   ]
  },
@@ -2329,229 +2309,209 @@
  },
  "Betsabeth Alexandra Rojas Palacios|paso2": {
   "stage": "paso2",
-  "base": "136fe636bd76",
+  "base": "c0847fa8638b",
   "v": 2,
-  "conclusion": "Explicaste con claridad la convalidación y la inversión, sin prometer resultados. Ahora presenta al menos dos diferenciales conectados con el perfil del prospecto y, si menciona otras universidades, pregúntale qué valora más antes de comparar.",
+  "conclusion": "Respondiste bien sobre inteligencia artificial y ordenaste el proceso. Falta indagar al prospecto (edad, estudios, intereses), ofrecer hablar con él, dar 2 diferenciales y explicar que la primera pensión son 4 créditos y la evaluación con su nota mínima.",
   "tecId": "tec_09",
   "tipo": "speech",
-  "titulo": "Pregunta qué valora antes de comparar",
+  "titulo": "Pregunto por él antes de explicar",
   "grupo": "resolver",
-  "porQue": "Preguntar qué valora te da el criterio con el que el cliente va a decidir. Así los diferenciales responden a lo que él dijo y dejas lista la etapa de solución.",
+  "porQue": "Indagar por el prospecto y ofrecer hablar con él personaliza la asesoría y permite presentar diferenciales a su medida, no genéricos.",
   "dialogo": [
    {
+    "quien": "cliente",
+    "texto": "Es para mi hijo, le interesa todo lo de inteligencia artificial. ¿Cómo es el proceso?"
+   },
+   {
     "quien": "asesor",
-    "texto": "Entiendo, [nombre], que también estés mirando otra universidad. Antes de contarte qué nos diferencia, ¿qué es lo que más valoras al elegir dónde estudiar?"
+    "texto": "Qué bueno que se interese en IA, es un campo con mucho futuro. Para orientarlos mejor, ¿cuántos años tiene su hijo y qué estudió o estudia ahora?"
    },
    {
     "quien": "cliente",
-    "texto": "Que pueda seguir trabajando y que el título tenga respaldo."
+    "texto": "Tiene 19, terminó el colegio el año pasado y trabaja medio tiempo."
    },
    {
     "quien": "asesor",
-    "texto": "Justo ahí tenemos dos fortalezas. Primero, la Continental tiene licenciamiento vigente y años de trayectoria, así que tu título tiene respaldo. ¿Vamos bien?"
+    "texto": "Perfecto. ¿Y qué le gusta de la inteligencia artificial: programar, crear cosas o entender cómo funciona? Si está cerca, me encantaría saludarlo y que él me cuente."
    },
    {
     "quien": "cliente",
-    "texto": "Sí. ¿Y lo del trabajo?"
+    "texto": "Le gusta programar, creo. Ahorita no está, pero le puedo decir."
    },
    {
     "quien": "asesor",
-    "texto": "Segundo, estudias a distancia: sigues en tu trabajo y acomodas tus clases a tu día. Además tienes certificaciones progresivas, o sea, certificados para tu CV desde los primeros ciclos. ¿Cómo lo ves?"
+    "texto": "Genial, entonces te cuento lo que más le va a servir: clases grabadas para estudiar después de su trabajo y el Taller de Claude para trabajar con IA desde el primer ciclo. ¿Eso encaja con él?"
    },
    {
     "quien": "cliente",
-    "texto": "Lo del certificado sí me interesa."
+    "texto": "Sí, justo eso le serviría."
    },
    {
     "quien": "asesor",
-    "texto": "Vas sumando certificados mientras avanzas, sin esperar al final. Y por matricularte te registramos sin costo en Nexus para adelantar cursos y llegar a clases con ventaja. ¿Qué quisieras lograr cuando termines tu carrera?"
-   },
-   {
-    "quien": "cliente",
-    "texto": "Un mejor puesto en mi empresa."
-   },
-   {
-    "quien": "asesor",
-    "texto": "Entonces estos dos diferenciales trabajan directo para eso: título con respaldo y certificados que tu jefe puede ver desde el primer ciclo. ¿Qué otra duda tienes para sentirte seguro?"
+    "texto": "Y como es el primer pago: la primera cuota incluye 4 créditos y otros conceptos, y te envío el detalle por WhatsApp. Antes, ¿qué fecha le acomodaría para su evaluación virtual?"
    }
   ],
-  "speech": "Entiendo, [nombre], que también estés mirando otra universidad. Antes de contarte qué nos diferencia, ¿qué es lo que más valoras al elegir dónde estudiar?\n\nJusto ahí tenemos dos fortalezas. Primero, la Continental tiene licenciamiento vigente y años de trayectoria, así que tu título tiene respaldo. ¿Vamos bien?\n\nSegundo, estudias a distancia: sigues en tu trabajo y acomodas tus clases a tu día. Además tienes certificaciones progresivas, o sea, certificados para tu CV desde los primeros ciclos. ¿Cómo lo ves?\n\nVas sumando certificados mientras avanzas, sin esperar al final. Y por matricularte te registramos sin costo en Nexus para adelantar cursos y llegar a clases con ventaja. ¿Qué quisieras lograr cuando termines tu carrera?\n\nEntonces estos dos diferenciales trabajan directo para eso: título con respaldo y certificados que tu jefe puede ver desde el primer ciclo. ¿Qué otra duda tienes para sentirte seguro?",
+  "speech": "Qué bueno que se interese en IA, es un campo con mucho futuro. Para orientarlos mejor, ¿cuántos años tiene su hijo y qué estudió o estudia ahora?\n\nPerfecto. ¿Y qué le gusta de la inteligencia artificial: programar, crear cosas o entender cómo funciona? Si está cerca, me encantaría saludarlo y que él me cuente.\n\nGenial, entonces te cuento lo que más le va a servir: clases grabadas para estudiar después de su trabajo y el Taller de Claude para trabajar con IA desde el primer ciclo. ¿Eso encaja con él?\n\nY como es el primer pago: la primera cuota incluye 4 créditos y otros conceptos, y te envío el detalle por WhatsApp. Antes, ¿qué fecha le acomodaría para su evaluación virtual?",
   "variantes": [
    {
-    "titulo": "Parte del perfil del prospecto",
-    "porQue": "Conectar cada diferencial con la docencia y los viajes que contó el prospecto hace que el beneficio se sienta hecho a su medida y no de catálogo.",
+    "titulo": "Dos diferenciales conectados con su meta",
+    "grupo": "resolver",
     "dialogo": [
      {
+      "quien": "cliente",
+      "texto": "Quiero saber cómo es el proceso para que mi hijo estudie algo de tecnología."
+     },
+     {
       "quien": "asesor",
-      "texto": "Me contaste que enseñas y que viajas seguido por trabajo, ¿verdad, [nombre]? Quiero que lo que te cuente de la Continental encaje con eso."
+      "texto": "Con gusto. Primero cuéntame de él: ¿qué edad tiene y qué lo entusiasma de la tecnología?"
      },
      {
       "quien": "cliente",
-      "texto": "Sí, justo no quiero algo que me amarre a horarios."
+      "texto": "Tiene 18, le encantan las computadoras y quiere trabajar pronto."
      },
      {
       "quien": "asesor",
-      "texto": "Entonces el primer diferencial es la modalidad a distancia: estudias desde donde estés, incluso de viaje. ¿Eso te ayudaría?"
+      "texto": "Entonces le calzan dos cosas nuestras: modalidad a distancia con clases grabadas para estudiar y trabajar, y certificaciones progresivas desde los primeros ciclos para su CV. ¿Eso le sirve?"
      },
      {
       "quien": "cliente",
-      "texto": "Sí, aunque en otras universidades también hay a distancia."
+      "texto": "Sí, sí, lo del trabajo es clave."
      },
      {
       "quien": "asesor",
-      "texto": "Es verdad, por eso te cuento el segundo: certificaciones progresivas desde los primeros ciclos, y Nexus para adelantar cursos antes de marzo, sin costo al matricularte. ¿Qué te gusta de la otra universidad?"
+      "texto": "Te adelanto cómo se paga: la primera pensión corresponde a 4 créditos, y de ahí sale el cálculo de la cuota según los créditos de cada ciclo. Te mando el detalle en tu WhatsApp. ¿Vamos bien?"
      },
      {
       "quien": "cliente",
-      "texto": "Que me dijeron que es más conocida."
+      "texto": "Sí, entendido."
      },
      {
       "quien": "asesor",
-      "texto": "Gracias por decírmelo. La Continental tiene licenciamiento, trayectoria y sedes reales, o sea, respaldo. Y con tu docencia, un título con certificados te abre puertas de ascenso. ¿Te imaginas con eso en tu CV?"
-     },
-     {
-      "quien": "cliente",
-      "texto": "Sí, ascender sería lo ideal."
-     },
-     {
-      "quien": "asesor",
-      "texto": "Entonces vamos por buen camino. ¿Qué otra duda te falta resolver antes de dar el siguiente paso?"
+      "texto": "Y el siguiente paso es una evaluación virtual, con nota mínima aprobatoria; te explico requisitos por WhatsApp. ¿Podemos agendarla hoy o mañana con él presente?"
      }
     ],
-    "speech": "Me contaste que enseñas y que viajas seguido por trabajo, ¿verdad, [nombre]? Quiero que lo que te cuente de la Continental encaje con eso.\n\nEntonces el primer diferencial es la modalidad a distancia: estudias desde donde estés, incluso de viaje. ¿Eso te ayudaría?\n\nEs verdad, por eso te cuento el segundo: certificaciones progresivas desde los primeros ciclos, y Nexus para adelantar cursos antes de marzo, sin costo al matricularte. ¿Qué te gusta de la otra universidad?\n\nGracias por decírmelo. La Continental tiene licenciamiento, trayectoria y sedes reales, o sea, respaldo. Y con tu docencia, un título con certificados te abre puertas de ascenso. ¿Te imaginas con eso en tu CV?\n\nEntonces vamos por buen camino. ¿Qué otra duda te falta resolver antes de dar el siguiente paso?",
-    "grupo": "resolver"
+    "speech": "Con gusto. Primero cuéntame de él: ¿qué edad tiene y qué lo entusiasma de la tecnología?\n\nEntonces le calzan dos cosas nuestras: modalidad a distancia con clases grabadas para estudiar y trabajar, y certificaciones progresivas desde los primeros ciclos para su CV. ¿Eso le sirve?\n\nTe adelanto cómo se paga: la primera pensión corresponde a 4 créditos, y de ahí sale el cálculo de la cuota según los créditos de cada ciclo. Te mando el detalle en tu WhatsApp. ¿Vamos bien?\n\nY el siguiente paso es una evaluación virtual, con nota mínima aprobatoria; te explico requisitos por WhatsApp. ¿Podemos agendarla hoy o mañana con él presente?",
+    "porQue": "Conecta dos diferenciales con lo que dijo del hijo y fija desde el inicio qué se paga en la primera pensión, evitando confusión después."
    },
    {
-    "titulo": "Compara con lo que ya vio",
-    "porQue": "Dejar que el prospecto cuente qué le gustó de la otra universidad evita atacar a la competencia y te permite mostrar la diferencia con sus propias palabras.",
+    "titulo": "Entro por donde me abren",
+    "grupo": "resolver",
     "dialogo": [
      {
+      "quien": "cliente",
+      "texto": "Hice la consulta porque mi hijo quiere estudiar algo con inteligencia artificial."
+     },
+     {
       "quien": "asesor",
-      "texto": "Me comentaste que también viste otra universidad. Cuéntame, [nombre], ¿qué te gustó de ella?"
+      "texto": "Perfecto, y ahí justo te quería preguntar: ¿qué es lo que a él le llama la atención de la IA?"
      },
      {
       "quien": "cliente",
-      "texto": "Que me dijeron que es más conocida."
+      "texto": "Que se puede automatizar todo, siempre está viendo videos de eso."
      },
      {
       "quien": "asesor",
-      "texto": "Gracias por decírmelo. La fama pesa, claro. Y dime, ¿qué necesitas que te dé la universidad para cumplir tu meta, además del nombre?"
+      "texto": "Se nota que le apasiona. ¿Qué edad tiene y ya estudió algo después del colegio?"
      },
      {
       "quien": "cliente",
-      "texto": "Poder estudiar sin dejar mi trabajo y salir con algo que sume."
+      "texto": "Tiene 20. Hizo un curso corto de computación."
      },
      {
       "quien": "asesor",
-      "texto": "Perfecto. En eso la Continental es fuerte: estudias a distancia sin dejar tu trabajo y tienes certificaciones progresivas que suman a tu CV desde el inicio. ¿Eso te lo ofrecieron en la otra?"
+      "texto": "Muy bien. Con ese perfil le serviría nuestra modalidad a distancia: clases en vivo y grabadas, y certificaciones progresivas desde el inicio. ¿Te parece que le gustaría eso?"
      },
      {
       "quien": "cliente",
-      "texto": "No sé, no me lo dijeron."
+      "texto": "Sí, creo que sí."
      },
      {
       "quien": "asesor",
-      "texto": "Te recomiendo preguntarlo, pero con nosotros ya lo tienes claro. Además llegas a marzo con Nexus, adelantando cursos sin costo. ¿Cómo lo ves?"
-     },
-     {
-      "quien": "cliente",
-      "texto": "Eso sí me gusta."
-     },
-     {
-      "quien": "asesor",
-      "texto": "Genial. Entonces, en tu balanza, ¿qué te falta para sentir que la Continental es tu mejor opción?"
+      "texto": "Entonces sigamos: la evaluación es virtual y se necesita una nota mínima para ingresar; te la explico con requisitos por WhatsApp. ¿Quieres que se la dé a él directamente cuando esté disponible?"
      }
     ],
-    "speech": "Me comentaste que también viste otra universidad. Cuéntame, [nombre], ¿qué te gustó de ella?\n\nGracias por decírmelo. La fama pesa, claro. Y dime, ¿qué necesitas que te dé la universidad para cumplir tu meta, además del nombre?\n\nPerfecto. En eso la Continental es fuerte: estudias a distancia sin dejar tu trabajo y tienes certificaciones progresivas que suman a tu CV desde el inicio. ¿Eso te lo ofrecieron en la otra?\n\nTe recomiendo preguntarlo, pero con nosotros ya lo tienes claro. Además llegas a marzo con Nexus, adelantando cursos sin costo. ¿Cómo lo ves?\n\nGenial. Entonces, en tu balanza, ¿qué te falta para sentir que la Continental es tu mejor opción?",
-    "grupo": "resolver"
+    "speech": "Perfecto, y ahí justo te quería preguntar: ¿qué es lo que a él le llama la atención de la IA?\n\nSe nota que le apasiona. ¿Qué edad tiene y ya estudió algo después del colegio?\n\nMuy bien. Con ese perfil le serviría nuestra modalidad a distancia: clases en vivo y grabadas, y certificaciones progresivas desde el inicio. ¿Te parece que le gustaría eso?\n\nEntonces sigamos: la evaluación es virtual y se necesita una nota mínima para ingresar; te la explico con requisitos por WhatsApp. ¿Quieres que se la dé a él directamente cuando esté disponible?",
+    "porQue": "Parte del interés que ya mostró (IA) y usa la pregunta de IA para indagar edad, estudios y planes, sin repetir lo que ya explicó bien."
    },
    {
-    "titulo": "Si dice «déjame comparar»",
-    "porQue": "Aceptar la comparación y pedirle los criterios te deja resolver con datos y cerrar la etapa con un resumen que abre el paso 3.",
+    "titulo": "Siguiente duda: ¿es difícil la evaluación?",
+    "grupo": "cerrar",
     "dialogo": [
      {
+      "quien": "cliente",
+      "texto": "¿Y esa evaluación es difícil? Mi hijo se pone nervioso."
+     },
+     {
       "quien": "asesor",
-      "texto": "Me quedó claro lo que valoras: trabajo, respaldo y certificados. ¿Lo resumo para ver si lo tengo bien?"
+      "texto": "Es normal, y te cuento con calma: es virtual, desde computadora o laptop con cámara, y no es un examen de conocimientos. Hay una nota mínima para ingresar y te envío los requisitos por escrito. ¿Eso lo tranquiliza?"
      },
      {
       "quien": "cliente",
-      "texto": "Sí, dime."
+      "texto": "Un poco. ¿Y cuánto pagaría para empezar?"
      },
      {
       "quien": "asesor",
-      "texto": "Quieres estudiar sin dejar tu trabajo, con un título respaldado y certificados que sumen a tu CV. ¿Es así?"
+      "texto": "Primero la admisión, y luego la primera cuota, que es la única distinta porque junta 4 créditos con la matrícula, el seguro y el examen médico. El detalle exacto va a tu WhatsApp. ¿Hasta ahí claro?"
      },
      {
       "quien": "cliente",
-      "texto": "Exacto. Pero igual quiero comparar con la otra antes de decidir."
+      "texto": "Claro. Ahora entiendo mejor."
      },
      {
       "quien": "asesor",
-      "texto": "Es lo correcto comparar. Para que lo hagas con datos, ¿qué cosas pondrías en la balanza?"
+      "texto": "Y por inscribirse, lo registramos sin costo en Nexus para adelantar cursos. ¿Tu hijo podría rendirla hoy o mañana?"
      },
      {
       "quien": "cliente",
-      "texto": "Horario, certificados y el respaldo."
+      "texto": "Mañana en la tarde puede."
      },
      {
       "quien": "asesor",
-      "texto": "Esos tres los tienes cubiertos aquí. Y hay algo más: Nexus para adelantar cursos y el Taller de Excel certificado, sin costo al matricularte. Con eso, ¿hacia dónde se inclina la balanza?"
-     },
-     {
-      "quien": "cliente",
-      "texto": "Pues se inclina un poco hacia ustedes."
-     },
-     {
-      "quien": "asesor",
-      "texto": "Entonces avancemos con lo siguiente: te cuento cómo es tu evaluación de admisión, que es virtual. ¿Te parece?"
+      "texto": "Perfecto, mañana en la tarde. Te escribo ahora mismo por WhatsApp con todo lo que necesita."
      }
     ],
-    "speech": "Me quedó claro lo que valoras: trabajo, respaldo y certificados. ¿Lo resumo para ver si lo tengo bien?\n\nQuieres estudiar sin dejar tu trabajo, con un título respaldado y certificados que sumen a tu CV. ¿Es así?\n\nEs lo correcto comparar. Para que lo hagas con datos, ¿qué cosas pondrías en la balanza?\n\nEsos tres los tienes cubiertos aquí. Y hay algo más: Nexus para adelantar cursos y el Taller de Excel certificado, sin costo al matricularte. Con eso, ¿hacia dónde se inclina la balanza?\n\nEntonces avancemos con lo siguiente: te cuento cómo es tu evaluación de admisión, que es virtual. ¿Te parece?",
-    "grupo": "cerrar"
+    "speech": "Es normal, y te cuento con calma: es virtual, desde computadora o laptop con cámara, y no es un examen de conocimientos. Hay una nota mínima para ingresar y te envío los requisitos por escrito. ¿Eso lo tranquiliza?\n\nPrimero la admisión, y luego la primera cuota, que es la única distinta porque junta 4 créditos con la matrícula, el seguro y el examen médico. El detalle exacto va a tu WhatsApp. ¿Hasta ahí claro?\n\nY por inscribirse, lo registramos sin costo en Nexus para adelantar cursos. ¿Tu hijo podría rendirla hoy o mañana?\n\nPerfecto, mañana en la tarde. Te escribo ahora mismo por WhatsApp con todo lo que necesita.",
+    "porQue": "Anticipa la duda típica del siguiente paso, explica nota mínima y requisitos con claridad y lleva a fijar fecha de evaluación."
    },
    {
-    "titulo": "Resumen que abre la solución",
-    "porQue": "Cerrar la indagación con un resumen validado por el cliente prepara el paso 3: las soluciones se presentan sobre lo que él confirmó.",
+    "titulo": "Cierro paso 2 con un resumen",
+    "grupo": "cerrar",
     "dialogo": [
      {
+      "quien": "cliente",
+      "texto": "Eso es todo lo que te quería contar de mi hijo."
+     },
+     {
       "quien": "asesor",
-      "texto": "Resumo lo que me contaste, [nombre]: trabajas, quieres crecer en tu empresa y te preocupa que el título tenga respaldo. ¿Me faltó algo?"
+      "texto": "Gracias, me ayudó muchísimo. Entonces tu hijo tiene 19 años, trabaja medio tiempo, le apasiona programar y la IA, y quiere empezar pronto. ¿Lo dije bien?"
      },
      {
       "quien": "cliente",
-      "texto": "No, eso es todo."
+      "texto": "Sí, exacto."
      },
      {
       "quien": "asesor",
-      "texto": "Entonces te cuento cómo lo resolvemos. Con la modalidad a distancia sigues trabajando, y con certificaciones progresivas llevas certificados a tu CV desde el primer ciclo. ¿Hasta ahí claro?"
+      "texto": "Con ese perfil, lo que mejor le encaja es estudiar a distancia con clases grabadas y certificaciones progresivas. ¿Quieres que te cuente cómo se ordena el proceso para él?"
      },
      {
       "quien": "cliente",
-      "texto": "Sí, claro."
+      "texto": "Sí, por favor."
      },
      {
       "quien": "asesor",
-      "texto": "Y para que no pierdas tiempo, Nexus te deja adelantar cursos antes de marzo, sin costo. ¿Te imaginas llegando a marzo con ventaja?"
+      "texto": "Son tres pasos: la evaluación virtual, el pago de la primera cuota, que incluye 4 créditos y otros conceptos, y el inicio de clases con Nexus. ¿Hasta ahí te queda claro?"
      },
      {
       "quien": "cliente",
-      "texto": "Sí, me gustaría."
+      "texto": "Sí, entendí."
      },
      {
       "quien": "asesor",
-      "texto": "Perfecto. Lo siguiente es tu evaluación de admisión: virtual, desde tu computadora o laptop con cámara, y no es un examen de conocimientos. ¿Te la explico?"
-     },
-     {
-      "quien": "cliente",
-      "texto": "Sí, explícame."
-     },
-     {
-      "quien": "asesor",
-      "texto": "Con gusto. Primero confirmo tus datos para registrarte y vamos avanzando. ¿Tienes tu DNI a la mano?"
+      "texto": "Entonces el siguiente paso es agendar su evaluación. ¿Hoy o mañana le queda mejor?"
      }
     ],
-    "speech": "Resumo lo que me contaste, [nombre]: trabajas, quieres crecer en tu empresa y te preocupa que el título tenga respaldo. ¿Me faltó algo?\n\nEntonces te cuento cómo lo resolvemos. Con la modalidad a distancia sigues trabajando, y con certificaciones progresivas llevas certificados a tu CV desde el primer ciclo. ¿Hasta ahí claro?\n\nY para que no pierdas tiempo, Nexus te deja adelantar cursos antes de marzo, sin costo. ¿Te imaginas llegando a marzo con ventaja?\n\nPerfecto. Lo siguiente es tu evaluación de admisión: virtual, desde tu computadora o laptop con cámara, y no es un examen de conocimientos. ¿Te la explico?\n\nCon gusto. Primero confirmo tus datos para registrarte y vamos avanzando. ¿Tienes tu DNI a la mano?",
-    "grupo": "cerrar"
+    "speech": "Gracias, me ayudó muchísimo. Entonces tu hijo tiene 19 años, trabaja medio tiempo, le apasiona programar y la IA, y quiere empezar pronto. ¿Lo dije bien?\n\nCon ese perfil, lo que mejor le encaja es estudiar a distancia con clases grabadas y certificaciones progresivas. ¿Quieres que te cuente cómo se ordena el proceso para él?\n\nSon tres pasos: la evaluación virtual, el pago de la primera cuota, que incluye 4 créditos y otros conceptos, y el inicio de clases con Nexus. ¿Hasta ahí te queda claro?\n\nEntonces el siguiente paso es agendar su evaluación. ¿Hoy o mañana le queda mejor?",
+    "porQue": "Resumen con las palabras del cliente y pregunta puente: confirma lo entendido y abre la solución sin saltar al precio."
    }
   ]
  },
@@ -9255,18 +9215,18 @@
  },
  "Isai Yuliño Mercado Bravo|paso1": {
   "stage": "paso1",
-  "base": "7cdb223f4981",
+  "base": "17328cca4492",
   "v": 2,
-  "conclusion": "Confirmaste carrera, modalidad y si tenía tiempo, y usaste el nombre de Yasmin toda la llamada. Preséntate siempre con tu nombre y la institución al inicio, y avisa que la llamada se graba antes de pedir datos.",
+  "conclusion": "Retomaste bien el contacto previo y confirmaste el interés de Lourdes en Derecho. Falta presentarte con tu nombre desde el inicio y la Universidad Continental, y validar la modalidad en las preguntas filtro.",
   "tecId": "tec_05",
   "tipo": "speech",
-  "titulo": "Presentación corta con permiso",
+  "titulo": "Nombre y universidad en una frase",
   "grupo": "resolver",
-  "porQue": "Nombre, institución y motivo en dos frases, más el aviso de grabación antes de pedir datos, dan seriedad y abren la indagación.",
+  "porQue": "El nombre y la institución en la primera frase evitan desconfianza; la pregunta filtro de modalidad abre la conversación sin explicar demás.",
   "dialogo": [
    {
     "quien": "asesor",
-    "texto": "Hola, Yasmin, te saluda [tu nombre] de la Universidad Continental. Te llamo por tu interés en la carrera que solicitaste a distancia, ¿tienes un minuto para conversar?"
+    "texto": "Hola, buenas tardes, Lourdes, te saluda Isai de la Universidad Continental. Te llamo por tu interés en Derecho que conversamos por WhatsApp. ¿Tienes un minuto para continuar?"
    },
    {
     "quien": "cliente",
@@ -9274,214 +9234,206 @@
    },
    {
     "quien": "asesor",
-    "texto": "Gracias, Yasmin. Te aviso que esta llamada se graba para cuidar la calidad de tu atención. ¿Está bien?"
+    "texto": "Gracias. Para orientarte bien: ¿sigues pensando en estudiar Derecho en modalidad a distancia, como viste en el chat?"
    },
    {
     "quien": "cliente",
-    "texto": "Sí, no hay problema."
+    "texto": "Sí, a distancia, porque trabajo."
    },
    {
     "quien": "asesor",
-    "texto": "Perfecto. Confírmame: ¿la carrera que solicitaste es la que sigues buscando?"
+    "texto": "Perfecto, Lourdes. ¿Y qué te animó a retomarlo ahora?"
    },
    {
     "quien": "cliente",
-    "texto": "Sí, esa misma."
+    "texto": "Quiero terminar lo que dejé pendiente."
    },
    {
     "quien": "asesor",
-    "texto": "Genial. ¿Qué te animó a buscarla justo ahora?"
+    "texto": "Qué bien que lo retomes. Cuéntame un poco más de eso para armarte el camino más corto. ¿Estudiaste algo antes?"
    },
    {
     "quien": "cliente",
-    "texto": "Quiero cambiar de trabajo."
+    "texto": "Estudié un año de contabilidad, pero lo dejé por trabajo."
    },
    {
     "quien": "asesor",
-    "texto": "Qué buena razón, Yasmin. Cuéntame, ¿a qué te dedicas hoy?"
+    "texto": "Gracias por contarme, Lourdes. Entonces ya sabes lo que es combinar estudio y trabajo, y la modalidad a distancia te ayuda justo en eso. ¿Qué fue lo que más te costó en ese intento?"
    }
   ],
-  "speech": "Hola, Yasmin, te saluda [tu nombre] de la Universidad Continental. Te llamo por tu interés en la carrera que solicitaste a distancia, ¿tienes un minuto para conversar?\n\nGracias, Yasmin. Te aviso que esta llamada se graba para cuidar la calidad de tu atención. ¿Está bien?\n\nPerfecto. Confírmame: ¿la carrera que solicitaste es la que sigues buscando?\n\nGenial. ¿Qué te animó a buscarla justo ahora?\n\nQué buena razón, Yasmin. Cuéntame, ¿a qué te dedicas hoy?",
+  "speech": "Hola, buenas tardes, Lourdes, te saluda Isai de la Universidad Continental. Te llamo por tu interés en Derecho que conversamos por WhatsApp. ¿Tienes un minuto para continuar?\n\nGracias. Para orientarte bien: ¿sigues pensando en estudiar Derecho en modalidad a distancia, como viste en el chat?\n\nPerfecto, Lourdes. ¿Y qué te animó a retomarlo ahora?\n\nQué bien que lo retomes. Cuéntame un poco más de eso para armarte el camino más corto. ¿Estudiaste algo antes?\n\nGracias por contarme, Lourdes. Entonces ya sabes lo que es combinar estudio y trabajo, y la modalidad a distancia te ayuda justo en eso. ¿Qué fue lo que más te costó en ese intento?",
   "variantes": [
    {
-    "titulo": "Si dice que está ocupada",
-    "porQue": "Pedir un minuto y ser breve respeta su tiempo. Presentarte y avisar la grabación antes de datos mantiene el orden aunque la llamada sea corta.",
+    "titulo": "Retomo el chat y me presento",
+    "grupo": "resolver",
     "dialogo": [
      {
       "quien": "asesor",
-      "texto": "Hola, Yasmin, soy [tu nombre] de la Universidad Continental. Te llamo por tu solicitud de información. ¿Me regalas un minuto?"
+      "texto": "Buenas tardes, ¿hablo con Lourdes? Soy Isai, de la Universidad Continental. Ayer me escribiste por WhatsApp interesada en Derecho y te llamo para ayudarte a inscribirte."
      },
      {
       "quien": "cliente",
-      "texto": "Estoy ocupada, ¿qué necesitas?"
+      "texto": "Ah sí, soy yo."
      },
      {
       "quien": "asesor",
-      "texto": "Te lo digo en un minuto, entonces. Pediste información de tu carrera a distancia y quiero saber si todavía te interesa. ¿Sí?"
+      "texto": "Un gusto, Lourdes. Te confirmo dos cosas rápidas: ¿es Derecho lo que quieres y es en modalidad a distancia?"
      },
      {
       "quien": "cliente",
-      "texto": "Sí, todavía me interesa."
+      "texto": "Sí, Derecho, y a distancia sí."
      },
      {
       "quien": "asesor",
-      "texto": "Qué bueno. Antes de pedirte datos, te aviso que la llamada se graba. ¿Está bien?"
+      "texto": "Perfecto. ¿Y te interesa asegurar tu vacante para este inicio de ciclo?"
      },
      {
       "quien": "cliente",
-      "texto": "Sí, está bien."
+      "texto": "Sí, quiero ver cómo hago."
      },
      {
       "quien": "asesor",
-      "texto": "Gracias. Para ayudarte rápido: ¿qué te hizo pedir información?"
+      "texto": "Entonces vamos paso a paso. Cuéntame primero: ¿a qué te dedicas hoy?"
      },
      {
       "quien": "cliente",
-      "texto": "Que quiero terminar lo que dejé a medias."
+      "texto": "Trabajo en una constructora, salgo a las seis."
      },
      {
       "quien": "asesor",
-      "texto": "Entiendo, Yasmin, y se puede. Cuéntame, ¿cuánto tiempo libre tienes en tu día para estudiar?"
+      "texto": "Gracias, Lourdes. Con clases grabadas puedes estudiar de noche sin dejar tu trabajo. ¿Qué te gustaría lograr con Derecho?"
      }
     ],
-    "speech": "Hola, Yasmin, soy [tu nombre] de la Universidad Continental. Te llamo por tu solicitud de información. ¿Me regalas un minuto?\n\nTe lo digo en un minuto, entonces. Pediste información de tu carrera a distancia y quiero saber si todavía te interesa. ¿Sí?\n\nQué bueno. Antes de pedirte datos, te aviso que la llamada se graba. ¿Está bien?\n\nGracias. Para ayudarte rápido: ¿qué te hizo pedir información?\n\nEntiendo, Yasmin, y se puede. Cuéntame, ¿cuánto tiempo libre tienes en tu día para estudiar?",
-    "grupo": "resolver"
+    "speech": "Buenas tardes, ¿hablo con Lourdes? Soy Isai, de la Universidad Continental. Ayer me escribiste por WhatsApp interesada en Derecho y te llamo para ayudarte a inscribirte.\n\nUn gusto, Lourdes. Te confirmo dos cosas rápidas: ¿es Derecho lo que quieres y es en modalidad a distancia?\n\nPerfecto. ¿Y te interesa asegurar tu vacante para este inicio de ciclo?\n\nEntonces vamos paso a paso. Cuéntame primero: ¿a qué te dedicas hoy?\n\nGracias, Lourdes. Con clases grabadas puedes estudiar de noche sin dejar tu trabajo. ¿Qué te gustaría lograr con Derecho?",
+    "porQue": "Empieza por lo que ya se habló (continuidad) pero con presentación completa: genera confianza sin sonar a llamada en frío."
    },
    {
-    "titulo": "Si ella arranca hablando",
-    "porQue": "Cuando el cliente toma la palabra, respondes desde ahí y te presentas en la misma frase. Luego avisas la grabación y abres con una pregunta.",
+    "titulo": "Si arranca hablando, me presento igual",
+    "grupo": "resolver",
     "dialogo": [
      {
       "quien": "cliente",
-      "texto": "Aló, ¿sí? Dime, me llamaron de la Continental."
+      "texto": "Hola, sí, soy Lourdes, ya me habían escrito ayer, quiero saber cómo me inscribo."
      },
      {
       "quien": "asesor",
-      "texto": "Hola, Yasmin, sí, soy [tu nombre] de la Universidad Continental. Te llamo por tu interés en estudiar a distancia. ¿Tienes un minuto?"
+      "texto": "Gracias por contestar, Lourdes, soy Isai de la Universidad Continental y te voy a ayudar con tu inscripción. ¿Es para Derecho a distancia, como quedamos en el chat?"
      },
      {
       "quien": "cliente",
-      "texto": "Sí, justo iba a llamar."
+      "texto": "Sí, esa."
      },
      {
       "quien": "asesor",
-      "texto": "Qué coincidencia, entonces. Antes de seguir, te aviso que la llamada se graba para tu seguridad. ¿Te parece bien?"
+      "texto": "Perfecto. Antes de explicarte, ¿puedo hacerte unas preguntas para ayudarte mejor?"
      },
      {
       "quien": "cliente",
-      "texto": "Sí, claro."
+      "texto": "Claro."
      },
      {
       "quien": "asesor",
-      "texto": "Gracias. ¿Confirmas la carrera que viste y que sea a distancia?"
+      "texto": "Gracias. ¿Dónde vives y en qué horario podrías estudiar?"
      },
      {
       "quien": "cliente",
-      "texto": "Sí, y a distancia por mi trabajo."
+      "texto": "En provincia, y en las noches."
      },
      {
       "quien": "asesor",
-      "texto": "Perfecto. ¿Qué te llevó a buscar estudiar ahora?"
-     },
-     {
-      "quien": "cliente",
-      "texto": "Quiero un mejor sueldo."
-     },
-     {
-      "quien": "asesor",
-      "texto": "Entiendo, Yasmin. Cuéntame, ¿hoy a qué te dedicas?"
+      "texto": "Justo la modalidad a distancia con clases grabadas te va a servir. ¿Qué te llevó a elegir Derecho?"
      }
     ],
-    "speech": "Hola, Yasmin, sí, soy [tu nombre] de la Universidad Continental. Te llamo por tu interés en estudiar a distancia. ¿Tienes un minuto?\n\nQué coincidencia, entonces. Antes de seguir, te aviso que la llamada se graba para tu seguridad. ¿Te parece bien?\n\nGracias. ¿Confirmas la carrera que viste y que sea a distancia?\n\nPerfecto. ¿Qué te llevó a buscar estudiar ahora?\n\nEntiendo, Yasmin. Cuéntame, ¿hoy a qué te dedicas?",
-    "grupo": "resolver"
+    "speech": "Gracias por contestar, Lourdes, soy Isai de la Universidad Continental y te voy a ayudar con tu inscripción. ¿Es para Derecho a distancia, como quedamos en el chat?\n\nPerfecto. Antes de explicarte, ¿puedo hacerte unas preguntas para ayudarte mejor?\n\nGracias. ¿Dónde vives y en qué horario podrías estudiar?\n\nJusto la modalidad a distancia con clases grabadas te va a servir. ¿Qué te llevó a elegir Derecho?",
+    "porQue": "Si el cliente toma la palabra, el asesor se presenta en la misma frase de respuesta; no pierde el hilo ni la formalidad."
    },
    {
-    "titulo": "Si pregunta el precio de entrada",
-    "porQue": "No evades la pregunta: motivas con lo vigente y devuelves el control con una pregunta que sigue indagando su situación y su meta.",
+    "titulo": "Siguiente objeción: ahora no puedo hablar",
+    "grupo": "cerrar",
     "dialogo": [
      {
       "quien": "asesor",
-      "texto": "Cuéntame, Yasmin, ¿a qué te dedicas hoy?"
+      "texto": "Hola, Lourdes, soy Isai de la Universidad Continental, te llamo por tu interés en Derecho. ¿Me regalas un minuto?"
      },
      {
       "quien": "cliente",
-      "texto": "Trabajo en una tienda. Oye, ¿cuánto cuesta?"
+      "texto": "Ahorita estoy en el trabajo, no puedo mucho."
      },
      {
       "quien": "asesor",
-      "texto": "Buena pregunta. Hay descuentos vigentes y beneficios para decidir en esta misma conversación, y te doy el detalle según tu carrera. Antes, ¿qué horario tienes?"
+      "texto": "Te entiendo, Lourdes, serán solo dos preguntas y te digo lo más importante. ¿Sigue siendo Derecho a distancia lo que buscas?"
      },
      {
       "quien": "cliente",
-      "texto": "Salgo a las 6."
+      "texto": "Sí."
      },
      {
       "quien": "asesor",
-      "texto": "Entonces podrías estudiar de noche sin chocar con tu trabajo. Y por matricularte te registramos sin costo en Nexus y en el Taller de Excel certificado. ¿Cómo lo ves?"
+      "texto": "Genial. Lo clave: puedes estudiar con clases grabadas y no dejas tu trabajo. ¿Te sirve eso?"
      },
      {
       "quien": "cliente",
-      "texto": "Está bien, pero igual quiero saber el costo."
+      "texto": "Sí, eso me interesa."
      },
      {
       "quien": "asesor",
-      "texto": "Claro. Para decírtelo bien, ¿lo pagas tú o te apoya alguien?"
+      "texto": "Entonces solo una más: ¿qué es lo que más te preocupa para empezar?"
      },
      {
       "quien": "cliente",
-      "texto": "Lo pago yo."
+      "texto": "El tiempo y la plata."
      },
      {
       "quien": "asesor",
-      "texto": "Gracias por la confianza. Entonces te lo detallo cuando veamos tu horario y tu meta, así lo ves completo. ¿Qué te gustaría lograr al terminar?"
+      "texto": "Gracias por decírmelo, justo eso lo resolvemos paso a paso. Cuéntame, ¿cómo es tu horario de trabajo?"
      }
     ],
-    "speech": "Cuéntame, Yasmin, ¿a qué te dedicas hoy?\n\nBuena pregunta. Hay descuentos vigentes y beneficios para decidir en esta misma conversación, y te doy el detalle según tu carrera. Antes, ¿qué horario tienes?\n\nEntonces podrías estudiar de noche sin chocar con tu trabajo. Y por matricularte te registramos sin costo en Nexus y en el Taller de Excel certificado. ¿Cómo lo ves?\n\nClaro. Para decírtelo bien, ¿lo pagas tú o te apoya alguien?\n\nGracias por la confianza. Entonces te lo detallo cuando veamos tu horario y tu meta, así lo ves completo. ¿Qué te gustaría lograr al terminar?",
-    "grupo": "cerrar"
+    "speech": "Hola, Lourdes, soy Isai de la Universidad Continental, te llamo por tu interés en Derecho. ¿Me regalas un minuto?\n\nTe entiendo, Lourdes, serán solo dos preguntas y te digo lo más importante. ¿Sigue siendo Derecho a distancia lo que buscas?\n\nGenial. Lo clave: puedes estudiar con clases grabadas y no dejas tu trabajo. ¿Te sirve eso?\n\nEntonces solo una más: ¿qué es lo que más te preocupa para empezar?\n\nGracias por decírmelo, justo eso lo resolvemos paso a paso. Cuéntame, ¿cómo es tu horario de trabajo?",
+    "porQue": "Respeta su tiempo pidiendo un minuto y se resuelve en la misma llamada, sin agendar otra, y deja al cliente con curiosidad."
    },
    {
-    "titulo": "Abre la indagación",
-    "porQue": "Cerrar el paso 1 con preguntas abiertas sobre su trabajo, meta y tiempo prepara el paso 2: ya tienes con qué proponer.",
+    "titulo": "Cierro el paso 1 abriendo la indagación",
+    "grupo": "cerrar",
     "dialogo": [
      {
       "quien": "asesor",
-      "texto": "Gracias por confirmar tu carrera y modalidad, Yasmin. Ahora quiero conocerte mejor para ayudarte bien. ¿Hoy a qué te dedicas?"
+      "texto": "Lourdes, soy Isai de la Universidad Continental. ¿Seguimos con tu inscripción a Derecho a distancia?"
      },
      {
       "quien": "cliente",
-      "texto": "Soy cajera en un supermercado."
+      "texto": "Sí, vamos."
      },
      {
       "quien": "asesor",
-      "texto": "Qué bien, un trabajo con mucha atención al público. ¿Y qué te hizo pensar en estudiar ahora?"
+      "texto": "Qué bien. Ya confirmé tu carrera y que prefieres la modalidad a distancia. ¿Es correcto?"
      },
      {
       "quien": "cliente",
-      "texto": "Quiero crecer, ser supervisora."
+      "texto": "Sí."
      },
      {
       "quien": "asesor",
-      "texto": "Qué buena meta. Entonces estudiar a distancia te sirve para seguir trabajando. ¿Qué horarios manejas?"
+      "texto": "Perfecto. Entonces, antes de explicarte, quiero conocerte: ¿a qué te dedicas hoy y cuál es tu horario?"
      },
      {
       "quien": "cliente",
-      "texto": "Salgo a las 5."
+      "texto": "Trabajo en construcción, salgo a las seis."
      },
      {
       "quien": "asesor",
-      "texto": "Anoto: sales a las 5 y quieres ser supervisora. Con eso voy armando algo a tu medida. ¿Qué es lo que más te preocupa de volver a estudiar?"
+      "texto": "Gracias, Lourdes. Entonces estudiar de noche con clases grabadas puede encajar. ¿Qué te motiva a dar este paso ahora?"
      },
      {
       "quien": "cliente",
-      "texto": "Que no me dé el tiempo."
+      "texto": "Quiero ser abogada, es mi meta."
      },
      {
       "quien": "asesor",
-      "texto": "Es lo más común y lo vemos juntas. ¿Cuántas horas podrías dedicarle a la semana?"
+      "texto": "Qué linda meta. Me cuentas más de eso y vemos juntas cómo lograrla."
      }
     ],
-    "speech": "Gracias por confirmar tu carrera y modalidad, Yasmin. Ahora quiero conocerte mejor para ayudarte bien. ¿Hoy a qué te dedicas?\n\nQué bien, un trabajo con mucha atención al público. ¿Y qué te hizo pensar en estudiar ahora?\n\nQué buena meta. Entonces estudiar a distancia te sirve para seguir trabajando. ¿Qué horarios manejas?\n\nAnoto: sales a las 5 y quieres ser supervisora. Con eso voy armando algo a tu medida. ¿Qué es lo que más te preocupa de volver a estudiar?\n\nEs lo más común y lo vemos juntas. ¿Cuántas horas podrías dedicarle a la semana?",
-    "grupo": "cerrar"
+    "speech": "Lourdes, soy Isai de la Universidad Continental. ¿Seguimos con tu inscripción a Derecho a distancia?\n\nQué bien. Ya confirmé tu carrera y que prefieres la modalidad a distancia. ¿Es correcto?\n\nPerfecto. Entonces, antes de explicarte, quiero conocerte: ¿a qué te dedicas hoy y cuál es tu horario?\n\nGracias, Lourdes. Entonces estudiar de noche con clases grabadas puede encajar. ¿Qué te motiva a dar este paso ahora?\n\nQué linda meta. Me cuentas más de eso y vemos juntas cómo lograrla.",
+    "porQue": "El paso 1 termina con una pregunta abierta que lleva a la situación del cliente, sin adelantarse a presentar toda la propuesta."
    }
   ]
  },
@@ -12707,229 +12659,209 @@
  },
  "Nicol Alisson Romero Espinoza|paso3": {
   "stage": "paso3",
-  "base": "eaccff29aff7",
+  "base": "529a2888de73",
   "v": 2,
-  "conclusion": "Presentaste alternativas de convalidación y beneficios para facilitar el acceso, y buscaste un seguimiento. Cuando diga que necesita evaluar la propuesta, indaga sus motivos, pregunta qué información le falta y fija el siguiente paso con fecha y hora.",
-  "tecId": "tec_14",
+  "conclusion": "Respondiste cada preocupación: plazos, documentos en físico y falta de tiempo, y fuiste honesta sobre el curso adelantado. Usa solo información oficial sobre vigencia de descuentos y vacantes, y deja claro si los trámites requieren ir a la sede.",
+  "tecId": "tec_10",
   "tipo": "speech",
-  "titulo": "Pregunta qué le falta para decidir",
+  "titulo": "Plazos y documentos, con claridad",
   "grupo": "resolver",
-  "porQue": "Respeta el 'lo evalúo' pero pregunta cuál es la duda real, responde con datos honestos (sílabos, área académica) y lo lleva a un paso concreto con fecha.",
+  "porQue": "Responde la preocupación puntual con información oficial y valida con cierre parcial antes de seguir, sin prometer lo que no consta.",
   "dialogo": [
    {
+    "quien": "cliente",
+    "texto": "Me preocupa lo de los documentos, ¿tengo que ir a la sede a entregarlos?"
+   },
+   {
     "quien": "asesor",
-    "texto": "[nombre], con lo que viste, ¿cómo sientes la propuesta de Administración y Gestión Pública?"
+    "texto": "Buena pregunta, [nombre]. Déjame confirmarte con claridad: los trámites se hacen a distancia y los documentos los subes digitalmente; si algún trámite específico pidiera presencia, te lo aviso con anticipación y por escrito. ¿Con eso queda claro?"
    },
    {
     "quien": "cliente",
-    "texto": "Me gusta, pero tengo que evaluarlo."
+    "texto": "Ya, eso me tranquiliza. ¿Y los plazos?"
    },
    {
     "quien": "asesor",
-    "texto": "Claro, es una decisión importante. Para ayudarte, ¿qué es lo que más quieres evaluar: tu tiempo, la convalidación o lo económico?"
+    "texto": "Los plazos oficiales te los envío por WhatsApp con las fechas exactas, para que no dependas de que yo los recuerde. Lo que sí es cierto es que hay descuentos vigentes con fecha de cierre. ¿Vamos bien?"
    },
    {
     "quien": "cliente",
-    "texto": "Más lo de la convalidación, no sé cuánto me reconocerían."
+    "texto": "Sí. Es que tengo poco tiempo, trabajo y tengo hijos."
    },
    {
     "quien": "asesor",
-    "texto": "Gracias por decírmelo. La convalidación se hace por sílabos y la evalúa el área académica, así que no puedo asegurarte un número, pero sí revisamos tus documentos. ¿Qué otra información necesitas para sentirte segura?"
+    "texto": "Por eso la modalidad a distancia: clases en vivo y grabadas para verlas cuando tus hijos duerman. ¿Te imaginas estudiando así?"
    },
    {
     "quien": "cliente",
-    "texto": "Saber en qué ciclo entraría."
+    "texto": "Sí, eso sí."
    },
    {
     "quien": "asesor",
-    "texto": "Eso lo define la revisión de tus sílabos. Lo que sí podemos avanzar hoy es tu evaluación de admisión, virtual y desde computadora o laptop con cámara. Así no te quedas esperando para las clases regulares 2027-1, que inician en marzo 2027. ¿Qué te parece?"
-   },
-   {
-    "quien": "cliente",
-    "texto": "Ya. ¿Y cuándo sería?"
-   },
-   {
-    "quien": "asesor",
-    "texto": "Podemos programarla hoy en la noche o mañana temprano; tú eliges. ¿Cuál te acomoda más?"
+    "texto": "Entonces el siguiente paso es tu evaluación de admisión, virtual y con cámara. ¿Hoy o mañana?"
    }
   ],
-  "speech": "[nombre], con lo que viste, ¿cómo sientes la propuesta de Administración y Gestión Pública?\n\nClaro, es una decisión importante. Para ayudarte, ¿qué es lo que más quieres evaluar: tu tiempo, la convalidación o lo económico?\n\nGracias por decírmelo. La convalidación se hace por sílabos y la evalúa el área académica, así que no puedo asegurarte un número, pero sí revisamos tus documentos. ¿Qué otra información necesitas para sentirte segura?\n\nEso lo define la revisión de tus sílabos. Lo que sí podemos avanzar hoy es tu evaluación de admisión, virtual y desde computadora o laptop con cámara. Así no te quedas esperando para las clases regulares 2027-1, que inician en marzo 2027. ¿Qué te parece?\n\nPodemos programarla hoy en la noche o mañana temprano; tú eliges. ¿Cuál te acomoda más?",
+  "speech": "Buena pregunta, [nombre]. Déjame confirmarte con claridad: los trámites se hacen a distancia y los documentos los subes digitalmente; si algún trámite específico pidiera presencia, te lo aviso con anticipación y por escrito. ¿Con eso queda claro?\n\nLos plazos oficiales te los envío por WhatsApp con las fechas exactas, para que no dependas de que yo los recuerde. Lo que sí es cierto es que hay descuentos vigentes con fecha de cierre. ¿Vamos bien?\n\nPor eso la modalidad a distancia: clases en vivo y grabadas para verlas cuando tus hijos duerman. ¿Te imaginas estudiando así?\n\nEntonces el siguiente paso es tu evaluación de admisión, virtual y con cámara. ¿Hoy o mañana?",
   "variantes": [
    {
-    "titulo": "Repite el beneficio y luego pregunta",
+    "titulo": "Honesta con el curso adelantado",
     "grupo": "resolver",
     "dialogo": [
      {
+      "quien": "cliente",
+      "texto": "Mi duda es si el curso adelantado afecta mi promedio."
+     },
+     {
       "quien": "asesor",
-      "texto": "[nombre], te cuento lo que ganas. Estudias virtual, con tu horario, y revisamos tu convalidación por sílabos. Además entras con el Ciclo Nexus y el Taller de Excel certificado para tu CV. ¿Eso responde lo que buscabas?"
+      "texto": "Te respondo con total honestidad, [nombre]: el curso adelantado tiene nota y sí cuenta en tu promedio. Por eso lo ideal es llevarlo con calma. ¿Hasta ahí claro?"
      },
      {
       "quien": "cliente",
-      "texto": "Sí, pero necesito pensarlo bien."
+      "texto": "Ah, ok, no pensé que contaba."
      },
      {
       "quien": "asesor",
-      "texto": "Perfecto, y quiero ayudarte a pensarlo con datos. ¿Qué te hace falta saber para decidir con tranquilidad?"
+      "texto": "Y lo bueno es que adelantar cursos te permite llegar a marzo con avance. Tú decides cuándo y cuántos llevar. ¿Eso te da control?"
      },
      {
       "quien": "cliente",
-      "texto": "Más que nada si de verdad me sirve para mi trabajo."
+      "texto": "Sí, eso me gusta. ¿Y los descuentos hasta cuándo están?"
      },
      {
       "quien": "asesor",
-      "texto": "Tiene sentido. Administración y Gestión Pública te prepara justo para cargos de gestión, y las certificaciones progresivas ya suman a tu CV desde los primeros ciclos. ¿Te imaginas aplicar eso en tu puesto actual?"
+      "texto": "Los descuentos son los vigentes oficiales y tienen fecha de cierre; la confirmo por escrito en tu WhatsApp. ¿Te sirve así?"
      },
      {
       "quien": "cliente",
-      "texto": "Sí, sería bueno."
+      "texto": "Sí, perfecto."
      },
      {
       "quien": "asesor",
-      "texto": "Entonces falta un paso corto: tu evaluación de admisión, virtual con cámara y no es de conocimientos. La puedes hacer hoy o mañana, y avanzas sin perder tu lugar. ¿Cómo lo ves?"
-     },
-     {
-      "quien": "cliente",
-      "texto": "¿Mañana se puede?"
-     },
-     {
-      "quien": "asesor",
-      "texto": "Claro. ¿Mañana temprano o en la tarde? Te dejo anotada la hora y te envío todo por WhatsApp."
+      "texto": "Entonces avancemos con tu evaluación de admisión. ¿La rindes hoy en la noche o mañana temprano?"
      }
     ],
-    "speech": "[nombre], te cuento lo que ganas. Estudias virtual, con tu horario, y revisamos tu convalidación por sílabos. Además entras con el Ciclo Nexus y el Taller de Excel certificado para tu CV. ¿Eso responde lo que buscabas?\n\nPerfecto, y quiero ayudarte a pensarlo con datos. ¿Qué te hace falta saber para decidir con tranquilidad?\n\nTiene sentido. Administración y Gestión Pública te prepara justo para cargos de gestión, y las certificaciones progresivas ya suman a tu CV desde los primeros ciclos. ¿Te imaginas aplicar eso en tu puesto actual?\n\nEntonces falta un paso corto: tu evaluación de admisión, virtual con cámara y no es de conocimientos. La puedes hacer hoy o mañana, y avanzas sin perder tu lugar. ¿Cómo lo ves?\n\nClaro. ¿Mañana temprano o en la tarde? Te dejo anotada la hora y te envío todo por WhatsApp.",
-    "porQue": "Reafirma el beneficio relevante para su trabajo y pregunta qué falta, en lugar de dejarla evaluar sola. La evaluación pasa a ser el paso natural y no una presión."
+    "speech": "Te respondo con total honestidad, [nombre]: el curso adelantado tiene nota y sí cuenta en tu promedio. Por eso lo ideal es llevarlo con calma. ¿Hasta ahí claro?\n\nY lo bueno es que adelantar cursos te permite llegar a marzo con avance. Tú decides cuándo y cuántos llevar. ¿Eso te da control?\n\nLos descuentos son los vigentes oficiales y tienen fecha de cierre; la confirmo por escrito en tu WhatsApp. ¿Te sirve así?\n\nEntonces avancemos con tu evaluación de admisión. ¿La rindes hoy en la noche o mañana temprano?",
+    "porQue": "La honestidad sobre el curso adelantado (tiene nota) refuerza credibilidad y se complementa con el valor real de Nexus."
    },
    {
-    "titulo": "Parte de la objeción lo voy a pensar",
+    "titulo": "Partiendo de la falta de tiempo",
     "grupo": "resolver",
     "dialogo": [
      {
+      "quien": "cliente",
+      "texto": "La verdad no sé si me dé tiempo con mi trabajo y mi familia."
+     },
+     {
       "quien": "asesor",
-      "texto": "[nombre], entiendo que necesites evaluar. Para no dejarte con dudas sueltas: ¿qué te preocupa más, el tiempo, la convalidación o la inversión?"
+      "texto": "Es la preocupación más común y es válida, [nombre]. ¿A qué hora sueles tener un rato libre durante la semana?"
      },
      {
       "quien": "cliente",
-      "texto": "No sé. Todo un poco."
+      "texto": "En las noches, cuando duermen los niños."
      },
      {
       "quien": "asesor",
-      "texto": "Va, vamos por partes. ¿Qué es lo que, si lo aclaramos ahora, te haría sentir más segura?"
+      "texto": "Perfecto: las clases quedan grabadas, así que las ves en tu horario. ¿Eso te ayudaría?"
      },
      {
       "quien": "cliente",
-      "texto": "Que me digan clarito cuánto me reconocen."
+      "texto": "Sí. ¿Y los trámites, tengo que ir a la sede?"
      },
      {
       "quien": "asesor",
-      "texto": "Eso lo revisa el área académica con tus sílabos; no te puedo prometer una cifra, pero sí te explico el proceso y los documentos. ¿Te sirve así?"
+      "texto": "Te lo digo claro: los pasos de inscripción son virtuales; si surge algo presencial te lo informo por WhatsApp con tiempo. ¿Queda claro?"
      },
      {
       "quien": "cliente",
-      "texto": "Ya, pero igual quiero verlo con mi pareja."
+      "texto": "Ya, entendí."
      },
      {
       "quien": "asesor",
-      "texto": "Me parece bien. ¿Puedes ponerlo en altavoz o pasarle el celular? Así le explico yo misma y resolvemos sus dudas ahora."
-     },
-     {
-      "quien": "cliente",
-      "texto": "Ya, espera... aquí está."
-     },
-     {
-      "quien": "asesor",
-      "texto": "Hola, mucho gusto. Le cuento: [nombre] puede estudiar virtual, con su horario, y los descuentos vigentes se deciden hoy con sus condiciones claras. ¿Qué le gustaría saber?"
+      "texto": "Entonces solo falta tu evaluación de admisión, virtual, con cámara. ¿La damos hoy o mañana, para asegurar el beneficio vigente?"
      }
     ],
-    "speech": "[nombre], entiendo que necesites evaluar. Para no dejarte con dudas sueltas: ¿qué te preocupa más, el tiempo, la convalidación o la inversión?\n\nVa, vamos por partes. ¿Qué es lo que, si lo aclaramos ahora, te haría sentir más segura?\n\nEso lo revisa el área académica con tus sílabos; no te puedo prometer una cifra, pero sí te explico el proceso y los documentos. ¿Te sirve así?\n\nMe parece bien. ¿Puedes ponerlo en altavoz o pasarle el celular? Así le explico yo misma y resolvemos sus dudas ahora.\n\nHola, mucho gusto. Le cuento: [nombre] puede estudiar virtual, con su horario, y los descuentos vigentes se deciden hoy con sus condiciones claras. ¿Qué le gustaría saber?",
-    "porQue": "Parte de la objeción, pregunta por el motivo real y evita volver a llamar: incluye a la pareja en la misma llamada. La convalidación se explica sin prometer resultados."
+    "speech": "Es la preocupación más común y es válida, [nombre]. ¿A qué hora sueles tener un rato libre durante la semana?\n\nPerfecto: las clases quedan grabadas, así que las ves en tu horario. ¿Eso te ayudaría?\n\nTe lo digo claro: los pasos de inscripción son virtuales; si surge algo presencial te lo informo por WhatsApp con tiempo. ¿Queda claro?\n\nEntonces solo falta tu evaluación de admisión, virtual, con cámara. ¿La damos hoy o mañana, para asegurar el beneficio vigente?",
+    "porQue": "Parte de la objeción real del cliente (tiempo) y la resuelve con la estructura de la modalidad antes de hablar de trámites o descuentos."
    },
    {
-    "titulo": "Si pide información por escrito",
+    "titulo": "Siguiente objeción: la vacante y el descuento",
     "grupo": "cerrar",
     "dialogo": [
      {
+      "quien": "cliente",
+      "texto": "¿Y de verdad hay vacantes? Siempre dicen que se acaban."
+     },
+     {
       "quien": "asesor",
-      "texto": "[nombre], ¿con esto sientes que tienes lo necesario para decidir?"
+      "texto": "Te soy sincera, [nombre]: no voy a inventarte que quedan pocas. Las vacantes y el descuento tienen las fechas oficiales y te las confirmo por WhatsApp. ¿Te parece bien?"
      },
      {
       "quien": "cliente",
-      "texto": "Sí, pero mándame la información al WhatsApp y te aviso."
+      "texto": "Me parece bien, así sí confío."
      },
      {
       "quien": "asesor",
-      "texto": "Con gusto te la envío ahora. Y para que decidas bien, ¿te parece si dejamos agendada tu evaluación de admisión con día y hora, y así avanzas aunque revises la información con calma?"
+      "texto": "Gracias. Lo que sí te puedo asegurar es que si rindes tu evaluación pronto, quedas con el beneficio vigente. ¿Cómo lo ves?"
      },
      {
       "quien": "cliente",
-      "texto": "Mmm, no sé."
+      "texto": "Es que tengo que revisar mis cosas."
      },
      {
       "quien": "asesor",
-      "texto": "Tranquila. La evaluación es virtual, desde computadora o laptop con cámara, y no es examen de conocimientos. No te quita nada y te adelanta camino. ¿Qué te preocupa de agendarla?"
+      "texto": "Claro. ¿Qué te falta revisar: documentos o tiempo?"
      },
      {
       "quien": "cliente",
-      "texto": "Que no estoy segura de la carrera."
+      "texto": "Documentos."
      },
      {
       "quien": "asesor",
-      "texto": "Gracias por decirlo. Justo por eso: las clases regulares 2027-1 inician en marzo 2027 y hay descuentos vigentes para decidir hoy. ¿Qué te parece mañana en la tarde para la evaluación, y mientras tanto revisas todo?"
-     },
-     {
-      "quien": "cliente",
-      "texto": "Ya, mañana en la tarde."
-     },
-     {
-      "quien": "asesor",
-      "texto": "Perfecto, anotado: mañana en la tarde. Te envío el detalle ahora mismo por WhatsApp."
+      "texto": "Entonces empezamos por lo que sí tienes y te guío con lo demás. ¿Quieres rendir la evaluación mañana temprano?"
      }
     ],
-    "speech": "[nombre], ¿con esto sientes que tienes lo necesario para decidir?\n\nCon gusto te la envío ahora. Y para que decidas bien, ¿te parece si dejamos agendada tu evaluación de admisión con día y hora, y así avanzas aunque revises la información con calma?\n\nTranquila. La evaluación es virtual, desde computadora o laptop con cámara, y no es examen de conocimientos. No te quita nada y te adelanta camino. ¿Qué te preocupa de agendarla?\n\nGracias por decirlo. Justo por eso: las clases regulares 2027-1 inician en marzo 2027 y hay descuentos vigentes para decidir hoy. ¿Qué te parece mañana en la tarde para la evaluación, y mientras tanto revisas todo?\n\nPerfecto, anotado: mañana en la tarde. Te envío el detalle ahora mismo por WhatsApp.",
-    "porQue": "Responde a 'mándame la información y te aviso' sin dejar la decisión abierta: envía el WhatsApp y deja la evaluación con día y hora concretos."
+    "speech": "Te soy sincera, [nombre]: no voy a inventarte que quedan pocas. Las vacantes y el descuento tienen las fechas oficiales y te las confirmo por WhatsApp. ¿Te parece bien?\n\nGracias. Lo que sí te puedo asegurar es que si rindes tu evaluación pronto, quedas con el beneficio vigente. ¿Cómo lo ves?\n\nClaro. ¿Qué te falta revisar: documentos o tiempo?\n\nEntonces empezamos por lo que sí tienes y te guío con lo demás. ¿Quieres rendir la evaluación mañana temprano?",
+    "porQue": "Responde con información oficial sobre vacantes y vigencia, sin presionar con datos inventados, y vuelve a la evaluación."
    },
    {
-    "titulo": "Cierre parcial y evaluación hoy o mañana",
+    "titulo": "Cierro paso 3 y abro la evaluación",
     "grupo": "cerrar",
     "dialogo": [
      {
+      "quien": "cliente",
+      "texto": "Creo que ya entendí todo, solo me falta saber cómo sigo."
+     },
+     {
       "quien": "asesor",
-      "texto": "[nombre], ¿con lo que viste sobre convalidación y beneficios queda resuelto lo que te preocupaba?"
+      "texto": "Perfecto, [nombre]. Antes, confirmo contigo: lo de tus documentos, tus plazos y tu poco tiempo, ¿quedó claro?"
      },
      {
       "quien": "cliente",
-      "texto": "Sí, bastante."
+      "texto": "Sí, que es virtual y que el curso adelantado tiene nota."
      },
      {
       "quien": "asesor",
-      "texto": "Qué bueno. Entonces el siguiente paso es tu evaluación de admisión. Es virtual, desde computadora o laptop con cámara, y no es un examen de conocimientos. Te cuento cómo es. ¿Te hace sentido?"
+      "texto": "Exacto, lo resumiste muy bien. ¿Algo más que te frene?"
      },
      {
       "quien": "cliente",
-      "texto": "Sí, cuéntame."
+      "texto": "No, nada."
      },
      {
       "quien": "asesor",
-      "texto": "Es una sesión corta, la haces desde tu casa y avanzas para las clases regulares 2027-1, que inician en marzo 2027. ¿La prefieres hoy en la noche o mañana temprano?"
+      "texto": "Entonces el siguiente paso es tu evaluación de admisión, virtual desde computadora o laptop con cámara; no es de conocimientos. ¿Hoy o mañana?"
      },
      {
       "quien": "cliente",
-      "texto": "Hoy no puedo, mañana temprano."
+      "texto": "Mañana temprano, antes de ir al trabajo."
      },
      {
       "quien": "asesor",
-      "texto": "Perfecto, mañana temprano. Con eso también vas viendo cómo avanza la revisión de tus sílabos por el área académica. ¿Te llega bien a este WhatsApp la información?"
-     },
-     {
-      "quien": "cliente",
-      "texto": "Sí, a este."
-     },
-     {
-      "quien": "asesor",
-      "texto": "Listo. Te escribo ahora con el detalle. Y recuerda que con tu matrícula entras con Ciclo Nexus, Taller de Excel certificado y Taller de Claude."
+      "texto": "Listo, mañana temprano. Te envío por WhatsApp lo que necesitas y quedo atenta para acompañarte."
      }
     ],
-    "speech": "[nombre], ¿con lo que viste sobre convalidación y beneficios queda resuelto lo que te preocupaba?\n\nQué bueno. Entonces el siguiente paso es tu evaluación de admisión. Es virtual, desde computadora o laptop con cámara, y no es un examen de conocimientos. Te cuento cómo es. ¿Te hace sentido?\n\nEs una sesión corta, la haces desde tu casa y avanzas para las clases regulares 2027-1, que inician en marzo 2027. ¿La prefieres hoy en la noche o mañana temprano?\n\nPerfecto, mañana temprano. Con eso también vas viendo cómo avanza la revisión de tus sílabos por el área académica. ¿Te llega bien a este WhatsApp la información?\n\nListo. Te escribo ahora con el detalle. Y recuerda que con tu matrícula entras con Ciclo Nexus, Taller de Excel certificado y Taller de Claude.",
-    "porQue": "Cierra el paso 3 con cierre parcial y lleva a la evaluación de admisión, hoy o mañana, sin despedirse. Deja claro que la convalidación la define el área académica."
+    "speech": "Perfecto, [nombre]. Antes, confirmo contigo: lo de tus documentos, tus plazos y tu poco tiempo, ¿quedó claro?\n\nExacto, lo resumiste muy bien. ¿Algo más que te frene?\n\nEntonces el siguiente paso es tu evaluación de admisión, virtual desde computadora o laptop con cámara; no es de conocimientos. ¿Hoy o mañana?\n\nListo, mañana temprano. Te envío por WhatsApp lo que necesitas y quedo atenta para acompañarte.",
+    "porQue": "Cierre parcial: confirma que sus preocupaciones quedaron resueltas y le da un siguiente paso concreto con fecha y control sobre cuándo."
    }
   ]
  },
