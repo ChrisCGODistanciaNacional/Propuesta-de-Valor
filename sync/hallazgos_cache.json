@@ -1,44 +1,74 @@
 {
- "actualizado": "29/12/2026",
+ "actualizado": "30/12/2026",
  "periodo": {
-  "desde": "23/12/2026",
-  "hasta": "29/12/2026"
+  "desde": "24/12/2026",
+  "hasta": "30/12/2026"
  },
  "base": {
-  "llamadas": 58,
-  "asesores": 18
+  "llamadas": 69,
+  "asesores": 20
  },
- "titular": "Lo nuevo y más delicado: 12 asesores aseguran cosas que no dependen de ellos (aprobar la evaluación, topes de aumento, ciclos convalidados, descuento para toda la carrera). Siguen faltando encuesta y hora de seguimiento. Lo bueno: ofrecer simulación de convalidación y avisar que es una proyección.",
+ "titular": "Siguen las promesas que no dependen del asesor (19 llamadas) y se suma información sin verificar sobre asistencia y descuentos. Encuesta y hora de seguimiento aún faltan en la mayoría. Lo bueno: revisar convenios y recomendar la opción que más conviene.",
  "items": [
   {
    "tipo": "mala_practica",
    "titulo": "Prometer lo que no depende del asesor",
-   "queVimos": "Se asegura que va a aprobar o que el ingreso es directo, se ponen topes de aumento de la pensión, se estiman ciclos convalidados o se dice que el descuento dura toda la carrera.",
-   "veces": "14 llamadas · 12 asesores",
+   "queVimos": "Se dice que el descuento dura toda la carrera, se fijan topes de aumento, se estiman años de convalidación o se da por asegurada la evaluación o la vacante.",
+   "veces": "19 llamadas · 14 asesores · 2.ª semana seguida",
    "asesores": [
     "Ana Maria Padilla Parra",
-    "Angelo Jaime Franco Sarmiento",
     "Betsabeth Alexandra Rojas Palacios",
+    "Cecilia Esther Aliaga Lapa",
+    "Edward Nelson Gonzales Villaneda",
     "Isai Yuliño Mercado Bravo",
     "Jean Carlos Espinoza Atoc",
     "Jimena del Rosario Vera Osores",
     "Jorge Luis Valencia Cardenas",
-    "Judith Rocio Vila Incaroca",
     "Lisette Valeria Blanco Chuco",
     "Milagros Torres Santos",
     "Nicol Alisson Romero Espinoza",
-    "Patricia Roxana Mercado Zacarias"
+    "Orlando Jesus Pintado Sandoval",
+    "Patricia Roxana Mercado Zacarias",
+    "Ruth Alexandra Mauricio Verde"
    ],
-   "ejemplo": "«No digas que \"no vas a desaprobar\" ni que el ingreso es \"directo\". Explica la evaluación con su nota mínima» (calidad, 29/12/2026).",
-   "porQueImporta": "Una promesa que no se cumple termina en reclamo o en un alumno que se retira. La honestidad también vende: calidad la felicitó varias veces esta semana.",
-   "accion": "Decir qué se sabe y quién lo define: «Eso lo confirma el director de carrera con tus documentos; hoy te preparo la simulación». Sobre la duración del descuento, acordar con calidad un solo mensaje: la Biblioteca dice «toda la carrera, sujeto a términos» y calidad pide decir solo el primer ciclo.",
+   "ejemplo": "«No digas que el descuento dura toda la carrera ni que la evaluación garantiza la vacante» (calidad, 30/12/2026).",
+   "porQueImporta": "Lo que no se cumple termina en reclamo o retiro. En fin de campaña, además, la promesa se repite más rápido.",
+   "accion": "Decir qué está confirmado y quién define el resto: «El beneficio aplica en tu primer ciclo; la convalidación la define el área académica con tus sílabos». Unificar con calidad los mensajes de la Biblioteca que dicen «toda tu carrera» e «ingreso directo», porque calidad los observa.",
+   "tecnica": "tec_08"
+  },
+  {
+   "tipo": "mala_practica",
+   "titulo": "Asistencia y descuentos comunicados sin verificar",
+   "queVimos": "Se afirma que no se desaprueba por inasistencia, se da un nivel de descuento que no es el vigente o se ata el beneficio al distrito o al departamento del DNI.",
+   "veces": "15 llamadas por asistencia · 22 por descuentos · 16 asesores",
+   "asesores": [
+    "Ana Maria Padilla Parra",
+    "Angelo Jaime Franco Sarmiento",
+    "Betsabeth Alexandra Rojas Palacios",
+    "Cecilia Esther Aliaga Lapa",
+    "Diana Carol Taipe Rojas",
+    "Edward Nelson Gonzales Villaneda",
+    "Jean Carlos Espinoza Atoc",
+    "Jimena del Rosario Vera Osores",
+    "Jorge Luis Valencia Cardenas",
+    "Judith Rocio Vila Incaroca",
+    "Justyn Flores Solano",
+    "Lisette Valeria Blanco Chuco",
+    "Nicol Alisson Romero Espinoza",
+    "Orlando Jesus Pintado Sandoval",
+    "Patricia Roxana Mercado Zacarias",
+    "Ruth Alexandra Mauricio Verde"
+   ],
+   "ejemplo": "«Aplica el nivel de descuento oficial vigente para la fecha. No digas que no se desaprueba por inasistencia» (calidad, 30/12/2026).",
+   "porQueImporta": "El prospecto decide con un dato que luego cambia, y la confianza se pierde justo antes de pagar.",
+   "accion": "Revisar el descuento vigente antes de decirlo y enviarlo por escrito. Sobre asistencia: «Las clases quedan grabadas; la norma de asistencia te la envío por escrito». Las fichas de la Propuesta de Valor dicen «sin penalidad por inasistencia»: conviene confirmarlo con calidad.",
    "tecnica": "tec_08"
   },
   {
    "tipo": "mala_costumbre",
-   "titulo": "Pasos que se saltan: presentación, hora de seguimiento y encuesta",
-   "queVimos": "La llamada arranca sin el nombre del asesor o de la universidad y termina sin día y hora acordados ni transferencia a la encuesta. Es el mismo patrón de las semanas anteriores.",
-   "veces": "49 de 58 llamadas sin encuesta · 30 sin presentación completa · 28 sin hora · 18 asesores · semana tras semana",
+   "titulo": "Cierre sin hora, sin institución y sin encuesta",
+   "queVimos": "La llamada termina sin día y hora acordados, sin nombrar a la universidad y sin transferir a la encuesta. En varias tampoco hay presentación completa al inicio.",
+   "veces": "62 de 69 llamadas con observación por encuesta · 41 por agendar con fecha y hora · 26 por presentación · 19 asesores · semana tras semana",
    "asesores": [
     "Ana Maria Padilla Parra",
     "Angelo Jaime Franco Sarmiento",
@@ -50,6 +80,7 @@
     "Jimena del Rosario Vera Osores",
     "Jorge Luis Valencia Cardenas",
     "Judith Rocio Vila Incaroca",
+    "Justyn Flores Solano",
     "Lisette Valeria Blanco Chuco",
     "Maria Alejandra Pino Contreras",
     "Melissa Leslie Fernadez Avalos",
@@ -59,19 +90,20 @@
     "Patricia Roxana Mercado Zacarias",
     "Ruth Alexandra Mauricio Verde"
    ],
-   "ejemplo": "«Agenda el seguimiento con fecha y hora. Despídete con tu nombre y el de la institución, y deriva a la encuesta de satisfacción» (calidad, 29/12/2026).",
-   "porQueImporta": "Son los puntos más fáciles de recuperar: no dependen del cliente, solo del hábito.",
-   "accion": "Abrir con «Hola, [nombre], te saluda [tu nombre] de la Universidad Continental». Antes de despedirte: día y hora de la evaluación, tu nombre, la institución y encuesta.",
-   "tecnica": "tec_18"
+   "ejemplo": "«Agenda el seguimiento con fecha y hora. Despídete con tu nombre y el de la institución, y deriva a la encuesta de satisfacción» (calidad, 30/12/2026).",
+   "porQueImporta": "Son puntos que no dependen del cliente y sostienen bajo el puntaje de cierre.",
+   "accion": "Usar siempre la misma despedida: «Quedamos mañana a las [hora]. Te atendió [tu nombre], de la Universidad Continental; te transfiero a una encuesta breve».",
+   "tecnica": "tec_16"
   },
   {
-   "tipo": "mala_practica",
+   "tipo": "mala_costumbre",
    "titulo": "Primer pago y evaluación explicados a medias",
-   "queVimos": "Se dan las cuotas correctas, pero no el primer pago completo (primera pensión de 4 créditos, matrícula, examen médico y seguro), y la evaluación se explica sin su nota mínima.",
-   "veces": "27 llamadas · 14 asesores en el primer pago · 24 llamadas sin nota mínima",
+   "queVimos": "Se da la cuota, pero no el primer pago completo (primera pensión de 4 créditos, examen médico y seguro), y la evaluación se explica sin su nota mínima.",
+   "veces": "26 llamadas por primer pago · 25 por nota mínima · 15 asesores · 2.ª semana seguida",
    "asesores": [
     "Ana Maria Padilla Parra",
     "Betsabeth Alexandra Rojas Palacios",
+    "Cecilia Esther Aliaga Lapa",
     "Diana Carol Taipe Rojas",
     "Edward Nelson Gonzales Villaneda",
     "Isai Yuliño Mercado Bravo",
@@ -79,93 +111,50 @@
     "Jorge Luis Valencia Cardenas",
     "Judith Rocio Vila Incaroca",
     "Lisette Valeria Blanco Chuco",
-    "Melissa Leslie Fernadez Avalos",
     "Milagros Torres Santos",
     "Nicol Alisson Romero Espinoza",
     "Orlando Jesus Pintado Sandoval",
-    "Patricia Roxana Mercado Zacarias"
+    "Patricia Roxana Mercado Zacarias",
+    "Ruth Alexandra Mauricio Verde"
    ],
-   "ejemplo": "«Da el primer pago completo, con la primera pensión de 4 créditos, el examen médico y el seguro. Explica la evaluación con su nota mínima» (calidad, 29/12/2026).",
-   "porQueImporta": "El prospecto descubre el monto real recién al pagar, y ahí se cae la matrícula.",
-   "accion": "Tener a la mano el desglose oficial de la Biblioteca y enviarlo por escrito en la misma llamada, junto con la nota mínima y los requisitos de la evaluación.",
-   "tecnica": "tec_08"
+   "ejemplo": "«Da el primer pago completo, con la primera pensión de 4 créditos, el examen médico y el seguro. Explica la evaluación con su nota mínima» (calidad, 30/12/2026).",
+   "porQueImporta": "El prospecto descubre el monto real recién al pagar, y ahí se enfría la matrícula.",
+   "accion": "Enviar el desglose oficial en la misma llamada, leerlo con el prospecto y sumar los requisitos y la nota mínima de la evaluación.",
+   "tecnica": "tec_10"
   },
   {
-   "tipo": "mania",
-   "titulo": "Diminutivos y muletillas",
-   "queVimos": "Aparecen palabras como «minutitos», «mensajito», «tablita» o «cuadrito», y rellenos como «lo que es», «en sí» o «perfecto, perfecto».",
-   "veces": "17 llamadas · 11 asesores",
+   "tipo": "buena_practica",
+   "titulo": "Buscar el convenio y recomendar lo que conviene",
+   "queVimos": "Se revisó si el prospecto tenía un convenio (SENATI, Policía, Nexa o su instituto) y, en un caso, se comparó con la campaña para recomendar la mejor opción.",
+   "veces": "5 llamadas · Nicol (28 y 30/12), Ana María y Betsabeth (28/12), Jimena (29/12)",
    "asesores": [
     "Ana Maria Padilla Parra",
-    "Angelo Jaime Franco Sarmiento",
-    "Edward Nelson Gonzales Villaneda",
-    "Jean Carlos Espinoza Atoc",
-    "Jorge Luis Valencia Cardenas",
-    "Judith Rocio Vila Incaroca",
-    "Lisette Valeria Blanco Chuco",
-    "Melissa Leslie Fernadez Avalos",
-    "Milagros Torres Santos",
-    "Nicol Alisson Romero Espinoza",
-    "Patricia Roxana Mercado Zacarias"
-   ],
-   "ejemplo": "«Reduce los diminutivos (\"minutitos\", \"cuadrito\", \"capturita\") y las muletillas (\"al menos\", \"lo que es\")» (calidad, 29/12/2026).",
-   "porQueImporta": "Le quitan seguridad al mensaje justo cuando el prospecto decide si confía en quien le habla.",
-   "accion": "Elegir una sola palabra a corregir por semana y reemplazarla: «dos minutos», «te envío un mensaje», «te comparto un cuadro».",
-   "tecnica": null
-  },
-  {
-   "tipo": "mala_costumbre",
-   "titulo": "Propuesta de valor sin dos diferenciales conectados",
-   "queVimos": "Se explica modalidad y costos, pero no se presentan dos diferenciales ni se pregunta por la motivación del prospecto para unirlos a su caso.",
-   "veces": "19 llamadas · 10 asesores · 10 sin preguntar motivación · semana tras semana",
-   "asesores": [
-    "Ana Maria Padilla Parra",
-    "Angelo Jaime Franco Sarmiento",
     "Betsabeth Alexandra Rojas Palacios",
-    "Isai Yuliño Mercado Bravo",
-    "Jean Carlos Espinoza Atoc",
     "Jimena del Rosario Vera Osores",
-    "Jorge Luis Valencia Cardenas",
-    "Lisette Valeria Blanco Chuco",
-    "Orlando Jesus Pintado Sandoval",
-    "Patricia Roxana Mercado Zacarias"
-   ],
-   "ejemplo": "«Pregunta su motivación y presenta al menos 2 diferenciales» (calidad, 29/12/2026).",
-   "porQueImporta": "Sin diferenciales, el prospecto compara solo por precio.",
-   "accion": "Preguntar «¿por qué esta carrera ahora?» y unir dos diferenciales a su respuesta, por ejemplo clases grabadas para su turno y certificaciones progresivas para su CV.",
-   "tecnica": "tec_09"
-  },
-  {
-   "tipo": "buena_practica",
-   "titulo": "Simulación de convalidación como proyección",
-   "queVimos": "Se ofreció preparar una simulación con la boleta de notas y se aclaró que es solo una proyección, sin adelantar ciclos.",
-   "veces": "2 llamadas · Patricia (23/12) y Judith (29/12)",
-   "asesores": [
-    "Judith Rocio Vila Incaroca",
-    "Patricia Roxana Mercado Zacarias"
-   ],
-   "ejemplo": "«Explicaste muy bien la convalidación: costo único, documentos y plazo. Ofreciste una simulación aclarando que es solo una proyección» (calidad, 29/12/2026).",
-   "porQueImporta": "Da al convalidante algo concreto para decidir y reemplaza la promesa de «te convalidan tantos ciclos».",
-   "accion": "Ofrecerla desde el inicio a todo convalidante: pedir la boleta de notas y acordar fecha y hora de entrega.",
-   "tecnica": "tec_08"
-  },
-  {
-   "tipo": "buena_practica",
-   "titulo": "Propuesta de valor completa con testimonio",
-   "queVimos": "Se preguntó motivación y objetivo, y se presentó perfil profesional, certificaciones progresivas, programas contables y el testimonio de una egresada.",
-   "veces": "1 llamada · Nicol (29/12)",
-   "asesores": [
     "Nicol Alisson Romero Espinoza"
    ],
-   "ejemplo": "«Presentaste una propuesta de valor muy completa: perfil profesional, certificaciones progresivas, programas contables, Microsoft Dynamics, SAP y el testimonio de una egresada» (calidad, 29/12/2026).",
-   "porQueImporta": "Es el modelo contrario al patrón que más se repite: valor primero, conectado con la meta del prospecto.",
-   "accion": "Usar esta llamada como ejemplo en la reunión de equipo y pedir que cada asesor prepare un testimonio de su carrera más vendida.",
-   "tecnica": "tec_13"
+   "ejemplo": "«Comparaste el convenio con SENATI con la campaña y le recomendaste la opción que más le conviene» (calidad, 28/12/2026).",
+   "porQueImporta": "El prospecto siente que lo asesoran y no que le venden; la decisión llega con menos objeciones.",
+   "accion": "Preguntar en la indagación «¿dónde estudiaste o trabajas?» y revisar el convenio antes de hablar del beneficio.",
+   "tecnica": "tec_01"
+  },
+  {
+   "tipo": "buena_practica",
+   "titulo": "Llamada completa de inicio a fin",
+   "queVimos": "Presentación con cargo e institución, propuesta de valor amplia, proceso paso a paso, evaluación con hora, requisitos enviados y encuesta.",
+   "veces": "1 llamada · Cecilia (30/12)",
+   "asesores": [
+    "Cecilia Esther Aliaga Lapa"
+   ],
+   "ejemplo": "«Programaste la evaluación con hora, le enviaste los requisitos y tu número corporativo, y derivaste a la encuesta» (calidad, 30/12/2026).",
+   "porQueImporta": "Demuestra que el protocolo completo cabe en una llamada real y termina con la evaluación agendada. Contrasta con las 29 llamadas donde faltaron diferenciales.",
+   "accion": "Escucharla en la reunión de equipo y usar su cierre como modelo para los demás.",
+   "tecnica": "tec_34"
   }
  ],
  "acciones": [
-  "Cero promesas: no asegurar aprobación, topes de aumento ni ciclos convalidados; acordar con calidad un solo mensaje sobre cuánto dura el descuento.",
-  "Primer pago completo y nota mínima por escrito en la misma llamada, con el desglose oficial.",
-  "Protocolo en cada llamada: nombre e institución al abrir; día, hora y encuesta al cerrar."
+  "Una sola despedida para todos: hora acordada, nombre, Universidad Continental y encuesta.",
+  "Cero promesas: beneficio del primer ciclo, convalidación según el área académica y asistencia según la norma oficial.",
+  "Alinear con calidad los textos de la Biblioteca y de la Propuesta de Valor sobre descuento, ingreso directo y asistencia."
  ]
 }
