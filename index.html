@@ -1371,6 +1371,7 @@
   .ev2-two .ev2-fo { margin-top: 0; padding: 14px 16px; font-size: 14.5px; line-height: 1.5; } .ev2-two .ev2-fo > span { font-size: 14px; margin-bottom: 6px; }
   .ev2-two .ev2-fo.good { border-left: 4px solid var(--good); } .ev2-two .ev2-fo.warn { border-left: 4px solid #E0952B; }
   .ac-nav button:disabled { opacity: 1 !important; color: #B6BFCC; cursor: default; }
+  .aud-sw[hidden] { display: none; }
   .aud-clave input { display: block; width: 100%; max-width: 320px; margin: 18px auto 0; box-sizing: border-box; border: 1px solid var(--line-strong); border-radius: 10px; padding: 12px; font: inherit; font-size: 15px; text-align: center; }
   .aud-clave button { margin-top: 12px; border: 0; border-radius: 999px; background: var(--navy); color: #fff; padding: 12px 28px; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
   .aud-clave .err { color: #B3261E; font-size: 13.5px; min-height: 20px; margin-top: 10px; } .aud-clave small { display: block; margin-top: 12px; color: var(--muted); font-size: 12.5px; }
@@ -1507,6 +1508,7 @@
   <!-- ===================== MÓDULO: ESTRUCTURA DE ATENCIÓN ===================== -->
   <div id="module-atencion" class="module-panel">
     <div class="aud-sw" role="tablist" aria-label="Tipo de auditoría"><button type="button" class="on" id="audBtnLlamada" onclick="audModo('llamada')">📞 Llamadas</button><button type="button" id="audBtnChat" onclick="audModo('chat')">💬 Chats</button></div>
+    <div id="audGate" hidden></div>
     <div id="audChat" hidden></div>
     <div id="audLlamada">
     <div id="advisorDiagSummary"></div>
@@ -1649,7 +1651,7 @@
   const freshEmbeddedData = db;
 
   /*==DATA_VERSION_START==*/
-  const DATA_VERSION = "2027-01-02T00:05:00.000Z";
+  const DATA_VERSION = "2027-01-02T00:40:00.000Z";
   /*==DATA_VERSION_END==*/
   /* 10/12/2026: mensajes cortos por defecto (más humanos) y opción 1 larga de Universidad/Modalidad reescrita.
      PV_CORTAS manda sobre el corte automático; si en modo edición se llena «corta» en la ficha, manda esa. */
@@ -1812,6 +1814,7 @@
     document.getElementById('dudaBar').style.display = (modId === 'propuesta') ? '' : 'none';
     document.getElementById('headerRowBottom').style.display = '';
     if (modId === 'publicar') { updateHeaderCount(); renderFotosAdmin(); }
+    if (modId === 'atencion') { try { audPuerta(); } catch (e) {} }
     if (modId !== 'propuesta') { try { asegurarDatos(); } catch (e) {} }
     try { pvPintarBusqueda(); } catch (e) {}
     window.scrollTo({ top: 0 });
@@ -1823,6 +1826,7 @@
   const AUDC = { modo: 'llamada', idx: null, cache: {}, tipo: 'o', pat: '', sel: null, adv: null };
   function audModo(m) {
     const ch = m === 'chat'; AUDC.modo = ch ? 'chat' : 'llamada';
+    if (!AUDC.key) { audPuerta(); return; }
     document.getElementById('audChat').hidden = !ch; document.getElementById('audLlamada').hidden = ch;
     document.getElementById('audBtnChat').classList.toggle('on', ch); document.getElementById('audBtnLlamada').classList.toggle('on', !ch);
     if (ch) audChatsPinta();
@@ -1847,16 +1851,37 @@
       return key;
     } catch (e) { return null; }
   }
+  // 02/01/2027 (Christopher): la clave del equipo se pide al entrar a Historial de Auditorías (llamadas y chats), una vez por equipo.
+  async function audPuerta() {
+    const g = document.getElementById('audGate'), sw = document.querySelector('.aud-sw'), ll = document.getElementById('audLlamada'), ch = document.getElementById('audChat');
+    const abre = ok => { g.hidden = ok; sw.hidden = !ok; ll.hidden = !ok || AUDC.modo === 'chat'; ch.hidden = !ok || AUDC.modo !== 'chat'; };
+    if (AUDC.key) { abre(true); return true; }
+    abre(false); if (!g.querySelector('#audClave')) g.innerHTML = audAviso('⏳', 'Un momento…', '');
+    try { if (!AUDC.idx) AUDC.idx = await (await fetch('./chats/indice.json?v=' + Date.now(), { cache: 'no-store' })).json(); }
+    catch (e) { g.innerHTML = audAviso('⚠️', 'Sin conexión', 'No se pudo comprobar el acceso. Revisa tu internet y vuelve a entrar.'); return false; }
+    AUDC.key = await audLlave();
+    if (AUDC.key) { abre(true); if (AUDC.modo === 'chat') audChatsPinta(); return true; }
+    if (!g.querySelector('#audClave')) audPideClave(g);
+    return false;
+  }
+  // 4 intentos fallidos seguidos bloquean el ingreso 30 minutos en este equipo.
+  const AUD_MAX = 4, AUD_ESPERA = 30 * 60000;
+  function audFallos() { try { return JSON.parse(localStorage.getItem('cgo_aud_fallos') || '{}'); } catch (e) { return {}; } }
+  function audBloqueadoMin() { const f = audFallos(); return f.hasta && f.hasta > Date.now() ? Math.ceil((f.hasta - Date.now()) / 60000) : 0; }
+  function audAnotaFallo() { const f = audFallos(); f.n = (f.hasta && f.hasta <= Date.now() ? 0 : (f.n || 0)) + 1; f.hasta = f.n >= AUD_MAX ? Date.now() + AUD_ESPERA : 0; try { localStorage.setItem('cgo_aud_fallos', JSON.stringify(f)); } catch (e) {} return f; }
   function audPideClave(el, error) {
-    el.className = ''; el.innerHTML = `<form class="aud-chat aud-clave" onsubmit="audEntra(event)"><div class="big">🔐</div><h2>Chats del equipo</h2><p>Escribe la clave del equipo. Se pide una sola vez en este equipo.</p><input type="password" id="audClave" placeholder="Clave del equipo" autocomplete="off" aria-label="Clave del equipo"><div class="err">${error ? pvtE(error) : ''}</div><button type="submit">Ver mis chats</button><small>No es tu contraseña de la universidad. Pídesela a tu supervisor.</small></form>`;
+    const min = audBloqueadoMin();
+    if (min) { el.className = ''; el.innerHTML = audAviso('⛔', 'Ingreso bloqueado', 'Se escribió una clave incorrecta ' + AUD_MAX + ' veces. Vuelve a intentar en ' + min + ' min o avisa a tu supervisor.'); return; }
+    el.className = ''; el.innerHTML = `<form class="aud-chat aud-clave" onsubmit="audEntra(event)"><div class="big">🔐</div><h2>Historial de Auditorías</h2><p>Tus llamadas y chats revisados. Escribe la clave del equipo: se pide una sola vez en este equipo.</p><input type="password" id="audClave" placeholder="Clave del equipo" autocapitalize="characters" autocomplete="off" aria-label="Clave del equipo"><div class="err">${error ? pvtE(error) : ''}</div><button type="submit">Ingresar</button><small>No es tu contraseña de la universidad. Pídesela a tu supervisor.</small></form>`;
   }
   async function audEntra(ev) {
-    ev.preventDefault(); const el = document.getElementById('audChat'), v = (document.getElementById('audClave').value || '').trim().toUpperCase().replace(/^CGO-/, 'CGO-');
-    const b = el.querySelector('button'); if (b) { b.disabled = true; b.textContent = 'Comprobando…'; }
-    const norm = v.startsWith('CGO-') ? 'CGO-' + v.slice(4).toLowerCase() : v;
-    AUDC.key = await audLlave(norm) || await audLlave((document.getElementById('audClave').value || '').trim());
-    if (!AUDC.key) { audPideClave(el, 'La clave no coincide. Revísala e intenta de nuevo.'); return; }
-    audChatsPinta();
+    ev.preventDefault(); const g = document.getElementById('audGate'); if (audBloqueadoMin()) { audPideClave(g); return; }
+    const v = (document.getElementById('audClave').value || '').trim();
+    const b = g.querySelector('button'); if (b) { b.disabled = true; b.textContent = 'Comprobando…'; }
+    AUDC.key = await audLlave(v.replace(/[\s\-]+/g, '').toUpperCase()) || await audLlave(v);   // vale con o sin espacios, en mayúsculas o minúsculas
+    if (!AUDC.key) { const f = audAnotaFallo(), quedan = AUD_MAX - (f.n || 0); audPideClave(g, 'La clave no coincide.' + (quedan > 0 ? ' Te queda' + (quedan === 1 ? ' 1 intento.' : 'n ' + quedan + ' intentos.') : '')); const i = document.getElementById('audClave'); if (i) i.focus(); return; }
+    try { localStorage.removeItem('cgo_aud_fallos'); } catch (e) {}
+    audPuerta();
   }
   async function audChatsPinta() {
     const el = document.getElementById('audChat'); if (!el || AUDC.modo !== 'chat') return;
@@ -1867,8 +1892,7 @@
       const info = AUDC.idx.asesores[adv];
       if (!info) { el.innerHTML = audAviso('💬', 'Aún no hay chats revisados', 'Cuando se revisen chats de ' + pvtE(primerNombre(adv)) + ', aparecerán aquí.'); return; }
       // Los chats se publican cifrados: se abren con la clave del equipo, que se pide una sola vez en este equipo.
-      if (!AUDC.key) AUDC.key = await audLlave();
-      if (!AUDC.key) { audPideClave(el); return; }
+      if (!AUDC.key) { audPuerta(); return; }
       if (!AUDC.cache[adv]) { el.innerHTML = audAviso('⏳', 'Cargando tus chats…', ''); AUDC.cache[adv] = JSON.parse(await audAbre(await (await fetch('./chats/' + info.f + '?v=' + Date.now(), { cache: 'no-store' })).text())); }
     } catch (e) { AUDC.idx = null; el.innerHTML = audAviso('💬', 'Tus chats, muy pronto', 'Aquí verás tus chats revisados del mes: oportunidades y fortalezas, con la conversación y el N.º de chat.'); return; }
     if (getSelectedAdvisor() !== adv || AUDC.modo !== 'chat') return;
