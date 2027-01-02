@@ -1403,6 +1403,60 @@
   .ac-nav button.pri { flex: 2; background: var(--navy); color: #fff; border-color: var(--navy); } .ac-nav button:disabled { opacity: .4; cursor: default; }
   @media (max-width: 900px) { .ac-grid { grid-template-columns: 1fr; } .ac-list { position: static; max-height: 240px; } .ac-two { grid-template-columns: 1fr; } .ac-seg { margin-left: 0; width: 100%; } .ac-seg button { flex: 1; padding: 9px 8px; font-size: 13.5px; } .ac-id { margin-left: 0; } .ac-det { padding: 14px 12px; } .ac-nav button { padding: 11px 8px; font-size: 13px; } }
 </style>
+
+<style id="aud-0201">
+/* 02/01/2027 (Christopher): Historial de Auditorías más limpio */
+#advisorDiagSummary { display: none !important; }
+#zonaPasos .zone-title { flex-wrap: wrap; }
+.zone-tools { margin-left: auto; display: inline-flex; gap: 8px; align-items: center; }
+.zone-tools .btn-ranking { padding: 8px 14px; font-size: 13px; }
+.zone-tools .btn-icon { background: var(--navy); height: 36px; }
+.ev3 { border: 1px solid var(--line); border-radius: 14px; background: #fff; padding: 6px 16px 16px; margin-bottom: 14px; }
+.ev3-g { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px 12px; }
+.ev3-rl, .ev3-full { grid-column: 1 / -1; }
+.ev3-rl { display: flex; align-items: center; gap: 10px; margin-top: 10px; font-size: 11.5px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+.ev3-rl::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.ev3-cell { border-radius: 12px; padding: 12px 14px; font-size: 13.5px; line-height: 1.5; color: var(--ink-2, #344054); }
+.ev3-cell.good { background: var(--good-bg); border-left: 4px solid var(--good); }
+.ev3-cell.warn { background: #FFF6EC; border-left: 4px solid #E0952B; }
+.ev3-cell h5 { margin: 0 0 6px; font-size: 13.5px; color: var(--navy); }
+.ev3-cell > ul { margin: 0; padding-left: 18px; } .ev3-cell > ul > li { margin: 4px 0; }
+.ev3-cell > small { color: var(--muted); font-size: 12.5px; }
+ul.ev3-rep { list-style: none; padding: 0 !important; display: grid; gap: 7px; }
+ul.ev3-rep > li { display: grid; grid-template-columns: 46px minmax(0, 1fr); gap: 8px; align-items: start; margin: 0 !important; }
+.ev3-n { font-weight: 800; font-size: 12.5px; text-align: center; background: #fff; border-radius: 8px; padding: 3px 0; }
+.ev3-cell.good .ev3-n { color: #237A45; } .ev3-cell.warn .ev3-n { color: #B5541B; }
+ul.ev3-rep b { font-weight: 600; color: var(--navy); } ul.ev3-rep small { display: block; color: var(--muted); font-size: 11.5px; margin-top: 1px; }
+ul.ev3-rep em { font-style: normal; font-size: 11px; font-weight: 700; color: #B5541B; white-space: nowrap; }
+ul.ev3-rep li.foco { background: #fff; border-radius: 10px; padding: 6px; box-shadow: 0 0 0 1.5px #F0A54A inset; }
+.ev3-pr { margin-top: 10px; border-top: 1px dashed #EBCFA6; padding-top: 8px; }
+.ev3-pr summary { cursor: pointer; font-weight: 600; font-size: 13px; color: var(--navy); }
+.ev3-pr ol { margin: 8px 0 0; padding-left: 20px; font-size: 13px; } .ev3-pr li { margin: 3px 0; }
+.ev3-full .ev3-pr { border-top: 0; }
+.ev3-otro { font-size: 12px; color: var(--muted); }
+.ev3 .ev2-enf { margin: 0; }
+@media (max-width: 720px) { .ev3-g { grid-template-columns: 1fr; } .ev3 { padding: 4px 12px 12px; } .zone-tools { margin-left: 0; } }
+#atencion-content:empty::after { content: "👆 Elige tu nombre arriba para ver tus auditorías por paso."; display: block; padding: 18px 4px 4px; color: var(--muted); font-size: 14px; }
+/* «Lo que falló en tus llamadas»: más aire y letra más cómoda */
+.ev2-c.prac { padding: 16px 18px; } .ev2-c.prac h4 { font-size: 15px; margin-bottom: 12px; }
+.prac-g { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+.prac-c { padding: 14px 16px; gap: 9px; font-size: 13.5px; line-height: 1.5; border-radius: 14px; }
+.prac-h b { font-size: 14.5px; color: var(--navy); } .prac-p { font-size: 13px; }
+.prac-x, .prac-k { padding: 8px 11px; border-radius: 10px; } .prac-k { font-weight: 500; }
+.prac-d { gap: 6px; margin: 4px 0; } .prac-d span { font-size: 13px; padding: 7px 11px; border-radius: 12px; line-height: 1.45; }
+/* chats: Oportunidades / Fortalezas a la izquierda, fechas debajo y filtro de casos más claro */
+.ac-head { margin-bottom: 6px; } .ac-seg { margin-left: 0; }
+.ac-head .ac-bar { margin: 0 0 0 auto; flex: 0 1 300px; min-width: 200px; } .ac-bar small b { color: var(--navy); }
+.ac-sub { margin: 0 0 12px; color: var(--muted); font-size: 13px; }
+.ac-fil { display: flex; align-items: flex-start; gap: 12px; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; margin-bottom: 12px; }
+.ac-fil-l { font-size: 12.5px; font-weight: 700; color: var(--navy); white-space: nowrap; padding-top: 7px; }
+.ac-fil .ac-pats { margin: 0; gap: 8px; }
+.ac-pats button { display: inline-flex; align-items: center; gap: 8px; padding: 6px 8px 6px 13px; background: #F5F7FB; border-color: transparent; }
+.ac-pats button b { font-size: 12px; font-weight: 700; background: #fff; color: var(--ink-2, #344054); border-radius: 999px; padding: 1px 8px; min-width: 24px; text-align: center; }
+.ac-pats button:hover { border-color: var(--line); }
+.ac-pats button.on { background: var(--navy); border-color: var(--navy); color: #fff; } .ac-pats button.on b { background: var(--gold); color: var(--navy); }
+@media (max-width: 720px) { .ac-fil { flex-direction: column; gap: 6px; } .ac-fil-l { padding-top: 0; } .ac-fil .ac-pats { flex-wrap: nowrap; overflow-x: auto; width: 100%; padding-bottom: 4px; } .ac-pats button { white-space: nowrap; flex: 0 0 auto; } .ac-head .ac-bar { margin-left: 0; flex: 1 1 100%; } }
+</style>
 </head>
 <body>
 
@@ -1437,7 +1491,7 @@
       <div class="module-tabs">
         <button class="module-tab mod-propuesta active" id="btnModPropuesta" onclick="switchModule('propuesta', this)"><span class="lbl-full">🏛️ Propuesta de Valor</span><span class="lbl-short">🏛️ Propuesta</span></button>
         <button class="module-tab mod-tecnica" id="btnModTecnica" onclick="switchModule('tecnica', this)"><span class="lbl-full">📚 Técnica de Venta</span><span class="lbl-short">📚 Técnica</span></button>
-        <button class="module-tab mod-atencion" id="btnModAtencion" onclick="switchModule('atencion', this)"><span class="lbl-full">🎧 Historial de Auditorías <small>(llamada y chat)</small></span><span class="lbl-short">🎧 Auditorías</span></button>
+        <button class="module-tab mod-atencion" id="btnModAtencion" onclick="switchModule('atencion', this)"><span class="lbl-full">🎧 Historial de Auditorías</span><span class="lbl-short">🎧 Auditorías</span></button>
       </div>
       <div class="nav-tabs" id="navTabsPropuesta" style="display: flex;">
         <button class="tab-btn active" onclick="switchTab('tab-univ', this)">🏛️ Universidad</button>
@@ -1513,7 +1567,7 @@
     <div id="audLlamada">
     <div id="advisorDiagSummary"></div>
     <section class="zone zone-light" id="zonaPasos" aria-label="Estructura de atención">
-      <div class="zone-title"><span class="zone-ico">📞</span><span class="zone-title-text">Mis auditorías por paso · estructura de atención</span></div>
+      <div class="zone-title"><span class="zone-ico">📞</span><span class="zone-title-text">Mis auditorías por paso · estructura de atención</span><span class="zone-tools no-img"><button class="btn-ranking" onclick="openRanking()" title="Podio del equipo, cuadrantes y foco de acción">🏁 Ranking</button><button class="btn-icon" onclick="openEvaluadas()" title="Llamadas evaluadas por calidad: total, semana pasada y esta semana, por asesor" aria-label="Llamadas evaluadas por calidad">🎧</button></span></div>
       <div id="pasoTabs"></div>
       <div id="atencion-content"></div>
     </section>
@@ -1651,7 +1705,7 @@
   const freshEmbeddedData = db;
 
   /*==DATA_VERSION_START==*/
-  const DATA_VERSION = "2027-01-02T00:40:00.000Z";
+  const DATA_VERSION = "2027-01-02T07:40:00.000Z";
   /*==DATA_VERSION_END==*/
   /* 10/12/2026: mensajes cortos por defecto (más humanos) y opción 1 larga de Universidad/Modalidad reescrita.
      PV_CORTAS manda sobre el corte automático; si en modo edición se llena «corta» en la ficha, manda esa. */
@@ -1918,10 +1972,11 @@
       <div class="ac-nav"><button type="button" data-ac="ir" data-d="-1" ${pos <= 0 ? 'disabled' : ''}>‹ Anterior</button><button type="button" class="pri" data-ac="visto">${vistos[AUDC.sel] ? '↩ Quitar revisado' : '✓ Ya lo revisé · siguiente ›'}</button><button type="button" data-ac="ir" data-d="1" ${pos >= lista.length - 1 ? 'disabled' : ''}>Siguiente ›</button></div>`;
     const scroll = (el.querySelector('.ac-list') || {}).scrollTop || 0;
     el.className = ''; el.innerHTML = `
-      <div class="ac-head"><div><h2>💬 Tus chats revisados</h2><p>Del ${pvtE(AUDC.idx.desde)} al ${pvtE(AUDC.idx.hasta)} · con la conversación; los datos del cliente van en asteriscos.</p></div>
-        <div class="ac-seg"><button type="button" class="${esO ? 'on' : ''}" data-ac="tipo" data-t="o">🎯 Oportunidades <b>${nO}</b></button><button type="button" class="${esO ? '' : 'on'}" data-ac="tipo" data-t="f">💪 Fortalezas <b>${nF}</b></button></div></div>
-      <div class="ac-bar"><div class="ac-prog"><span style="width:${delTipo.length ? Math.round(nV / delTipo.length * 100) : 0}%"></span></div><small>Revisaste ${nV} de ${delTipo.length}</small></div>
-      <div class="ac-pats"><button type="button" class="${AUDC.pat ? '' : 'on'}" data-ac="pat" data-p="">Todos · ${delTipo.length}</button>${Object.keys(pats).sort((a, b) => pats[b] - pats[a]).map(p => `<button type="button" class="${AUDC.pat === p ? 'on' : ''}" data-ac="pat" data-p="${pvtE(p)}">${pvtE(p)} · ${pats[p]}</button>`).join('')}</div>
+      <div class="ac-head">
+        <div class="ac-seg"><button type="button" class="${esO ? 'on' : ''}" data-ac="tipo" data-t="o">🎯 Oportunidades <b>${nO}</b></button><button type="button" class="${esO ? '' : 'on'}" data-ac="tipo" data-t="f">💪 Fortalezas <b>${nF}</b></button></div>
+        <div class="ac-bar"><small>Revisaste <b>${nV}</b> de ${delTipo.length}</small><div class="ac-prog"><span style="width:${delTipo.length ? Math.round(nV / delTipo.length * 100) : 0}%"></span></div></div></div>
+      <p class="ac-sub">Chats del ${pvtE(AUDC.idx.desde)} al ${pvtE(AUDC.idx.hasta)} · con la conversación; los datos del cliente van en asteriscos.</p>
+      <div class="ac-fil"><span class="ac-fil-l">🔎 Ver casos de:</span><div class="ac-pats"><button type="button" class="${AUDC.pat ? '' : 'on'}" data-ac="pat" data-p="">Todos <b>${delTipo.length}</b></button>${Object.keys(pats).sort((a, b) => pats[b] - pats[a]).map(p => `<button type="button" class="${AUDC.pat === p ? 'on' : ''}" data-ac="pat" data-p="${pvtE(p)}">${pvtE(p)} <b>${pats[p]}</b></button>`).join('')}</div></div>
       <div class="ac-grid"><div class="ac-list">${lista.map(item).join('')}</div><div class="ac-det" id="acDet">${det}</div></div>`;
     const L = el.querySelector('.ac-list'); if (L) L.scrollTop = scroll;
   }
@@ -3427,6 +3482,22 @@
     // 17/11/2026: preguntas del paso (antes en «Recomendaciones que quedan») al lado del checklist
     const preg = paso.preguntas && Array.isArray(paso.preguntas.items) ? paso.preguntas.items.filter(Boolean) : [];
     const pregHTML = preg.length ? `<ol class="ev2-preg">${preg.map(q => `<li>${escapeHtmlPreserveNL(q)}</li>`).join('')}</ol>` : '<p class="ev2-empty">Sin preguntas cargadas para este paso.</p>';
+    // 02/01/2027 (Christopher): un solo panel compacto, por viñetas. Filas: esta llamada / lo que repites. Columnas: lo bueno / la oportunidad.
+    // Ya no van «Lo que faltó del checklist» ni el bloque de preguntas: las preguntas quedan plegadas dentro de «Lo que te faltó».
+    const vin = t => { let it = splitFeedbackItems(t).map(i => String(i).replace(/^\s*[-–•·*]\s*/, '').trim()).filter(Boolean); if (it.length < 2) it = String(it[0] || t || '').split(/(?<=[.;!?])\s+(?=[A-ZÁÉÍÓÚÑ¿¡])/).map(x => x.trim()).filter(Boolean); return `<ul>${it.map(i => `<li>${escapeHtmlPreserveNL(i)}</li>`).join('')}</ul>`; };
+    const pregDet = preg.length ? `<details class="ev3-pr"><summary>💡 Preguntas que te ayudan en este paso (${preg.length})</summary><ol>${preg.map(q => `<li>${escapeHtmlPreserveNL(q)}</li>`).join('')}</ol></details>` : '';
+    const repLi = (x, foco) => `<li class="${foco ? 'foco' : ''}"><span class="ev3-n">${x.n}/${patV2.total}</span><div><b>${escapeHtmlPreserveNL(x.tema)}</b>${foco ? ' <em>📍 aquí se concentra</em>' : ''}<small>${(x.fechas || []).map(f => String(f).slice(0, 5)).join(' · ')}${x.ultima ? ' · también en la última' : ''}</small></div></li>`;
+    const fecL = sel.entry.fecha ? ' · ' + String(sel.entry.fecha).slice(0, 5) : '';
+    let fila1;
+    if (sel.entry.row && sel.entry.row._textoAjeno) fila1 = `<div class="ev3-full"><p class="ev2-aviso">⚠️ El comentario de esta llamada está dirigido a <b>${escapeHtmlPreserveNL(sel.entry.row._textoAjeno)}</b>: parece copiado de otra evaluación. Lo ocultamos hasta que calidad lo corrija; tu puntaje sí es el de tu llamada.</p></div>`;
+    else if (st && (st.fortaleza || st.oportunidad)) fila1 = `<div class="ev3-cell good"><h5>✅ Lo que hiciste bien</h5>${st.fortaleza ? vin(st.fortaleza) : '<small>Sin anotación en esta llamada.</small>'}</div><div class="ev3-cell warn"><h5>🎯 Lo que te faltó</h5>${st.oportunidad ? vin(st.oportunidad) : '<small>Nada por corregir en esta llamada. 👏</small>'}${pregDet}</div>`;
+    else if (st && st.conclusion) fila1 = `<div class="ev3-full"><p class="ev2-concl">${st.rol === 'generico' ? 'Calidad no detalló este paso. <b>Lo que suele pasar:</b> ' : ''}${escapeHtmlPreserveNL(st.conclusion)}</p>${pregDet}</div>`;
+    else fila1 = `<div class="ev3-full"><p class="ev2-empty">${pct === null || pct === undefined ? 'Sin puntaje en esta llamada.' : 'Sin observaciones escritas en esta llamada.'}</p>${pregDet}</div>`;
+    const fila2 = patV2 ? `<div class="ev3-rl"><span>🔁 Lo que repites · tus ${patV2.total} auditorías de este paso</span></div>
+        <div class="ev3-cell good"><h5>🟢 Lo que repites bien</h5>${(patV2.bien || []).length ? `<ul class="ev3-rep">${patV2.bien.map(x => repLi(x, false)).join('')}</ul>` : '<small>Aún no hay algo bueno que se repita en este paso.</small>'}</div>
+        <div class="ev3-cell warn"><h5>🔴 Lo que repites por corregir</h5>${(patV2.mejorar || []).length ? `<ul class="ev3-rep">${patV2.mejorar.map((x, i) => repLi(x, i === 0)).join('')}</ul>` : '<small>Nada se repite 2 o más veces. 👏</small>'}</div>
+        ${(patV2.otroPaso || []).length ? `<div class="ev3-full ev3-otro">Calidad también anotó aquí temas de otro paso (se ven en su paso): ${patV2.otroPaso.map(o => `${escapeHtmlPreserveNL(o.tema)} (${o.n})`).join(' · ')}</div>` : ''}` : (patHTML ? `<div class="ev3-full">${patHTML}</div>` : '');
+    const panelHTML = `<section class="ev3"><div class="ev3-g"><div class="ev3-rl"><span>🔍 Lo que escuchó tu supervisor${fecL}</span></div>${fila1}${enf ? `<div class="ev3-full">${enf}</div>` : ''}${fila2}</div></section>`;
     const pctTxt = pct !== null && pct !== undefined ? Math.round(pct) + '%' : '—';
     const chips = [sel.entry.fecha ? `📅 Llamada del ${sel.entry.fecha}` : '', delta !== null ? `<span class="${deltaClass(delta)}">${deltaPhrase(delta, ' pts')}</span>` : 'Primera evaluación', avg !== null && avg !== undefined ? `Tu promedio: <b>${fmtPct(avg)}</b> (${history.length})` : '', weight ? `Pesa <b>${weight}%</b> de tu nota` : ''].filter(Boolean);
     return `
@@ -3437,11 +3508,7 @@
           <div class="ev2-ttl"><h3>Tu auditoría en ${STAGE_LABELS[stageKey] || 'este paso'}</h3><div class="ev2-chips">${chips.map(c => `<span>${c}</span>`).join('')}</div></div>
           <div class="eval-tools">${evalSelectorHTML(history, sel, '')}${btnImgHTML('Tu evaluación · ' + STAGE_LABELS[stageKey], nombreCorto(advisor))}</div>
         </div>
-        <section class="ev2-c obs ${obsCls}"><h4>🔍 Lo que escuchó tu supervisor</h4>${obsHTML}</section>
-        <div class="ev2-grid">
-          <section class="ev2-c ckc"><h4>📋 Lo que faltó del checklist</h4>${ckHTML}</section>
-          <section class="ev2-c prg"><h4>💬 Preguntas para usar en este paso</h4>${pregHTML}</section>
-        </div>
+        ${panelHTML}
         ${pracHTML}
         ${tecHTML}
         ${imgFootHTML()}
@@ -3490,7 +3557,9 @@
     persistState();
   }
   function zonaTituloHTML(key, ico) {
-    return `<div class="zone-title"><span class="zone-ico">${ico}</span><span class="zone-title-text" contenteditable="true" onblur="updateTituloZona('${key}', this.innerText)">${tituloZona(key)}</span></div>`;
+    // 02/01/2027: ya no hay «Mi resumen»; Ranking y 🎧 (llamadas evaluadas) van al lado del título de «Mis auditorías por paso».
+    const tools = key === 'pasos' ? '<span class="zone-tools no-img"><button class="btn-ranking" onclick="openRanking()" title="Podio del equipo, cuadrantes y foco de acción">🏁 Ranking</button><button class="btn-icon" onclick="openEvaluadas()" title="Llamadas evaluadas por calidad: total, semana pasada y esta semana, por asesor" aria-label="Llamadas evaluadas por calidad">🎧</button></span>' : '';
+    return `<div class="zone-title"><span class="zone-ico">${ico}</span><span class="zone-title-text" contenteditable="true" onblur="updateTituloZona('${key}', this.innerText)">${tituloZona(key)}</span>${tools}</div>`;
   }
   function pintarTitulosZona() {
     const zp = document.querySelector('#zonaPasos > .zone-title'); if (zp) zp.outerHTML = zonaTituloHTML('pasos', '📞');
