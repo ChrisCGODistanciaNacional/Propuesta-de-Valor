@@ -1256,6 +1256,92 @@
   .tec-card-n { font-size: 16px; font-weight: 700; color: var(--navy); margin: 1px 0 4px; }
   .tec-card-d { font-size: 13.5px; line-height: 1.5; color: var(--ink); } .tec-card-d b { color: var(--navy); }
   @media (max-width: 900px) { .ev2-grid { grid-template-columns: 1fr; } }
+
+  /* 01/01/2027 (Christopher): encabezado de extremo a extremo, con la misma distribución que la Biblioteca de Mensajes */
+  header { padding: 10px 20px 0; }
+  .header-container { max-width: none; }
+  .header-row-top, .header-row-bottom { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+  .header-row-top .header-right { margin-left: auto; }
+  .header-row-bottom .search-box { margin-left: auto; flex: 0 1 320px; max-width: 320px; }
+  @media (max-width: 700px) { .header-row-bottom .search-box { flex: 1 1 100%; max-width: none; margin-left: 0; } }
+
+  /* 01/01/2027 (Christopher): Proceso y Técnica de Venta más simple · práctica con voz */
+  .pvt-top { margin: 0 0 12px; } .pvt-top h1 { margin: 0; font-size: 21px; color: var(--navy); } .pvt-top p { margin: 3px 0 0; color: var(--muted); font-size: 13px; }
+  .pvt-obj .peso { display: inline-block; margin-left: 8px; background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 1px 9px; font-size: 11.5px; font-weight: 600; color: var(--muted); vertical-align: middle; }
+  .pvt-g { list-style: none; margin: 0 0 12px; padding: 0; counter-reset: g; }
+  .pvt-g li { counter-increment: g; position: relative; padding: 8px 0 8px 34px; border-bottom: 1px dashed var(--line); }
+  .pvt-g li:last-child { border-bottom: 0; }
+  .pvt-g li::before { content: counter(g); position: absolute; left: 0; top: 8px; width: 24px; height: 24px; border-radius: 50%; background: var(--navy); color: #fff; font-size: 12px; font-weight: 600; display: flex; align-items: center; justify-content: center; }
+  .pvt-g b { display: block; font-size: 13.5px; line-height: 1.35; color: var(--ink); }
+  .pvt-g span { display: block; margin-top: 3px; font-size: 12.5px; line-height: 1.4; color: #1F3A2B; background: var(--wa); border-radius: 10px 10px 10px 3px; padding: 5px 9px; }
+  .pvt-chd .cnt { margin-left: auto; width: auto !important; height: auto !important; background: #fff !important; border: 1px solid var(--line); border-radius: 999px !important; padding: 2px 9px; font-size: 11.5px !important; font-weight: 600; color: var(--gold-deep); white-space: nowrap; }
+  .pvt-prh small { color: var(--muted); font-size: 12.5px; }
+  .pvt-casos { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+  .pvt-caso { border: 1px solid #EBD9A6; background: #fff; border-radius: 999px; padding: 6px 12px; font: inherit; font-size: 12.5px; color: var(--ink-2); cursor: pointer; text-align: left; }
+  .pvt-caso b { color: var(--gold-deep); margin-right: 4px; }
+  .pvt-caso.on { background: var(--navy); border-color: var(--navy); color: #fff; } .pvt-caso.on b { color: var(--gold); }
+  .pvt-prc .row { display: flex; align-items: center; gap: 8px; }
+  .pvt-oir { flex: 0 0 auto; width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--line-strong); background: #fff; font-size: 16px; cursor: pointer; }
+  .pvt-rec { margin-top: 12px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .pvt-mic { display: inline-flex; align-items: center; gap: 8px; border: 0; border-radius: 999px; background: var(--navy); color: #fff; padding: 11px 20px; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; box-shadow: 0 4px 12px rgba(14,34,64,.18); }
+  .pvt-mic span { font-size: 18px; }
+  .pvt-recbar { display: inline-flex; align-items: center; gap: 10px; background: #fff; border: 1px solid #F3C2C9; border-radius: 999px; padding: 6px 8px 6px 14px; font-size: 13.5px; color: #8E1C2C; font-weight: 600; }
+  .pvt-recbar .dot { width: 10px; height: 10px; border-radius: 50%; background: #D7263D; animation: pvtPulse 1s infinite; }
+  @keyframes pvtPulse { 50% { opacity: .25; } }
+  .pvt-rec audio { height: 40px; max-width: 100%; flex: 1 1 220px; }
+  .pvt-note { margin: 8px 0 0; font-size: 11.5px; color: var(--muted); }
+  .pvt-note.err { color: #8E1C2C; }
+  .pvt-rev { margin: 10px 0 0; padding: 0; list-style: none; font-size: 12.5px; color: var(--ink-2); }
+  .pvt-rev li { padding: 3px 0 3px 22px; position: relative; line-height: 1.4; } .pvt-rev li::before { content: '☐'; position: absolute; left: 2px; color: var(--gold-deep); }
+  .pvt-revh { margin-top: 12px; font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+  @media (max-width: 640px) { .pvt-mic { width: 100%; justify-content: center; } .pvt-caso { flex: 1 1 100%; } }
+
+  /* 01/01/2027 23:20 (Christopher): el paso se ve más grande y menos estrecho · ventana de técnica guiada y con práctica de voz */
+  .main-content:has(#module-tecnica.active) { max-width: 1560px; }
+  .pvt-top h1 { font-size: 24px; } .pvt-top p { font-size: 14.5px; }
+  .pvt-steps { gap: 12px; margin-bottom: 16px; } .pvt-step { padding: 14px 16px; } .pvt-step b { font-size: 16px; } .pvt-step small { font-size: 12.5px; }
+  .pvt-step .sn { flex-basis: 32px; height: 32px; font-size: 15px; } .pvt-step .si { font-size: 24px; }
+  .pvt-card { padding: 24px 26px; }
+  .pvt-obj { padding: 16px 20px; margin-bottom: 18px; } .pvt-obj .ico { font-size: 34px; } .pvt-obj b { font-size: 20px; } .pvt-obj p { font-size: 15.5px; }
+  .pvt-cols { gap: 20px; grid-template-columns: 1fr 1.1fr 1fr; }
+  .pvt-colp > .pvt-chd { padding: 14px 18px; gap: 12px; } .pvt-colp > .pvt-chd > span { width: 38px; height: 38px; font-size: 20px; }
+  .pvt-colp > .pvt-chd b { font-size: 17px; } .pvt-colp > .pvt-chd small { font-size: 13px; }
+  .pvt-cb { padding: 18px; }
+  .pvt-g li { padding: 12px 0 12px 42px; } .pvt-g li::before { width: 28px; height: 28px; font-size: 13.5px; top: 11px; }
+  .pvt-g b { font-size: 16px; } .pvt-g span { font-size: 14.5px; padding: 8px 12px; margin-top: 6px; line-height: 1.45; }
+  .pvt-cols .pvt-acc summary { padding: 12px 14px; font-size: 15px; } .pvt-list { font-size: 14.5px; padding: 12px 16px 14px 34px; } .pvt-list li { margin: 7px 0; }
+  .tq-btn { padding: 14px 16px; margin-bottom: 10px; gap: 12px; } .tq-btn .tq-n { flex-basis: 26px; height: 26px; font-size: 13px; }
+  .tq-btn .tq-t b { font-size: 15.5px; } .tq-btn .tq-t small { font-size: 13.5px; } .tq-btn .tq-go { font-size: 13px; font-weight: 600; color: var(--navy); background: var(--gold-soft); border-radius: 999px; padding: 4px 10px; white-space: nowrap; }
+  .pvt-cols .pvt-vc { padding: 14px 16px; margin-bottom: 12px; } .pvt-vc .vi { width: 34px; height: 34px; font-size: 18px; } .pvt-vc b { font-size: 16px; }
+  .pvt-vc p { font-size: 14.5px; } .pvt-vc .vok, .pvt-vc .vno { font-size: 14px; padding: 8px 11px; }
+  .pvt-prac { padding: 20px 22px; margin-top: 18px; } .pvt-prh b { font-size: 18px; } .pvt-prh small { font-size: 14px; }
+  .pvt-caso { font-size: 14px; padding: 8px 14px; } .pvt-prc .bub { font-size: 17px; padding: 12px 16px; } .pvt-mod .bub2 { font-size: 15.5px; padding: 12px 16px; }
+  .pvt-mic { font-size: 15.5px; padding: 13px 24px; } .pvt-btn { font-size: 14px; padding: 10px 18px; } .pvt-note { font-size: 12.5px; } .pvt-rev { font-size: 14px; } .pvt-mt { font-size: 14px; } .pvt-modph { font-size: 14.5px; padding: 24px; }
+  .pvt-nav button { font-size: 14.5px; padding: 10px 18px; }
+  @media (max-width: 1100px) { .pvt-cols { grid-template-columns: 1fr; } }
+  @media (max-width: 640px) { .pvt-card { padding: 14px 12px; } .pvt-cb { padding: 14px 12px; } .pvt-prac { padding: 14px 12px; } .pvt-step { padding: 10px 12px; } .pvt-step b { font-size: 14px; } .pvt-step .si { font-size: 20px; } }
+  .tq-modal { max-width: 900px; }
+  .tq-box { padding: 22px 24px 24px; gap: 16px; }
+  .tq-h { font-size: 25px; } .tq-exp { font-size: 15.5px; }
+  .tq-st { display: flex; align-items: center; gap: 10px; margin: 6px 0 -4px; font-size: 16px; font-weight: 600; color: var(--navy); }
+  .tq-st i { flex: 0 0 28px; height: 28px; border-radius: 50%; background: var(--navy); color: var(--gold); font-style: normal; font-size: 14px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; }
+  .tq-when { font-size: 15px; padding: 12px 16px; }
+  .tq-frase { background: var(--navy); border-radius: 14px; padding: 18px 20px; display: flex; align-items: center; gap: 14px; }
+  .tq-frase q { flex: 1; color: #fff; font-size: 20px; font-weight: 600; line-height: 1.4; quotes: '«' '»'; }
+  .tq-frase .pvt-oir { background: var(--gold); border-color: var(--gold); }
+  .tq-como2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .tq-como2 .tq-c { padding: 12px 14px; flex-direction: row; gap: 10px; align-items: flex-start; } .tq-como2 .tq-c b { display: block; font-size: 12px; margin-bottom: 3px; } .tq-como2 .tq-c p { font-size: 14.5px; }
+  .tq-chat .msg { font-size: 15px; }
+  .tq-ok, .tq-no { font-size: 14.5px; padding: 12px 14px; } .tq-ok b, .tq-no b { font-size: 14.5px; }
+  .tq-prac { border: 1px solid #F1DFAE; background: linear-gradient(180deg, var(--gold-soft), #fff); border-radius: 14px; padding: 16px 18px; }
+  .tq-prac .pvt-prc { margin-bottom: 2px; }
+  .tq-cmp { margin-top: 12px; background: #fff; border: 1px dashed #EBD9A6; border-radius: 12px; padding: 12px 14px; font-size: 14.5px; line-height: 1.5; }
+  .tq-cmp b { color: var(--navy); }
+  .tq-mas { font-size: 14.5px; padding: 10px 14px; }
+  .tq-nav button { font-size: 14px; padding: 11px 12px; }
+  .tq-btn .tq-go em { font-style: normal; }
+  @media (max-width: 640px) { .tq-btn .tq-go em { display: none; } .tq-btn { padding: 12px; } }
+  @media (max-width: 640px) { .tq-como2 { grid-template-columns: 1fr; } .tq-frase q { font-size: 17px; } .tq-h { font-size: 20px; } .tq-box { padding: 14px 12px; } }
 </style>
 </head>
 <body>
@@ -1375,7 +1461,7 @@
   <!-- ===================== MÓDULO: TÉCNICA DE VENTA ===================== -->
   <div id="module-tecnica" class="module-panel">
     <div id="pvt-guia"></div>
-    <details class="pvt-fold" id="pvt-todas"><summary><span class="pvt-sec-n">3</span><span class="ft"><b>Todas las técnicas</b><small>Tu supervisor marca cada técnica cuando la escucha en tus llamadas · toca para ver</small></span></summary><div class="pvt-fold-body">
+    <details class="pvt-fold edit-only" id="pvt-todas"><summary><span class="pvt-sec-n">✏️</span><span class="ft"><b>Editar técnicas</b><small>Solo en modo edición · los asesores ven las técnicas dentro de cada paso</small></span></summary><div class="pvt-fold-body">
     <div class="tecnica-progress">
       <div class="tecnica-progress-main">
         <div class="tecnica-progress-text" id="tecnicaProgressText">🏆 0 de 33 técnicas dominadas</div>
@@ -4068,7 +4154,7 @@
     ['nombre','🪪','Personalización','Usa su nombre al inicio, en la propuesta y en el cierre.','«María, con lo que me contaste, esta modalidad te calza.»','No preguntar el nombre o repetirlo en cada frase.'],
     ['trato','🤝','Trato','Tú o usted según el cliente, igual toda la llamada.','Si te trata de usted, sigue de usted hasta el final.','Saltar de «usted» a «tú» a mitad de llamada.']
   ];
-  const PVT_VOZ_PASO = { paso1: ['energia','tono','nombre'], paso2: ['escucha','pausas','trato'], paso3: ['ritmo','modulacion','volumen'], paso4: ['pausas','volumen','positivo'] };
+  const PVT_VOZ_PASO = { paso1: ['energia','tono','nombre'], paso2: ['escucha','pausas','trato'], paso3: ['ritmo','modulacion','diccion'], paso4: ['volumen','positivo','muletillas'] };
   // Situaciones para practicar: [lo que dice el cliente, respuesta modelo, técnica]
   const PVT_PRACTICA = {
     paso1: [
@@ -4093,72 +4179,200 @@
       ['«Ok, me interesa.»','«¡Excelente, [nombre]! Ya que tienes todo claro, ¿iniciamos tu proceso ahora para que accedas al beneficio, verdad? Solo necesito validar tus nombres.»','tec_04']
     ]
   };
+  // 01/01/2027 (Christopher): guía corta de cada paso para capacitar. Cada micropaso = qué hacer + cómo suena.
+  // Va en el mismo orden que el checklist de Calidad (db.atencion.pasos[].checklist, que NO se toca: lo usa Auditorías);
+  // si el checklist cambia de cantidad, esta vista vuelve a mostrar el checklist tal cual.
+  const PVT_GUIA = {
+    paso1: { objetivo: 'Que quiera seguir escuchándote: saludo con energía, su nombre y su carrera.',
+      pasos: [
+        ['Saluda y preséntate', '«¡Hola, [nombre]! Te habla [tu nombre] de la Universidad Continental.»'],
+        ['Usa su nombre y su carrera', '«Vi que te interesa [carrera] a distancia.»'],
+        ['Suelta un diferencial UC', '«Llevas solo 3 cursos a la vez, con clases en vivo y grabadas.»'],
+        ['Haz las preguntas filtro', '«¿Sigue siendo [carrera]? ¿Cuántas horas a la semana tienes? ¿Aseguramos tu vacante?»']
+      ],
+      preguntas: ['¿Hablo con [nombre], quien se registró para [carrera]?', '¿Qué te animó a dejar tus datos?', '¿Hoy a qué te dedicas?', '¿Desde qué ciudad me hablas?'],
+      ideas: ['Sonríe antes de marcar: los primeros 10 segundos deciden.', 'Habla más lento al inicio: la calma suena a asesoría.', 'Si está ocupado, resuélvelo en dos minutos; no lo dejes para después.', 'No abras con precio ni promoción: primero la conversación.'] },
+    paso2: { objetivo: 'Entender su vida y su motivo antes de proponer. Preguntas abiertas; todavía no cierres.',
+      pasos: [
+        ['Pregunta por su trabajo y su motivo', '«¿En qué trabajas? ¿Qué te hizo decidir estudiar ahora?»'],
+        ['Descubre qué quiere lograr', '«Con el título en la mano, ¿qué cambia para ti?»'],
+        ['Detecta qué lo frenó antes', '«¿Ya intentaste estudiar? ¿Qué te frenó esa vez?»'],
+        ['Identifica quién paga', '«¿La inversión la asumes tú o te apoya tu familia?»']
+      ],
+      preguntas: ['¿En qué trabajas y en qué horario?', '¿Por qué ahora?', '¿Cuántas horas a la semana le dedicarías?', '¿Qué esperas lograr al terminar?', '¿Qué te preocupa de estudiar a distancia?'],
+      ideas: ['Una pregunta a la vez y espera 2 segundos.', 'Repite con sus palabras lo que te dijo.', 'Anota su meta tal como la dijo: la usarás en el cierre.', 'No resuelvas mientras indagas.', 'Busca su urgencia: un ascenso, un cambio de trabajo, una fecha.'] },
+    paso3: { objetivo: 'Conecta la carrera con lo que te contó, resuelve sus dudas y asegura el «sí» antes de cerrar.',
+      pasos: [
+        ['Resume la carrera', '«En [carrera] aprendes a…, dura [n] ciclos y la llevas a distancia. ¿Es lo que tenías en mente?»'],
+        ['Da 2 diferenciales UC', '«Como trabajas, tienes clases en vivo y también grabadas.»'],
+        ['Da 2 comparativos, con las certificaciones', '«Desde los primeros ciclos sumas certificaciones para tu CV.»'],
+        ['Valida que le sirve', '«¿Te ves estudiando después de tu turno? Entonces eso resuelve tu horario, ¿cierto?»'],
+        ['Escucha la objeción y responde con datos', '«Entiendo, te preocupa… Te cuento cómo lo resolvemos.»'],
+        ['Confirma que quedó claro', '«Hasta aquí, ¿qué duda te queda?»']
+      ],
+      preguntas: ['Con lo que te conté, ¿te sirve para lo que quieres lograr?', '¿Qué parte te genera duda?', '¿Qué necesitas para decidir empezar este ciclo?', '¿Iniciamos tu postulación?'],
+      ideas: ['Orden: lo que busca → cómo la carrera lo logra → el beneficio vigente.', 'Cada característica termina en «y eso para ti significa…».', 'Ante una objeción, primero pregunta: responder rápido suena a defensa.', 'No critiques a otra universidad: compara con datos.', 'Dos argumentos conectados valen más que diez de memoria.', 'Si no sabes un dato, confírmalo; no improvises.'] },
+    paso4: { objetivo: 'Pide la decisión en esta misma llamada y deja tu nombre y tu WhatsApp.',
+      pasos: [
+        ['Si lo va a pensar: descubre qué falta y que guarde tu contacto', '«¿Qué te falta para decidir hoy? Guárdame como [tu nombre] UC.»'],
+        ['Si se preinscribió: felicita y refuerza', '«¡Felicitaciones, [nombre]! Diste el paso más importante. Ahora sigue…»'],
+        ['Recuerda tu nombre y tu WhatsApp', '«Soy [tu nombre] de la UC; este es mi WhatsApp.»'],
+        ['Deja la puerta abierta', '«Cualquier duda me escribes por aquí y la resolvemos.»']
+      ],
+      preguntas: ['¿Qué te falta para iniciar tu preinscripción hoy?', '¿Dejamos tu vacante reservada y te explico el siguiente paso?', 'Aparte de eso, ¿hay algo más que te frene?', '¿Me guardas como [tu nombre] UC?'],
+      ideas: ['Pide la decisión cuando pregunte por fechas, cuotas o requisitos.', 'Después de pedir, calla.', '«Lo voy a pensar» es una objeción sin nombre: pregunta qué va a pensar.', 'Cumple lo que prometes al despedirte.', 'Tipifica en el CRM apenas cuelgues.'] }
+  };
   let pvtPaso = (() => { try { return localStorage.getItem('pvt_paso') || 'paso1'; } catch (e) { return 'paso1'; } })();
-  let pvtSub = (() => { try { return localStorage.getItem('pvt_sub') || 'proceso'; } catch (e) { return 'proceso'; } })();
-  let pvtPr = 0, pvtVer = false, pvtTxt = '';
+  let pvtPr = 0, pvtVer = false;
+  // Práctica con voz: el asesor graba su respuesta, se escucha y la compara con la respuesta modelo. El audio vive solo en esta pestaña (no se guarda ni se envía).
+  let pvtRec = 'idle', pvtUrl = '', pvtMR = null, pvtT0 = 0, pvtTick = null, pvtMicErr = '', pvtCtx = 'paso';
+  function pvtPinta() { if (pvtCtx === 'tec') tqPintaPrac(); else renderGuiaVenta(true); }
   const pvtE = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  function pvtIrPaso(k) { pvtPaso = k; pvtPr = 0; pvtVer = false; pvtTxt = ''; try { localStorage.setItem('pvt_paso', k); } catch (e) {} renderGuiaVenta(); const el = document.getElementById('pvt-pasos'); if (el && el.getBoundingClientRect().top < 0) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
-  function pvtIrSub(k) { pvtSub = k; try { localStorage.setItem('pvt_sub', k); } catch (e) {} renderGuiaVenta(); }
-  function pvtOtra() { const L = PVT_PRACTICA[pvtPaso] || []; pvtPr = L.length ? (pvtPr + 1) % L.length : 0; pvtVer = false; pvtTxt = ''; renderGuiaVenta(); }
-  function pvtMostrar() { const t = document.querySelector('.pvt-ta'); pvtTxt = t ? t.value : ''; pvtVer = true; renderGuiaVenta(); }
-  function renderGuiaVenta() {
+  function pvtLimpiar() {
+    try { if (pvtMR && pvtMR.state !== 'inactive') { pvtMR.onstop = null; pvtMR.stream.getTracks().forEach(t => t.stop()); pvtMR.stop(); } } catch (e) {}
+    try { if (window.speechSynthesis) speechSynthesis.cancel(); } catch (e) {}
+    clearInterval(pvtTick); pvtMR = null;
+    if (pvtUrl) { try { URL.revokeObjectURL(pvtUrl); } catch (e) {} }
+    pvtUrl = ''; pvtRec = 'idle'; pvtVer = false; pvtMicErr = '';
+  }
+  function pvtIrPaso(k) { pvtLimpiar(); pvtCtx = 'paso'; pvtPaso = k; pvtPr = 0; try { localStorage.setItem('pvt_paso', k); } catch (e) {} renderGuiaVenta(true); const el = document.getElementById('pvt-pasos'); if (el && el.getBoundingClientRect().top < 0) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  function pvtCaso(n) { pvtLimpiar(); pvtCtx = 'paso'; pvtPr = n; renderGuiaVenta(true); }
+  function pvtVerModelo() { pvtVer = true; pvtPinta(); }
+  function pvtRepetir() { const v = pvtVer; pvtLimpiar(); pvtVer = v; pvtGrabar(pvtCtx); }
+  function pvtOir(txt) {
+    try {
+      if (!window.speechSynthesis) return;
+      if (txt == null) { const c = (PVT_PRACTICA[pvtPaso] || [])[pvtPr]; if (!c) return; txt = c[0]; }
+      speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(String(txt).replace(/[«»*]/g, '').replace(/\[[^\]]*\]/g, ''));
+      const v = speechSynthesis.getVoices().filter(x => /^es/i.test(x.lang)); const pe = v.find(x => /es[-_](PE|419|MX|US)/i.test(x.lang)) || v[0];
+      if (pe) u.voice = pe; u.lang = pe ? pe.lang : 'es-PE'; u.rate = 1;
+      speechSynthesis.speak(u);
+    } catch (e) {}
+  }
+  async function pvtGrabar(ctx) {
+    if (ctx === 'tec' || ctx === 'paso') { if (ctx !== pvtCtx && pvtRec !== 'idle') { const o = pvtCtx; pvtLimpiar(); pvtCtx = o; pvtPinta(); } pvtCtx = ctx; }
+    pvtMicErr = '';
+    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !window.MediaRecorder) { pvtMicErr = 'Este navegador no permite grabar. Dilo en voz alta y compara con la respuesta modelo.'; pvtVer = true; pvtPinta(); return; }
+    let stream;
+    try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); }
+    catch (e) { pvtMicErr = 'No se pudo usar el micrófono. Dale permiso en el candado 🔒 de la barra de direcciones y vuelve a intentar.'; pvtPinta(); return; }
+    try {
+      const mr = new MediaRecorder(stream), partes = [];
+      mr.ondataavailable = ev => { if (ev.data && ev.data.size) partes.push(ev.data); };
+      mr.onstop = () => {
+        clearInterval(pvtTick); stream.getTracks().forEach(t => t.stop());
+        if (pvtUrl) { try { URL.revokeObjectURL(pvtUrl); } catch (e) {} }
+        pvtUrl = URL.createObjectURL(new Blob(partes, { type: mr.mimeType || 'audio/webm' }));
+        pvtRec = 'done'; pvtVer = true; pvtMR = null; pvtPinta();
+      };
+      pvtMR = mr; mr.start(); pvtRec = 'rec'; pvtT0 = Date.now(); pvtPinta();
+      clearInterval(pvtTick);
+      pvtTick = setInterval(() => {
+        const seg = Math.floor((Date.now() - pvtT0) / 1000), t = document.getElementById('pvtTimer');
+        if (t) t.textContent = Math.floor(seg / 60) + ':' + String(seg % 60).padStart(2, '0');
+        if (seg >= 90) pvtParar();   // tope de 90 s por respuesta
+      }, 500);
+    } catch (e) { try { stream.getTracks().forEach(t => t.stop()); } catch (x) {} pvtMicErr = 'No se pudo iniciar la grabación en este navegador.'; pvtRec = 'idle'; pvtPinta(); }
+  }
+  function pvtParar() { try { if (pvtMR && pvtMR.state !== 'inactive') pvtMR.stop(); } catch (e) {} }
+  function renderGuiaVenta(porUsuario) {
     const el = document.getElementById('pvt-guia'); if (!el) return;
+    // Si la página se refresca sola (datos nuevos) mientras el asesor se está escuchando, no se corta su audio.
+    if (!porUsuario) { const au = el.querySelector('.pvt-rec audio'); if (au && !au.paused) return; }
     const P = ((db.atencion && db.atencion.pasos) || []).filter(p => STAGE_KEYS.includes(p.id));
     if (!P.length) { el.innerHTML = ''; return; }
     if (!P.some(p => p.id === pvtPaso)) pvtPaso = P[0].id;
     const vozDe = k => PVT_VOZ.find(v => v[0] === k);
     const i = P.findIndex(p => p.id === pvtPaso), p = P[i];
+    const G = PVT_GUIA[p.id], usaG = !!(G && Array.isArray(p.checklist) && G.pasos.length === p.checklist.length);
     const tecs = (db.tecnicas || []).filter(t => etapaDeTecnica(t) === p.id);
     const lista = arr => (arr || []).filter(Boolean).map(x => `<li>${pvtE(x)}</li>`).join('');
-    const fold = (ico, titulo, arr) => (arr && arr.length) ? `<details class="pvt-acc"><summary><span class="ai">${ico}</span><span class="at">${titulo}</span><span class="ac">${arr.length}</span></summary><ul class="pvt-list">${lista(arr)}</ul></details>` : '';
-    const preg = p.preguntas && Array.isArray(p.preguntas.items) ? p.preguntas.items : [];
+    const fold = (ico, titulo, arr, abierto) => (arr && arr.length) ? `<details class="pvt-acc"${abierto ? ' open' : ''}><summary><span class="ai">${ico}</span><span class="at">${titulo}</span><span class="ac">${arr.length}</span></summary><ul class="pvt-list">${lista(arr)}</ul></details>` : '';
+    const preg = usaG ? G.preguntas : (p.preguntas && Array.isArray(p.preguntas.items) ? p.preguntas.items : []);
+    const ideas = usaG ? G.ideas : p.ideas;
+    const objetivo = usaG ? G.objetivo : p.objetivo;
     const vozCard = v => `<div class="pvt-vc"><div class="vh"><span class="vi">${v[1]}</span><b>${pvtE(v[2])}</b></div><p>${pvtE(v[3])}</p><div class="vok">✔ ${pvtE(v[4])}</div><div class="vno">✘ ${pvtE(v[5])}</div></div>`;
-    const procHTML = `<ol class="pvt-ck">${lista(p.checklist)}</ol><div class="pvt-accs">${fold('💬', 'Preguntas que funcionan', preg)}${fold('▶️', 'Cómo practicarlo', p.practica)}${fold('💡', 'Ideas para hacerlo mejor', p.ideas)}</div>`;
-    const tecHTML = tecs.map((t, n) => { const dom = typeof isTecnicaUnlocked === 'function' && isTecnicaUnlocked(t.id); const fr = t.truco && t.truco.frase;
-        return `<button type="button" class="tq-btn${dom ? ' dom' : ''}" onclick="abrirTecnica('${t.id}')"><span class="tq-n">${n + 1}</span><span class="tq-t"><b>${pvtE(t.titulo)}</b>${fr ? `<small>«${pvtE(fr)}»</small>` : ''}</span>${dom ? '<span class="dm">✓</span>' : ''}<span class="tq-go" aria-hidden="true">🎬</span></button>`; }).join('') || '<p class="pvt-hint">Aún no hay técnicas en este paso.</p>';
-    const vozHTML = (PVT_VOZ_PASO[p.id] || []).map(vozDe).filter(Boolean).map(vozCard).join('');
-    const L = PVT_PRACTICA[p.id] || []; const c = L.length ? L[pvtPr % L.length] : null; const tc = c ? (db.tecnicas || []).find(x => x.id === c[2]) : null;
-    const pracHTML = !c ? '' : `<div class="pvt-prac"><div class="pvt-prh"><b>🎯 Practica este paso</b><span class="pvt-cnt">Situación ${(pvtPr % L.length) + 1} de ${L.length}</span></div>
-        <div class="pvt-prg"><div><div class="pvt-prc"><span class="who">El cliente dice</span><div class="bub">${pvtE(c[0])}</div></div>
-          <textarea class="pvt-ta" rows="2" placeholder="¿Qué le responderías? Escríbelo o dilo en voz alta (no se guarda)">${pvtE(pvtTxt)}</textarea>
-          <div class="pvt-pb">${pvtVer ? '' : '<button class="pvt-btn pri" onclick="pvtMostrar()">Ver respuesta modelo</button>'}<button class="pvt-btn" onclick="pvtOtra()">Otra situación ↻</button></div></div>
-        <div>${pvtVer ? `<div class="pvt-mod"><span class="who">Respuesta modelo</span><div class="bub2">${pvtE(c[1])}</div>${tc ? `<div class="pvt-mt">Técnica: <button type="button" class="tq-link" onclick="abrirTecnica('${tc.id}')">${pvtE(tc.titulo)} 🎬</button></div>` : ''}</div>` : '<div class="pvt-modph">Primero piensa tu respuesta; luego compárala con la respuesta modelo.</div>'}</div></div></div>`;
+    const pasosHTML = usaG ? `<ol class="pvt-g">${G.pasos.map(x => `<li><b>${pvtE(x[0])}</b><span>${pvtE(x[1])}</span></li>`).join('')}</ol>` : `<ol class="pvt-ck">${lista(p.checklist)}</ol>`;
+    const procHTML = `${pasosHTML}<div class="pvt-accs">${fold('💬', 'Preguntas que funcionan', preg, true)}${fold('💡', 'Ideas para hacerlo mejor', ideas, false)}</div>`;
+    const esDom = t => typeof isTecnicaUnlocked === 'function' && isTecnicaUnlocked(t.id);
+    const nDom = tecs.filter(esDom).length;
+    const tecHTML = tecs.map((t, n) => { const dom = esDom(t); const fr = t.truco && t.truco.frase;
+        return `<button type="button" class="tq-btn${dom ? ' dom' : ''}" onclick="abrirTecnica('${t.id}')"><span class="tq-n">${n + 1}</span><span class="tq-t"><b>${pvtE(t.titulo)}</b>${fr ? `<small>«${pvtE(fr)}»</small>` : ''}</span>${dom ? '<span class="dm">✓</span>' : ''}<span class="tq-go" aria-hidden="true"><em>Ver y practicar </em>›</span></button>`; }).join('') || '<p class="pvt-hint">Aún no hay técnicas en este paso.</p>';
+    const voces = (PVT_VOZ_PASO[p.id] || []).map(vozDe).filter(Boolean);
+    const vozHTML = voces.map(vozCard).join('');
+    const L = PVT_PRACTICA[p.id] || []; if (pvtPr >= L.length) pvtPr = 0;
+    const c = L.length ? L[pvtPr] : null; const tc = c ? (db.tecnicas || []).find(x => x.id === c[2]) : null;
+    const puedeOir = !!window.speechSynthesis;
+    const recHTML = pvtRec === 'rec'
+      ? `<div class="pvt-recbar"><span class="dot"></span>Grabando <span id="pvtTimer">0:00</span><button class="pvt-btn pri" onclick="pvtParar()">⏹ Terminar</button></div>`
+      : pvtRec === 'done'
+        ? `<audio controls src="${pvtUrl}" aria-label="Tu respuesta grabada"></audio><button class="pvt-btn" onclick="pvtRepetir()">↻ Grabar otra vez</button>`
+        : `<button class="pvt-mic" onclick="pvtGrabar('paso')"><span>🎙️</span>Grabar mi respuesta</button>${pvtVer ? '' : '<button class="pvt-btn" onclick="pvtVerModelo()">Ver respuesta modelo</button>'}`;
+    const notaHTML = pvtMicErr ? `<p class="pvt-note err">${pvtE(pvtMicErr)}</p>` : `<p class="pvt-note">${pvtRec === 'done' ? 'Escúchate y compárate con la respuesta modelo.' : 'Responde en voz alta, como en una llamada.'} Tu audio no se guarda ni se envía.</p>`;
+    const modHTML = pvtVer
+      ? `<div class="pvt-mod"><span class="who">Respuesta modelo</span><div class="bub2">${pvtE(c[1])}</div>${tc ? `<div class="pvt-mt">Técnica: <button type="button" class="tq-link" onclick="abrirTecnica('${tc.id}')">${pvtE(tc.titulo)} 🎬</button></div>` : ''}
+          <div class="pvt-revh">Al escucharte, revisa</div><ul class="pvt-rev"><li>¿Respondiste a lo que dijo el cliente?</li><li>¿Terminaste con una pregunta o con el siguiente paso?</li>${voces.length ? `<li>¿Sonó como pide este paso? ${voces.map(v => pvtE(v[2])).join(' · ')}</li>` : ''}</ul></div>`
+      : '<div class="pvt-modph">Primero responde con tu voz; luego compárate con la respuesta modelo.</div>';
+    const pracHTML = !c ? '' : `<div class="pvt-prac"><div class="pvt-prh"><b>🎙️ Practica con tu voz</b><small>Elige un caso, responde y escúchate.</small></div>
+        <div class="pvt-casos">${L.map((x, n) => `<button type="button" class="pvt-caso${n === pvtPr ? ' on' : ''}" onclick="pvtCaso(${n})"><b>${n + 1}</b>${pvtE(String(x[0]).replace(/[«»]/g, ''))}</button>`).join('')}</div>
+        <div class="pvt-prg"><div><div class="pvt-prc"><span class="who">El cliente dice</span><div class="row"><div class="bub">${pvtE(c[0])}</div>${puedeOir ? '<button type="button" class="pvt-oir" onclick="pvtOir()" title="Escuchar al cliente" aria-label="Escuchar al cliente">🔊</button>' : ''}</div></div>
+          <div class="pvt-rec">${recHTML}</div>${notaHTML}</div>
+        <div>${modHTML}</div></div></div>`;
     el.innerHTML = `
-      <div class="pvt-hero">
-        <div><h1>📚 Proceso y Técnica Venta</h1><p>Cómo llevamos una venta consultiva en CGO Distancia.</p></div>
-        <div class="pvt-niv"><span><b>1</b> Proceso · el qué</span><span><b>2</b> Técnica · el cómo</span><span><b>3</b> Comunicación · cómo suena</span></div>
-      </div>
-      <div class="pvt-sec" id="pvt-pasos"><span class="pvt-sec-n">1</span><div><h2>Los 4 pasos de la venta</h2><p>Elige un paso: verás qué hacer, qué técnicas usar, cómo debe sonar y una situación para practicar. El % es lo que pesa en tu auditoría.</p></div></div>
+      <div class="pvt-top" id="pvt-pasos"><h1>📚 Proceso y Técnica de Venta</h1><p>Elige un paso: qué hacer, cómo lograrlo, cómo debe sonar… y practícalo con tu voz.</p></div>
       <div class="pvt-steps">${P.map((q, j) => `<button class="pvt-step${q.id === p.id ? ' on' : ''}" onclick="pvtIrPaso('${q.id}')"><span class="sn">${j + 1}</span><span class="st"><b>${pvtE(q.titulo)}</b><small>${STAGE_PESO[q.id] ? STAGE_PESO[q.id] + '% de la nota' : ''}</small></span><span class="si">${pvtE(q.icono || '')}</span></button>`).join('')}</div>
       <div class="pvt-card">
-        <div class="pvt-obj"><span class="ico">${pvtE(p.icono || '🎯')}</span><div><b>Paso ${i + 1} · ${pvtE(p.titulo)}</b><p>${pvtE(p.objetivo)}</p></div></div>
+        <div class="pvt-obj"><span class="ico">${pvtE(p.icono || '🎯')}</span><div><b>Paso ${i + 1} · ${pvtE(p.titulo)}</b><p>${pvtE(objetivo)}</p></div></div>
         <div class="pvt-cols">
-          <section class="pvt-colp c1"><div class="pvt-chd"><span>📋</span><div><b>Proceso</b><small>Qué tiene que pasar</small></div></div><div class="pvt-cb">${procHTML}</div></section>
-          <section class="pvt-colp c2"><div class="pvt-chd"><span>🏆</span><div><b>Técnicas · ${tecs.length}</b><small>Cómo lograrlo · toca una y mira cómo se usa</small></div></div><div class="pvt-cb">${tecHTML}</div></section>
+          <section class="pvt-colp c1"><div class="pvt-chd"><span>📋</span><div><b>Proceso</b><small>Qué hacer y cómo suena</small></div></div><div class="pvt-cb">${procHTML}</div></section>
+          <section class="pvt-colp c2"><div class="pvt-chd"><span>🏆</span><div><b>Técnicas · ${tecs.length}</b><small>Cómo lograrlo · toca una para verla y practicarla</small></div>${nDom ? `<span class="cnt">✓ ${nDom} de ${tecs.length}</span>` : ''}</div><div class="pvt-cb">${tecHTML}</div></section>
           <section class="pvt-colp c3"><div class="pvt-chd"><span>🎙️</span><div><b>Comunicación</b><small>Cómo debe sonar</small></div></div><div class="pvt-cb">${vozHTML}</div></section>
         </div>
         ${pracHTML}
         <div class="pvt-nav"><button ${i === 0 ? 'disabled' : ''} onclick="pvtIrPaso('${(P[i - 1] || {}).id}')">← ${pvtE((P[i - 1] || {}).titulo || '')}</button><button ${i === P.length - 1 ? 'disabled' : ''} onclick="pvtIrPaso('${(P[i + 1] || {}).id}')">${pvtE((P[i + 1] || {}).titulo || '')} →</button></div>
-      </div>
-      <details class="pvt-fold"><summary><span class="pvt-sec-n">2</span><span class="ft"><b>Comunicación: los 12 temas de voz y trato</b><small>Lo que Calidad escucha en tu llamada · toca para ver</small></span></summary>
-        <div class="pvt-fold-body"><div class="pvt-vgrid">${PVT_VOZ.map(vozCard).join('')}</div></div></details>`;
+      </div>`;
   }
+
 
   // ===================== 🎬 CÓMO SE USA (06/12/2026) =====================
   // Ventana por técnica: cuándo usarla, el truco (frase · tono · forma), la llamada de ejemplo con la frase clave
   // resaltada, la señal de que funcionó, qué evitar y más ejemplos. Se navega ◀ ▶ dentro del mismo paso.
   let tecAbierta = null;
   function tqMarca(s) { return pvtE(s).replace(/\*([^*]+)\*/g, '<mark class="tq-k">$1</mark>'); }
+  // 01/01/2027: la ventana va en 4 pasos (cuándo · qué decir · cómo suena · practícala con tu voz).
+  function tqClienteDe(t) {
+    const d = Array.isArray(t.dialogo) ? t.dialogo : [];
+    const k = d.findIndex(x => x.quien !== 'cliente' && /\*/.test(x.texto || ''));
+    for (let j = (k < 0 ? d.length : k) - 1; j >= 0; j--) if (d[j].quien === 'cliente') return d[j].texto;
+    return '';
+  }
+  function tqPintaPrac() {
+    const el = document.getElementById('tqPrac'), t = (db.tecnicas || []).find(x => x.id === tecAbierta); if (!el || !t) return;
+    const cli = tqClienteDe(t), fr = (t.truco && t.truco.frase) || '';
+    const recHTML = pvtRec === 'rec'
+      ? `<div class="pvt-recbar"><span class="dot"></span>Grabando <span id="pvtTimer">0:00</span><button class="pvt-btn pri" onclick="pvtParar()">⏹ Terminar</button></div>`
+      : pvtRec === 'done'
+        ? `<audio controls src="${pvtUrl}" aria-label="Tu respuesta grabada"></audio><button class="pvt-btn" onclick="pvtRepetir()">↻ Grabar otra vez</button>`
+        : `<button class="pvt-mic" onclick="pvtGrabar('tec')"><span>🎙️</span>Grabar mi respuesta</button>`;
+    const nota = pvtMicErr ? `<p class="pvt-note err">${pvtE(pvtMicErr)}</p>` : `<p class="pvt-note">${pvtRec === 'done' ? 'Escúchate: repite hasta que te suene natural.' : 'Responde en voz alta con la técnica, como en una llamada.'} Tu audio no se guarda ni se envía.</p>`;
+    const cmp = pvtRec === 'done' || pvtVer ? `<div class="tq-cmp">${fr ? `<b>¿Dijiste algo como…?</b> «${pvtE(fr)}»<br>` : ''}${t.truco && t.truco.tono ? `<b>¿Sonó así?</b> ${pvtE(t.truco.tono)}` : ''}</div>` : '';
+    el.innerHTML = `${cli ? `<div class="pvt-prc"><span class="who">El cliente dice</span><div class="row"><div class="bub">«${pvtE(cli)}»</div>${window.speechSynthesis ? `<button type="button" class="pvt-oir" onclick="pvtOir(tqClienteDe((db.tecnicas||[]).find(x=>x.id===tecAbierta)))" title="Escuchar al cliente" aria-label="Escuchar al cliente">🔊</button>` : ''}</div></div>` : ''}
+      <div class="pvt-rec">${recHTML}</div>${nota}${cmp}`;
+  }
   function abrirTecnica(id) {
     const t = (db.tecnicas || []).find(x => x.id === id); if (!t) return;
-    tecAbierta = id;
+    const sucio = pvtRec !== 'idle' && pvtCtx === 'paso';
+    pvtLimpiar(); if (sucio) renderGuiaVenta(true);
+    pvtCtx = 'tec'; tecAbierta = id;
     const k = etapaDeTecnica(t), lista = (db.tecnicas || []).filter(x => etapaDeTecnica(x) === k), i = lista.findIndex(x => x.id === id);
     const prev = lista[i - 1], next = lista[i + 1], nro = STAGE_KEYS.indexOf(k) + 1;
     const tr = t.truco || {}, dlg = Array.isArray(t.dialogo) ? t.dialogo : [], ej = (Array.isArray(t.ejemplos) ? t.ejemplos : []).filter(Boolean);
     const yo = getSelectedAdvisor() ? primerNombre(getSelectedAdvisor()) : 'Asesor/a';
     const dom = typeof isTecnicaUnlocked === 'function' && isTecnicaUnlocked(t.id);
-    const chat = dlg.length ? `<div class="chat tq-chat" role="list">${dlg.map(x => { const cli = x.quien === 'cliente'; return `<div class="msg ${cli ? 'cliente' : 'asesor'}" role="listitem"><span class="msg-who">${cli ? 'Cliente' : pvtE(yo)}</span><span class="msg-text">${tqMarca(x.texto)}</span></div>`; }).join('')}</div><p class="tq-ley"><mark class="tq-k">Resaltado</mark> = donde está el truco</p>` : '';
-    document.getElementById('tecTitle').textContent = '🎬 Cómo se usa';
+    const chat = dlg.length ? `<div class="chat tq-chat" role="list">${dlg.map(x => { const cli = x.quien === 'cliente'; return `<div class="msg ${cli ? 'cliente' : 'asesor'}" role="listitem"><span class="msg-who">${cli ? 'Cliente' : pvtE(yo)}</span><span class="msg-text">${tqMarca(x.texto)}</span></div>`; }).join('')}</div><p class="tq-ley"><mark class="tq-k">Resaltado</mark> = donde está la técnica</p>` : '';
+    let n = 0; const st = txt => `<div class="tq-st"><i>${++n}</i>${txt}</div>`;
+    document.getElementById('tecTitle').textContent = '🎬 Aprende la técnica';
     document.getElementById('tecBody').innerHTML = `
       <section class="tq-box" data-capturable>
         <div class="img-head"><span class="img-head-brand"><span class="brand-mark"></span>Propuesta de Valor · CGO Distancia</span><span class="img-head-who"></span><span class="img-head-title"></span></div>
@@ -4168,30 +4382,33 @@
         </div>
         <h3 class="tq-h">${pvtE(t.titulo)}</h3>
         <p class="tq-exp">${pvtE(t.explicacion !== undefined ? t.explicacion : (t.descripcion || ''))}</p>
-        ${t.cuando ? `<div class="tq-when"><span>⏱️</span><div><b>Cuándo usarla</b>${pvtE(t.cuando)}</div></div>` : ''}
-        ${tr.frase || tr.tono || tr.forma ? `<div class="tq-truco">
-          ${tr.frase ? `<div class="tq-c fr"><span class="tq-ci">💬</span><b>La frase</b><q>${pvtE(tr.frase)}</q></div>` : ''}
-          ${tr.tono ? `<div class="tq-c"><span class="tq-ci">🎙️</span><b>El tono</b><p>${pvtE(tr.tono)}</p></div>` : ''}
-          ${tr.forma ? `<div class="tq-c"><span class="tq-ci">🧩</span><b>La forma</b><p>${pvtE(tr.forma)}</p></div>` : ''}
+        ${t.cuando ? `${st('Úsala cuando…')}<div class="tq-when"><span>⏱️</span><div>${pvtE(t.cuando)}</div></div>` : ''}
+        ${tr.frase ? `${st('Di esto')}<div class="tq-frase"><q>${pvtE(tr.frase)}</q>${window.speechSynthesis ? `<button type="button" class="pvt-oir no-img" onclick="pvtOir((((db.tecnicas||[]).find(x=>x.id===tecAbierta)||{}).truco||{}).frase)" title="Escuchar la frase" aria-label="Escuchar la frase">🔊</button>` : ''}</div>` : ''}
+        ${tr.tono || tr.forma ? `<div class="tq-como2">
+          ${tr.tono ? `<div class="tq-c"><span class="tq-ci">🎙️</span><div><b>Cómo suena</b><p>${pvtE(tr.tono)}</p></div></div>` : ''}
+          ${tr.forma ? `<div class="tq-c"><span class="tq-ci">🧩</span><div><b>Cómo se arma</b><p>${pvtE(tr.forma)}</p></div></div>` : ''}
         </div>` : ''}
-        ${chat ? `<div class="tq-sec">📞 Así suena en la llamada</div>${chat}` : ''}
+        ${chat ? `${st('Mírala en una llamada')}${chat}` : ''}
         ${(t.senal || (t.errores || []).length) ? `<div class="tq-two">
           ${t.senal ? `<div class="tq-ok"><b>✅ Funcionó si…</b><p>${pvtE(t.senal)}</p></div>` : ''}
           ${(t.errores || []).length ? `<div class="tq-no"><b>🚫 Evita</b><ul>${t.errores.map(e => `<li>${pvtE(e)}</li>`).join('')}</ul></div>` : ''}
         </div>` : ''}
-        ${ej.length ? `<details class="tq-mas no-img"><summary>💡 Más ejemplos · ${ej.length}</summary><ul>${ej.map(e => `<li>${pvtE(e)}</li>`).join('')}</ul></details>` : ''}
+        <div class="no-img">${st('Ahora tú: practícala con tu voz')}</div>
+        <div class="tq-prac no-img" id="tqPrac"></div>
+        ${ej.length ? `<details class="tq-mas no-img"><summary>💡 Más formas de decirlo · ${ej.length}</summary><ul>${ej.map(e => `<li>${pvtE(e)}</li>`).join('')}</ul></details>` : ''}
       </section>
       <div class="tq-nav">
         <button ${prev ? `onclick="abrirTecnica('${prev.id}')"` : 'disabled'}>◀ ${prev ? pvtE(prev.titulo) : ''}</button>
         <span>${i + 1} de ${lista.length}</span>
         <button ${next ? `onclick="abrirTecnica('${next.id}')"` : 'disabled'}>${next ? pvtE(next.titulo) : ''} ▶</button>
       </div>`;
+    tqPintaPrac();
     const modal = document.getElementById('tecModal'); modal.classList.add('open'); document.body.classList.add('modal-open');
     const box = modal.querySelector('.modal'); if (box) box.scrollTop = 0;
   }
   function cerrarTecnica() {
     const modal = document.getElementById('tecModal'); if (!modal || !modal.classList.contains('open')) return;
-    modal.classList.remove('open'); tecAbierta = null;
+    modal.classList.remove('open'); tecAbierta = null; pvtLimpiar(); pvtCtx = 'paso';
     if (!document.querySelector('.modal-backdrop.open')) document.body.classList.remove('modal-open');
   }
   document.addEventListener('keydown', function (e) {
