@@ -1342,6 +1342,30 @@
   .tq-btn .tq-go em { font-style: normal; }
   @media (max-width: 640px) { .tq-btn .tq-go em { display: none; } .tq-btn { padding: 12px; } }
   @media (max-width: 640px) { .tq-como2 { grid-template-columns: 1fr; } .tq-frase q { font-size: 17px; } .tq-h { font-size: 20px; } .tq-box { padding: 14px 12px; } }
+
+  /* 01/01/2027 23:30 (Christopher): arriba marca + tu nombre + buscador; abajo «Elige la pestaña» con los módulos, igual que la Biblioteca */
+  .header-row-top { padding-bottom: 10px; }
+  .header-row-top .advisor-select-box { max-width: 320px; } .header-row-top .advisor-select-box select { max-width: 270px; }
+  .header-row-top .search-box { flex: 1 1 220px; max-width: 360px; margin: 0; }
+  .header-row-bottom { padding: 10px 0; border-top: 1px solid var(--navy-line); }
+  .header-row-bottom { justify-content: flex-start; }
+  @media (max-width: 640px) { .header-row-bottom .module-tabs { order: 0; } .header-row-bottom .nav-tabs { order: 1; } }
+  .hdr-lbl { font-size: 13px; color: rgba(255,255,255,.72); white-space: nowrap; }
+  .module-tab small { font-weight: 400; opacity: .8; font-size: .88em; }
+  .header-row-bottom .nav-tabs { margin-left: 6px; padding-left: 14px; border-left: 1px solid var(--navy-line); }
+  @media (max-width: 700px) { .hdr-lbl { display: none; } .header-row-bottom .nav-tabs { margin-left: 0; padding-left: 0; border-left: 0; flex-basis: 100%; } .header-row-top .advisor-select-box { max-width: 100%; flex: 1 1 100%; order: 5; } .header-row-top .advisor-select-box select { max-width: none; width: 100%; } .header-row-top .search-box { order: 6; flex-basis: 100%; max-width: none; } }
+  /* técnicas clave + casos de auditoría + cambio llamada / chat */
+  .pvt-clave { font-size: 13.5px; font-weight: 600; color: var(--gold-deep); margin: 0 0 4px; } .pvt-clave-p { margin: 0 0 12px; font-size: 13.5px; color: var(--muted); line-height: 1.4; }
+  .tq-btn.clave { border-left-color: var(--navy); background: #F7F9FC; } .tq-btn.clave .tq-n { background: var(--gold); color: var(--navy); }
+  .pvt-mas { margin-top: 6px; } .pvt-mas > summary { cursor: pointer; list-style: none; font-size: 14.5px; font-weight: 600; color: var(--navy); padding: 12px 14px; border: 1px dashed var(--line-strong); border-radius: 12px; margin-bottom: 10px; display: flex; align-items: center; }
+  .pvt-mas > summary::-webkit-details-marker { display: none; } .pvt-mas > summary::after { content: '＋'; margin-left: auto; color: var(--muted); } .pvt-mas[open] > summary::after { content: '－'; }
+  .pvt-caso i { font-style: normal; font-size: 11px; margin-left: 6px; background: var(--gold-soft); color: var(--gold-deep); border-radius: 999px; padding: 1px 7px; } .pvt-caso.on i { background: rgba(255,255,255,.16); color: var(--gold); }
+  .aud-sw { display: inline-flex; gap: 4px; background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 4px; margin: 0 0 14px; }
+  .aud-sw button { border: 0; background: transparent; border-radius: 999px; padding: 9px 20px; font: inherit; font-size: 14.5px; font-weight: 600; color: var(--ink-2); cursor: pointer; }
+  .aud-sw button.on { background: var(--navy); color: #fff; } .aud-sw small { font-weight: 500; font-size: 11px; background: var(--gold-soft); color: var(--gold-deep); border-radius: 999px; padding: 1px 7px; margin-left: 4px; }
+  .aud-chat { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 34px 28px; text-align: center; }
+  .aud-chat .big { font-size: 44px; } .aud-chat h2 { margin: 8px 0 6px; font-size: 22px; color: var(--navy); } .aud-chat p { margin: 0 auto; max-width: 620px; font-size: 15px; line-height: 1.55; color: var(--ink-2); }
+  .aud-chat ul { list-style: none; padding: 0; margin: 18px auto 0; max-width: 560px; display: grid; gap: 8px; text-align: left; } .aud-chat li { background: var(--paper); border-radius: 12px; padding: 10px 14px; font-size: 14.5px; }
 </style>
 </head>
 <body>
@@ -1357,10 +1381,14 @@
   <div class="header-container">
     <div class="header-row-top">
       <div class="brand"><span class="brand-mark"></span>Propuesta de Valor<small>CGO Distancia</small></div>
-      <div class="module-tabs">
-        <button class="module-tab mod-propuesta active" id="btnModPropuesta" onclick="switchModule('propuesta', this)"><span class="lbl-full">🏛️ Propuesta de Valor</span><span class="lbl-short">🏛️ Propuesta</span></button>
-        <button class="module-tab mod-tecnica" id="btnModTecnica" onclick="switchModule('tecnica', this)"><span class="lbl-full">📚 Proceso y Técnica Venta</span><span class="lbl-short">📚 Proceso</span></button>
-        <button class="module-tab mod-atencion" id="btnModAtencion" onclick="switchModule('atencion', this)"><span class="lbl-full">🎧 Historial de Auditorías</span><span class="lbl-short">🎧 Auditorías</span></button>
+      <div class="advisor-select-box" title="Tu nombre decide qué diagnóstico y técnicas dominadas ves">
+          <span>👤</span>
+          <select id="advisorSelect" onchange="onAdvisorChange(this.value)" aria-label="Selecciona tu nombre">
+            <option value="">Selecciona tu nombre...</option>
+          </select>
+      </div>
+      <div class="search-box">
+        <input type="text" id="liveSearchInput" placeholder="🔍 Buscar una palabra clave..." oninput="triggerSearch(this.value)" aria-label="Buscar">
       </div>
       <div class="header-right">
         <button class="btn-admin pv-top-btn" id="btnTop" onclick="abrirMasUsado()" title="Los mensajes que más está usando el equipo esta semana" aria-label="Lo más usado">🔥 <span class="pv-top-lbl">Lo más usado</span></button>
@@ -1369,19 +1397,16 @@
       </div>
     </div>
     <div class="header-row-bottom" id="headerRowBottom">
-      <div class="advisor-select-box" title="Tu nombre decide qué diagnóstico y técnicas dominadas ves">
-          <span>👤</span>
-          <select id="advisorSelect" onchange="onAdvisorChange(this.value)" aria-label="Selecciona tu nombre">
-            <option value="">Selecciona tu nombre...</option>
-          </select>
+      <span class="hdr-lbl">Elige la pestaña:</span>
+      <div class="module-tabs">
+        <button class="module-tab mod-propuesta active" id="btnModPropuesta" onclick="switchModule('propuesta', this)"><span class="lbl-full">🏛️ Propuesta de Valor</span><span class="lbl-short">🏛️ Propuesta</span></button>
+        <button class="module-tab mod-tecnica" id="btnModTecnica" onclick="switchModule('tecnica', this)"><span class="lbl-full">📚 Técnica de Venta</span><span class="lbl-short">📚 Técnica</span></button>
+        <button class="module-tab mod-atencion" id="btnModAtencion" onclick="switchModule('atencion', this)"><span class="lbl-full">🎧 Historial de Auditorías <small>(llamada y chat)</small></span><span class="lbl-short">🎧 Auditorías</span></button>
       </div>
       <div class="nav-tabs" id="navTabsPropuesta" style="display: flex;">
         <button class="tab-btn active" onclick="switchTab('tab-univ', this)">🏛️ Universidad</button>
         <button class="tab-btn" onclick="switchTab('tab-modalidad', this)">💻 Modalidad Distancia</button>
         <button class="tab-btn" onclick="switchTab('tab-carreras', this)">🎓 Carreras</button>
-      </div>
-      <div class="search-box">
-        <input type="text" id="liveSearchInput" placeholder="🔍 Buscar una palabra clave..." oninput="triggerSearch(this.value)" aria-label="Buscar">
       </div>
     </div>
   </div>
@@ -1446,6 +1471,9 @@
 
   <!-- ===================== MÓDULO: ESTRUCTURA DE ATENCIÓN ===================== -->
   <div id="module-atencion" class="module-panel">
+    <div class="aud-sw" role="tablist" aria-label="Tipo de auditoría"><button type="button" class="on" id="audBtnLlamada" onclick="audModo('llamada')">📞 Llamadas</button><button type="button" id="audBtnChat" onclick="audModo('chat')">💬 Chats <small>pronto</small></button></div>
+    <div id="audChat" class="aud-chat" hidden><div class="big">💬</div><h2>Tus chats, muy pronto</h2><p>Aquí vas a ver los chats del mes que revisamos contigo, igual que tus llamadas.</p><ul><li>🎯 <b>Oportunidades:</b> el chat, qué faltó y la frase que lo resuelve.</li><li>💪 <b>Fortalezas:</b> los chats que atendiste bien, para repetirlos.</li><li>✅ Marcas cada uno cuando ya lo aplicaste.</li></ul></div>
+    <div id="audLlamada">
     <div id="advisorDiagSummary"></div>
     <section class="zone zone-light" id="zonaPasos" aria-label="Estructura de atención">
       <div class="zone-title"><span class="zone-ico">📞</span><span class="zone-title-text">Mis auditorías por paso · estructura de atención</span></div>
@@ -1456,6 +1484,7 @@
       <div class="zone-title"><span class="zone-ico">🧰</span><span class="zone-title-text">Recomendaciones que quedan</span></div>
       <div id="atencion-kit"></div>
     </section>
+    </div>
   </div>
 
   <!-- ===================== MÓDULO: TÉCNICA DE VENTA ===================== -->
@@ -1746,13 +1775,14 @@
     document.getElementById('navTabsPropuesta').style.display = (modId === 'propuesta') ? 'flex' : 'none';
     document.getElementById('filterBarPropuesta').style.display = 'none'; // 12/12: filtros por tipo de cliente retirados («¿Qué dijo el cliente?» los reemplaza)
     document.getElementById('dudaBar').style.display = (modId === 'propuesta') ? '' : 'none';
-    document.getElementById('headerRowBottom').style.display = (modId === 'publicar') ? 'none' : '';
+    document.getElementById('headerRowBottom').style.display = '';
     if (modId === 'publicar') { updateHeaderCount(); renderFotosAdmin(); }
     if (modId !== 'propuesta') { try { asegurarDatos(); } catch (e) {} }
     try { pvPintarBusqueda(); } catch (e) {}
     window.scrollTo({ top: 0 });
   }
 
+  function audModo(m) { const ch = m === 'chat'; document.getElementById('audChat').hidden = !ch; document.getElementById('audLlamada').hidden = ch; document.getElementById('audBtnChat').classList.toggle('on', ch); document.getElementById('audBtnLlamada').classList.toggle('on', !ch); }
   function switchTab(tabId, btn) {
     document.querySelectorAll('#module-propuesta .view-panel').forEach(p => p.classList.remove('active'));
     document.querySelectorAll('#navTabsPropuesta .tab-btn').forEach(b => b.classList.remove('active'));
@@ -4171,12 +4201,16 @@
     paso3: [
       ['«Está muy caro.»','«Te entiendo. Justo por eso te conviene decidir esta semana: hay descuento en la matrícula y en tus cuotas, y además te llevas el Ciclo Nexus y el Taller de Excel certificado sin costo adicional. Si esperas, pierdes esos beneficios y un ciclo más sin tu título. ¿Lo dejamos asegurado hoy?»','tec_06'],
       ['«No sé si lo virtual es bueno.»','«Es la duda más común, por eso te cuento: tienes clases en vivo y grabadas, biblioteca digital las 24 horas y un asesor de acompañamiento desde la primera semana. Además, la UC tiene la certificación ANECA para programas a distancia.»','tec_08'],
-      ['«En otra universidad me sale más barato.»','«Está bien comparar. Te pido que compares tres cosas: certificación internacional, que ya lleves certificados desde el primer año y el acompañamiento. Cuando ingreses a tu aula vas a ver la diferencia desde la primera semana.»','tec_07']
+      ['«En otra universidad me sale más barato.»','«Está bien comparar. Te pido que compares tres cosas: certificación internacional, que ya lleves certificados desde el primer año y el acompañamiento. Cuando ingreses a tu aula vas a ver la diferencia desde la primera semana.»','tec_07'],
+      ['«¿Cuántos años me van a convalidar?»','«Eso lo define el área académica cuando revisa tus sílabos, así que no te adelanto años para no fallarte. Lo que sí hacemos hoy es dejar lista tu evaluación para que tu expediente entre a revisión. ¿Tienes tus sílabos o tu certificado a la mano?»','tec_34',1],
+      ['«¿Y si falto a clases?»','«Las clases son en vivo y quedan grabadas para repasar. Cómo se considera la asistencia lo define el reglamento de cada curso, y eso te lo envío por escrito. ¿Qué días se te complicarían?»','tec_08',1]
     ],
     paso4: [
       ['«Lo voy a pensar.»','«Claro, es una decisión importante. Aparte de pensarlo, ¿qué es lo único que te impediría rendir tu evaluación mañana?»','tec_14'],
       ['«Tengo que consultarlo con mi esposa.»','«Me parece muy bien que lo decidan juntos. ¿Está por ahí? Ponla en altavoz dos minutos y le cuento el beneficio de hoy, así no se lo explicas de segunda mano.»','tec_14'],
-      ['«Ok, me interesa.»','«¡Excelente, [nombre]! Ya que tienes todo claro, ¿iniciamos tu proceso ahora para que accedas al beneficio, verdad? Solo necesito validar tus nombres.»','tec_04']
+      ['«Ok, me interesa.»','«¡Excelente, [nombre]! Ya que tienes todo claro, ¿iniciamos tu proceso ahora para que accedas al beneficio, verdad? Solo necesito validar tus nombres.»','tec_04'],
+      ['«¿Cuánto tengo que pagar primero?»','«Te envío ahora el desglose oficial y lo leemos juntos, con los requisitos y la nota mínima de tu evaluación. ¿Lo recibes por este mismo número?»','tec_10',1],
+      ['«Ya, entonces quedamos así.»','«Perfecto, [nombre]. Tu evaluación es el [día] a las [hora]. Te atendió [tu nombre], de la Universidad Continental. Te transfiero a una encuesta breve sobre mi atención.»','tec_16',1]
     ]
   };
   // 01/01/2027 (Christopher): guía corta de cada paso para capacitar. Cada micropaso = qué hacer + cómo suena.
@@ -4222,6 +4256,9 @@
       preguntas: ['¿Qué te falta para iniciar tu preinscripción hoy?', '¿Dejamos tu vacante reservada y te explico el siguiente paso?', 'Aparte de eso, ¿hay algo más que te frene?', '¿Me guardas como [tu nombre] UC?'],
       ideas: ['Pide la decisión cuando pregunte por fechas, cuotas o requisitos.', 'Después de pedir, calla.', '«Lo voy a pensar» es una objeción sin nombre: pregunta qué va a pensar.', 'Cumple lo que prometes al despedirte.', 'Tipifica en el CRM apenas cuelgues.'] }
   };
+  // 01/01/2027: técnicas clave por paso = las que atacan lo que más falla en las auditorías del equipo (25–31/12: 94 llamadas, 20 asesores).
+  const PVT_CLAVE = { paso1: ['tec_19', 'tec_18', 'tec_12'], paso2: ['tec_09', 'tec_22', 'tec_10'], paso3: ['tec_27', 'tec_29', 'tec_30'], paso4: ['tec_16', 'tec_14', 'tec_34'] };
+  const PVT_CLAVE_POR = { paso1: 'En auditoría casi nadie dice un diferencial UC al inicio.', paso2: 'La indagación es lo que menos se cumple en auditoría.', paso3: 'En auditoría casi nadie valida que le sirve ni confirma que quedó claro.', paso4: 'En auditoría el cierre sale sin día, hora ni siguiente paso.' };
   let pvtPaso = (() => { try { return localStorage.getItem('pvt_paso') || 'paso1'; } catch (e) { return 'paso1'; } })();
   let pvtPr = 0, pvtVer = false;
   // Práctica con voz: el asesor graba su respuesta, se escucha y la compara con la respuesta modelo. El audio vive solo en esta pestaña (no se guarda ni se envía).
@@ -4297,8 +4334,13 @@
     const procHTML = `${pasosHTML}<div class="pvt-accs">${fold('💬', 'Preguntas que funcionan', preg, true)}${fold('💡', 'Ideas para hacerlo mejor', ideas, false)}</div>`;
     const esDom = t => typeof isTecnicaUnlocked === 'function' && isTecnicaUnlocked(t.id);
     const nDom = tecs.filter(esDom).length;
-    const tecHTML = tecs.map((t, n) => { const dom = esDom(t); const fr = t.truco && t.truco.frase;
-        return `<button type="button" class="tq-btn${dom ? ' dom' : ''}" onclick="abrirTecnica('${t.id}')"><span class="tq-n">${n + 1}</span><span class="tq-t"><b>${pvtE(t.titulo)}</b>${fr ? `<small>«${pvtE(fr)}»</small>` : ''}</span>${dom ? '<span class="dm">✓</span>' : ''}<span class="tq-go" aria-hidden="true"><em>Ver y practicar </em>›</span></button>`; }).join('') || '<p class="pvt-hint">Aún no hay técnicas en este paso.</p>';
+    const tqBtn = (t, n, clave) => { const dom = esDom(t); const fr = t.truco && t.truco.frase;
+        return `<button type="button" class="tq-btn${dom ? ' dom' : ''}${clave ? ' clave' : ''}" onclick="abrirTecnica('${t.id}')"><span class="tq-n">${clave ? '⭐' : n + 1}</span><span class="tq-t"><b>${pvtE(t.titulo)}</b>${fr ? `<small>«${pvtE(fr)}»</small>` : ''}</span>${dom ? '<span class="dm">✓</span>' : ''}<span class="tq-go" aria-hidden="true"><em>Ver y practicar </em>›</span></button>`; };
+    const idsClave = (PVT_CLAVE[p.id] || []).filter(id => tecs.some(t => t.id === id));
+    const tClave = idsClave.map(id => tecs.find(t => t.id === id)), tResto = tecs.filter(t => !idsClave.includes(t.id));
+    const tecHTML = !tecs.length ? '<p class="pvt-hint">Aún no hay técnicas en este paso.</p>'
+      : !tClave.length ? tecs.map((t, n) => tqBtn(t, n)).join('')
+      : `<p class="pvt-clave">⭐ Empieza por estas ${tClave.length}</p><p class="pvt-clave-p">${pvtE(PVT_CLAVE_POR[p.id] || '')}</p>${tClave.map((t, n) => tqBtn(t, n, true)).join('')}${tResto.length ? `<details class="pvt-mas"><summary>Más técnicas · ${tResto.length}</summary>${tResto.map((t, n) => tqBtn(t, n)).join('')}</details>` : ''}`;
     const voces = (PVT_VOZ_PASO[p.id] || []).map(vozDe).filter(Boolean);
     const vozHTML = voces.map(vozCard).join('');
     const L = PVT_PRACTICA[p.id] || []; if (pvtPr >= L.length) pvtPr = 0;
@@ -4315,12 +4357,12 @@
           <div class="pvt-revh">Al escucharte, revisa</div><ul class="pvt-rev"><li>¿Respondiste a lo que dijo el cliente?</li><li>¿Terminaste con una pregunta o con el siguiente paso?</li>${voces.length ? `<li>¿Sonó como pide este paso? ${voces.map(v => pvtE(v[2])).join(' · ')}</li>` : ''}</ul></div>`
       : '<div class="pvt-modph">Primero responde con tu voz; luego compárate con la respuesta modelo.</div>';
     const pracHTML = !c ? '' : `<div class="pvt-prac"><div class="pvt-prh"><b>🎙️ Practica con tu voz</b><small>Elige un caso, responde y escúchate.</small></div>
-        <div class="pvt-casos">${L.map((x, n) => `<button type="button" class="pvt-caso${n === pvtPr ? ' on' : ''}" onclick="pvtCaso(${n})"><b>${n + 1}</b>${pvtE(String(x[0]).replace(/[«»]/g, ''))}</button>`).join('')}</div>
+        <div class="pvt-casos">${L.map((x, n) => `<button type="button" class="pvt-caso${n === pvtPr ? ' on' : ''}" onclick="pvtCaso(${n})"><b>${n + 1}</b>${pvtE(String(x[0]).replace(/[«»]/g, ''))}${x[3] ? '<i>de auditoría</i>' : ''}</button>`).join('')}</div>
         <div class="pvt-prg"><div><div class="pvt-prc"><span class="who">El cliente dice</span><div class="row"><div class="bub">${pvtE(c[0])}</div>${puedeOir ? '<button type="button" class="pvt-oir" onclick="pvtOir()" title="Escuchar al cliente" aria-label="Escuchar al cliente">🔊</button>' : ''}</div></div>
           <div class="pvt-rec">${recHTML}</div>${notaHTML}</div>
         <div>${modHTML}</div></div></div>`;
     el.innerHTML = `
-      <div class="pvt-top" id="pvt-pasos"><h1>📚 Proceso y Técnica de Venta</h1><p>Elige un paso: qué hacer, cómo lograrlo, cómo debe sonar… y practícalo con tu voz.</p></div>
+      <div class="pvt-top" id="pvt-pasos"><h1>📚 Técnica de Venta</h1><p>Elige un paso: qué hacer, cómo lograrlo, cómo debe sonar… y practícalo con tu voz.</p></div>
       <div class="pvt-steps">${P.map((q, j) => `<button class="pvt-step${q.id === p.id ? ' on' : ''}" onclick="pvtIrPaso('${q.id}')"><span class="sn">${j + 1}</span><span class="st"><b>${pvtE(q.titulo)}</b><small>${STAGE_PESO[q.id] ? STAGE_PESO[q.id] + '% de la nota' : ''}</small></span><span class="si">${pvtE(q.icono || '')}</span></button>`).join('')}</div>
       <div class="pvt-card">
         <div class="pvt-obj"><span class="ico">${pvtE(p.icono || '🎯')}</span><div><b>Paso ${i + 1} · ${pvtE(p.titulo)}</b><p>${pvtE(objetivo)}</p></div></div>
