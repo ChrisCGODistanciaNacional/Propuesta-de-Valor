@@ -1366,6 +1366,38 @@
   .aud-chat { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 34px 28px; text-align: center; }
   .aud-chat .big { font-size: 44px; } .aud-chat h2 { margin: 8px 0 6px; font-size: 22px; color: var(--navy); } .aud-chat p { margin: 0 auto; max-width: 620px; font-size: 15px; line-height: 1.55; color: var(--ink-2); }
   .aud-chat ul { list-style: none; padding: 0; margin: 18px auto 0; max-width: 560px; display: grid; gap: 8px; text-align: left; } .aud-chat li { background: var(--paper); border-radius: 12px; padding: 10px 14px; font-size: 14.5px; }
+
+  .ev2-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin-top: 4px; }
+  .ev2-two .ev2-fo { margin-top: 0; padding: 14px 16px; font-size: 14.5px; line-height: 1.5; } .ev2-two .ev2-fo > span { font-size: 14px; margin-bottom: 6px; }
+  .ev2-two .ev2-fo.good { border-left: 4px solid var(--good); } .ev2-two .ev2-fo.warn { border-left: 4px solid #E0952B; }
+  .ac-nav button:disabled { opacity: 1 !important; color: #B6BFCC; cursor: default; }
+  /* 💬 chats revisados por asesor */
+  .main-content:has(#module-atencion.active #audChat:not([hidden])) { max-width: 1560px; }
+  .ac-head { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 10px; } .ac-head h2 { margin: 0; font-size: 22px; color: var(--navy); } .ac-head p { margin: 2px 0 0; color: var(--muted); font-size: 13.5px; }
+  .ac-seg { margin-left: auto; display: inline-flex; gap: 4px; background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 4px; }
+  .ac-seg button { border: 0; background: transparent; border-radius: 999px; padding: 9px 16px; font: inherit; font-size: 14.5px; font-weight: 600; color: var(--ink-2); cursor: pointer; } .ac-seg button b { margin-left: 4px; background: var(--paper); border-radius: 999px; padding: 1px 8px; font-size: 12.5px; }
+  .ac-seg button.on { background: var(--navy); color: #fff; } .ac-seg button.on b { background: var(--gold); color: var(--navy); }
+  .ac-bar { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; } .ac-prog { flex: 1; height: 8px; background: #E3E8F0; border-radius: 999px; overflow: hidden; } .ac-prog span { display: block; height: 100%; background: var(--good); border-radius: 999px; } .ac-bar small { color: var(--muted); font-size: 12.5px; white-space: nowrap; }
+  .ac-pats { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; } .ac-pats button { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 6px 12px; font: inherit; font-size: 13px; color: var(--ink-2); cursor: pointer; } .ac-pats button.on { background: var(--gold-soft); border-color: var(--gold); color: var(--navy); font-weight: 600; }
+  .ac-grid { display: grid; grid-template-columns: 340px 1fr; gap: 16px; align-items: start; }
+  .ac-list { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 8px; max-height: calc(100vh - 210px); overflow-y: auto; position: sticky; top: 130px; }
+  .ac-it { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; border: 0; background: transparent; border-radius: 12px; padding: 10px; font: inherit; color: var(--ink); cursor: pointer; }
+  .ac-it:hover { background: var(--paper); } .ac-it.on { background: var(--navy); color: #fff; }
+  .ac-it .ck { flex: 0 0 24px; height: 24px; border-radius: 50%; border: 2px solid var(--line-strong); display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; }
+  .ac-it.ok .ck { background: var(--good); border-color: var(--good); color: #fff; } .ac-it.ok:not(.on) .tx b { color: var(--muted); font-weight: 500; }
+  .ac-it .tx { min-width: 0; } .ac-it b { display: block; font-size: 14px; line-height: 1.3; } .ac-it small { display: block; font-size: 12px; color: var(--muted); margin-top: 1px; } .ac-it.on small { color: rgba(255,255,255,.72); }
+  .ac-det { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px; min-width: 0; }
+  .ac-dh { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; } .ac-dh h3 { margin: 0; font-size: 21px; color: var(--navy); }
+  .ac-tag { border-radius: 999px; padding: 4px 12px; font-size: 13px; font-weight: 600; } .ac-tag.o { background: #FFF1DA; color: #8A4B00; } .ac-tag.f { background: var(--good-bg); color: #145C3B; } .ac-tag.al { background: var(--bad-bg); color: #8E1C2C; }
+  .ac-meta { display: flex; gap: 8px 16px; flex-wrap: wrap; align-items: center; margin: 10px 0 14px; font-size: 13.5px; color: var(--ink-2); }
+  .ac-id { margin-left: auto; background: var(--paper); border-radius: 999px; padding: 4px 6px 4px 12px; display: inline-flex; align-items: center; gap: 8px; } .ac-id button { border: 0; background: var(--navy); color: #fff; border-radius: 999px; padding: 4px 12px; font: inherit; font-size: 12.5px; cursor: pointer; }
+  .ac-two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; } .ac-q, .ac-h { border-radius: 12px; padding: 12px 14px; font-size: 14.5px; line-height: 1.5; } .ac-q b, .ac-h b { display: block; margin-bottom: 4px; font-size: 13.5px; } .ac-q p, .ac-h p { margin: 0; }
+  .ac-q { background: #FFF8DC; border-left: 4px solid var(--gold); } .ac-h.o { background: #E9F2FF; border-left: 4px solid #3B7DD8; } .ac-h.f { background: var(--good-bg); border-left: 4px solid var(--good); }
+  .ac-tb { margin: 10px 0 0; font-size: 13.5px; color: var(--ink-2); }
+  .ac-conv { margin: 14px 0 0; padding: 14px; } .ac-conv .msg { font-size: 14.5px; } .ac-bot { align-self: center; max-width: 80%; text-align: center; font-size: 12.5px; color: #5B6B79; background: rgba(255,255,255,.6); border-radius: 10px; padding: 5px 12px; white-space: pre-wrap; }
+  .ac-nav { display: flex; gap: 10px; margin-top: 16px; position: sticky; bottom: 10px; } .ac-nav button { flex: 1; border: 1px solid var(--line-strong); background: #fff; border-radius: 999px; padding: 12px 14px; font: inherit; font-size: 14.5px; font-weight: 600; color: var(--navy); cursor: pointer; box-shadow: 0 4px 14px rgba(14,34,64,.10); }
+  .ac-nav button.pri { flex: 2; background: var(--navy); color: #fff; border-color: var(--navy); } .ac-nav button:disabled { opacity: .4; cursor: default; }
+  @media (max-width: 900px) { .ac-grid { grid-template-columns: 1fr; } .ac-list { position: static; max-height: 240px; } .ac-two { grid-template-columns: 1fr; } .ac-seg { margin-left: 0; width: 100%; } .ac-seg button { flex: 1; padding: 9px 8px; font-size: 13.5px; } .ac-id { margin-left: 0; } .ac-det { padding: 14px 12px; } .ac-nav button { padding: 11px 8px; font-size: 13px; } }
 </style>
 </head>
 <body>
@@ -1471,8 +1503,8 @@
 
   <!-- ===================== MÓDULO: ESTRUCTURA DE ATENCIÓN ===================== -->
   <div id="module-atencion" class="module-panel">
-    <div class="aud-sw" role="tablist" aria-label="Tipo de auditoría"><button type="button" class="on" id="audBtnLlamada" onclick="audModo('llamada')">📞 Llamadas</button><button type="button" id="audBtnChat" onclick="audModo('chat')">💬 Chats <small>pronto</small></button></div>
-    <div id="audChat" class="aud-chat" hidden><div class="big">💬</div><h2>Tus chats, muy pronto</h2><p>Aquí vas a ver los chats del mes que revisamos contigo, igual que tus llamadas.</p><ul><li>🎯 <b>Oportunidades:</b> el chat, qué faltó y la frase que lo resuelve.</li><li>💪 <b>Fortalezas:</b> los chats que atendiste bien, para repetirlos.</li><li>✅ Marcas cada uno cuando ya lo aplicaste.</li></ul></div>
+    <div class="aud-sw" role="tablist" aria-label="Tipo de auditoría"><button type="button" class="on" id="audBtnLlamada" onclick="audModo('llamada')">📞 Llamadas</button><button type="button" id="audBtnChat" onclick="audModo('chat')">💬 Chats</button></div>
+    <div id="audChat" hidden></div>
     <div id="audLlamada">
     <div id="advisorDiagSummary"></div>
     <section class="zone zone-light" id="zonaPasos" aria-label="Estructura de atención">
@@ -1614,7 +1646,7 @@
   const freshEmbeddedData = db;
 
   /*==DATA_VERSION_START==*/
-  const DATA_VERSION = "2026-12-13T05:00:00.000Z";
+  const DATA_VERSION = "2027-01-01T23:50:00.000Z";
   /*==DATA_VERSION_END==*/
   /* 10/12/2026: mensajes cortos por defecto (más humanos) y opción 1 larga de Universidad/Modalidad reescrita.
      PV_CORTAS manda sobre el corte automático; si en modo edición se llena «corta» en la ficha, manda esa. */
@@ -1782,7 +1814,73 @@
     window.scrollTo({ top: 0 });
   }
 
-  function audModo(m) { const ch = m === 'chat'; document.getElementById('audChat').hidden = !ch; document.getElementById('audLlamada').hidden = ch; document.getElementById('audBtnChat').classList.toggle('on', ch); document.getElementById('audBtnLlamada').classList.toggle('on', !ch); }
+  // ===================== 💬 AUDITORÍAS DE CHAT (01/01/2027) =====================
+  // Chats revisados del mes por asesor: oportunidades y fortalezas con la conversación completa (sin teléfonos ni correos;
+  // queda el N.º de chat para que el supervisor lo busque). Datos: ./chats/indice.json + ./chats/<asesor>.json (sync/build_chats.py).
+  const AUDC = { modo: 'llamada', idx: null, cache: {}, tipo: 'o', pat: '', sel: null, adv: null };
+  function audModo(m) {
+    const ch = m === 'chat'; AUDC.modo = ch ? 'chat' : 'llamada';
+    document.getElementById('audChat').hidden = !ch; document.getElementById('audLlamada').hidden = ch;
+    document.getElementById('audBtnChat').classList.toggle('on', ch); document.getElementById('audBtnLlamada').classList.toggle('on', !ch);
+    if (ch) audChatsPinta();
+  }
+  function audVistos(adv) { try { return (JSON.parse(localStorage.getItem('cgo_chats_vistos') || '{}')[adv]) || {}; } catch (e) { return {}; } }
+  function audMarca(adv, id, on) { try { const o = JSON.parse(localStorage.getItem('cgo_chats_vistos') || '{}'); o[adv] = o[adv] || {}; if (on) o[adv][id] = 1; else delete o[adv][id]; localStorage.setItem('cgo_chats_vistos', JSON.stringify(o)); } catch (e) {} }
+  const audKey = c => c.id + '|' + c.p;
+  const audTxt = s => pvtE(s).replace(/\*([^*\n]+)\*/g, '<b>$1</b>').replace(/(^|[\s(])_([^_\n]+)_/g, '$1<i>$2</i>');
+  function audAviso(ico, t, p) { return `<div class="aud-chat"><div class="big">${ico}</div><h2>${t}</h2><p>${p}</p></div>`; }
+  async function audChatsPinta() {
+    const el = document.getElementById('audChat'); if (!el || AUDC.modo !== 'chat') return;
+    const adv = getSelectedAdvisor();
+    if (!adv) { el.innerHTML = audAviso('👤', 'Elige tu nombre', 'Selecciona tu nombre arriba para ver tus chats revisados.'); return; }
+    try {
+      if (!AUDC.idx) AUDC.idx = await (await fetch('./chats/indice.json?v=' + Date.now(), { cache: 'no-store' })).json();
+      const info = AUDC.idx.asesores[adv];
+      if (!info) { el.innerHTML = audAviso('💬', 'Aún no hay chats revisados', 'Cuando se revisen chats de ' + pvtE(primerNombre(adv)) + ', aparecerán aquí.'); return; }
+      if (!AUDC.cache[adv]) { el.innerHTML = audAviso('⏳', 'Cargando tus chats…', ''); AUDC.cache[adv] = await (await fetch('./chats/' + info.f + '?v=' + Date.now(), { cache: 'no-store' })).json(); }
+    } catch (e) { AUDC.idx = null; el.innerHTML = audAviso('💬', 'Tus chats, muy pronto', 'Aquí verás tus chats revisados del mes: oportunidades y fortalezas, con la conversación y el N.º de chat.'); return; }
+    if (getSelectedAdvisor() !== adv || AUDC.modo !== 'chat') return;
+    if (AUDC.adv !== adv) { AUDC.adv = adv; AUDC.pat = ''; AUDC.sel = null; }
+    const todos = AUDC.cache[adv].chats, vistos = audVistos(adv);
+    const nO = todos.filter(c => c.t === 'o').length, nF = todos.length - nO;
+    if (AUDC.tipo === 'o' && !nO) AUDC.tipo = 'f'; if (AUDC.tipo === 'f' && !nF) AUDC.tipo = 'o';
+    const delTipo = todos.filter(c => c.t === AUDC.tipo);
+    const pats = {}; delTipo.forEach(c => { pats[c.p] = (pats[c.p] || 0) + 1; });
+    if (AUDC.pat && !pats[AUDC.pat]) AUDC.pat = '';
+    const lista = delTipo.filter(c => !AUDC.pat || c.p === AUDC.pat);
+    let sel = lista.find(c => audKey(c) === AUDC.sel) || lista.find(c => !vistos[audKey(c)]) || lista[0];
+    AUDC.sel = sel ? audKey(sel) : null;
+    const nV = delTipo.filter(c => vistos[audKey(c)]).length, pos = lista.indexOf(sel);
+    const esO = AUDC.tipo === 'o';
+    const item = c => `<button type="button" class="ac-it${audKey(c) === AUDC.sel ? ' on' : ''}${vistos[audKey(c)] ? ' ok' : ''}" data-ac="sel" data-k="${pvtE(audKey(c))}"><span class="ck">${vistos[audKey(c)] ? '✓' : ''}</span><span class="tx"><b>${pvtE(c.p)}</b><small>${pvtE(c.ini)} · chat ${pvtE(c.id)}</small></span></button>`;
+    const det = !sel ? '' : `
+      <div class="ac-dh"><span class="ac-tag ${sel.al ? 'al' : sel.t}">${sel.al ? '🔴 Alerta' : esO ? '🎯 Oportunidad' : '💪 Fortaleza'}</span><h3>${pvtE(sel.p)}</h3></div>
+      <div class="ac-meta"><span>🗓️ ${pvtE(sel.ini)}${sel.fin ? ' → ' + pvtE(sel.fin) : ''}</span>${sel.tip ? `<span>🏷️ ${pvtE(sel.tip)}</span>` : ''}${sel.car ? `<span>🎓 ${pvtE(sel.car)}</span>` : ''}<span class="ac-id">N.º de chat <b>${pvtE(sel.id)}</b><button type="button" data-ac="copiar" data-id="${pvtE(sel.id)}">Copiar</button></span></div>
+      <div class="ac-two"><div class="ac-q"><b>📝 Qué pasó</b><p>${audTxt(sel.q)}</p></div><div class="ac-h ${sel.t}"><b>${esO ? '➜ Qué hacer la próxima vez' : '⭐ Para repetir'}</b><p>${audTxt(sel.h)}</p></div></div>
+      ${sel.tb && !sel.tb.includes(sel.p) ? `<p class="ac-tb"><b>También:</b> ${audTxt(sel.tb)}</p>` : ''}
+      <div class="chat ac-conv" role="list">${sel.m.map(x => x[0] === 'b' ? `<div class="ac-bot">🤖 ${audTxt(x[2])}</div>` : `<div class="msg ${x[0] === 'c' ? 'cliente' : 'asesor'}" role="listitem"><span class="msg-who">${x[0] === 'c' ? 'Cliente' : pvtE(primerNombre(adv))} · ${pvtE(String(x[1]).slice(6))}</span><span class="msg-text">${audTxt(x[2])}</span></div>`).join('')}</div>
+      <div class="ac-nav"><button type="button" data-ac="ir" data-d="-1" ${pos <= 0 ? 'disabled' : ''}>‹ Anterior</button><button type="button" class="pri" data-ac="visto">${vistos[AUDC.sel] ? '↩ Quitar revisado' : '✓ Ya lo revisé · siguiente ›'}</button><button type="button" data-ac="ir" data-d="1" ${pos >= lista.length - 1 ? 'disabled' : ''}>Siguiente ›</button></div>`;
+    const scroll = (el.querySelector('.ac-list') || {}).scrollTop || 0;
+    el.className = ''; el.innerHTML = `
+      <div class="ac-head"><div><h2>💬 Tus chats revisados</h2><p>Del ${pvtE(AUDC.idx.desde)} al ${pvtE(AUDC.idx.hasta)} · con la conversación completa, sin teléfonos.</p></div>
+        <div class="ac-seg"><button type="button" class="${esO ? 'on' : ''}" data-ac="tipo" data-t="o">🎯 Oportunidades <b>${nO}</b></button><button type="button" class="${esO ? '' : 'on'}" data-ac="tipo" data-t="f">💪 Fortalezas <b>${nF}</b></button></div></div>
+      <div class="ac-bar"><div class="ac-prog"><span style="width:${delTipo.length ? Math.round(nV / delTipo.length * 100) : 0}%"></span></div><small>Revisaste ${nV} de ${delTipo.length}</small></div>
+      <div class="ac-pats"><button type="button" class="${AUDC.pat ? '' : 'on'}" data-ac="pat" data-p="">Todos · ${delTipo.length}</button>${Object.keys(pats).sort((a, b) => pats[b] - pats[a]).map(p => `<button type="button" class="${AUDC.pat === p ? 'on' : ''}" data-ac="pat" data-p="${pvtE(p)}">${pvtE(p)} · ${pats[p]}</button>`).join('')}</div>
+      <div class="ac-grid"><div class="ac-list">${lista.map(item).join('')}</div><div class="ac-det" id="acDet">${det}</div></div>`;
+    const L = el.querySelector('.ac-list'); if (L) L.scrollTop = scroll;
+  }
+  document.addEventListener('click', function (ev) {
+    const b = ev.target.closest && ev.target.closest('#audChat [data-ac]'); if (!b) return;
+    const a = b.dataset.ac, adv = AUDC.adv;
+    const lista = () => ((AUDC.cache[adv] || {}).chats || []).filter(c => c.t === AUDC.tipo && (!AUDC.pat || c.p === AUDC.pat));
+    const alDetalle = () => { const d = document.getElementById('acDet'); if (d && window.matchMedia('(max-width: 900px)').matches) d.scrollIntoView({ behavior: 'smooth', block: 'start' }); const cv = document.querySelector('#acDet'); if (cv) cv.scrollTop = 0; };
+    if (a === 'tipo') { AUDC.tipo = b.dataset.t; AUDC.pat = ''; AUDC.sel = null; audChatsPinta(); }
+    else if (a === 'pat') { AUDC.pat = b.dataset.p; AUDC.sel = null; audChatsPinta(); }
+    else if (a === 'sel') { AUDC.sel = b.dataset.k; audChatsPinta().then(alDetalle); }
+    else if (a === 'ir') { const L = lista(), i = L.findIndex(c => audKey(c) === AUDC.sel) + Number(b.dataset.d); if (L[i]) { AUDC.sel = audKey(L[i]); audChatsPinta().then(alDetalle); } }
+    else if (a === 'visto') { const ya = audVistos(adv)[AUDC.sel]; audMarca(adv, AUDC.sel, !ya); if (!ya) { const L = lista(), i = L.findIndex(c => audKey(c) === AUDC.sel), v = audVistos(adv); const sig = L.slice(i + 1).find(c => !v[audKey(c)]) || L.find(c => !v[audKey(c)]); if (sig) AUDC.sel = audKey(sig); } audChatsPinta().then(alDetalle); }
+    else if (a === 'copiar') { try { navigator.clipboard.writeText(b.dataset.id); b.textContent = '¡Copiado!'; setTimeout(() => { b.textContent = 'Copiar'; }, 1500); } catch (e) {} }
+  });
   function switchTab(tabId, btn) {
     document.querySelectorAll('#module-propuesta .view-panel').forEach(p => p.classList.remove('active'));
     document.querySelectorAll('#navTabsPropuesta .tab-btn').forEach(b => b.classList.remove('active'));
@@ -2489,6 +2587,7 @@
     try { localStorage.setItem('cgo_advisor_name', name || ''); } catch (e) {}
     selectedEvalIdx = null;
     try { renderAdvisorOptions(); } catch (e) {}
+    try { audChatsPinta(); } catch (e) {}
     activarPasoFoco();
     renderPasoTabs();
     renderAtencion();
@@ -3247,9 +3346,10 @@
       obsHTML = `<p class="ev2-aviso">⚠️ El comentario de esta llamada está dirigido a <b>${escapeHtmlPreserveNL(sel.entry.row._textoAjeno)}</b>: parece copiado de otra evaluación. Lo ocultamos hasta que calidad lo corrija; tu puntaje sí es el de tu llamada.</p>${patHTML}`;
     } else if (st && (st.fortaleza || st.oportunidad || st.conclusion)) {
       obsCls = st.rol === 'fortaleza' ? 'good' : 'warn';
-      obsHTML = `${st.conclusion ? `<p class="ev2-concl">${escapeHtmlPreserveNL(st.conclusion)}</p>` : ''}
-        ${st.fortaleza ? `<div class="ev2-fo good"><span>🟢 Lo que hiciste bien</span>${feedbackListHTML(st.fortaleza)}</div>` : ''}
-        ${st.oportunidad ? `<div class="ev2-fo warn"><span>🟠 Lo que debes mejorar</span>${feedbackListHTML(st.oportunidad)}</div>` : ''}${enf}${patHTML}`;
+      // 01/01/2027: primero y lado a lado lo que estuvo bien y lo que faltó; el resumen solo si falta alguno de los dos.
+      obsHTML = `${st.conclusion && !(st.fortaleza && st.oportunidad) ? `<p class="ev2-concl">${escapeHtmlPreserveNL(st.conclusion)}</p>` : ''}
+        <div class="ev2-two">${st.fortaleza ? `<div class="ev2-fo good"><span>✅ Lo que hiciste bien</span>${feedbackListHTML(st.fortaleza)}</div>` : ''}
+        ${st.oportunidad ? `<div class="ev2-fo warn"><span>🎯 Lo que faltó</span>${feedbackListHTML(st.oportunidad)}</div>` : ''}</div>${enf}${patHTML}`;
     } else if (st && st.rol === 'generico' && st.caso) {
       obsCls = 'warn'; obsHTML = `<p class="ev2-concl">Calidad no detalló este paso. <b>Lo que suele pasar:</b> ${escapeHtmlPreserveNL(st.conclusion || '')}</p>${patHTML}`;
     } else if (pct === null || pct === undefined) obsHTML = '<p class="ev2-empty">Sin puntaje en esta llamada.</p>';
